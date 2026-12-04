@@ -1,6 +1,6 @@
 """Upserts a validated album bundle into the database. Safe to run repeatedly.
 
-Seed files own content (bodies, sources, moments, links, credits). Review decisions made in the
+Seed files own content (bodies, sources, links, credits). Review decisions made in the
 admin view are kept: an existing claim is only reset to draft when its text changes, or when it no
 longer satisfies the claim rules.
 """
@@ -12,13 +12,11 @@ from sqlalchemy.orm import Session
 
 from app.models import (
     Album,
-    Annotation,
     Artist,
     Claim,
     ClaimSource,
     Credit,
     Link,
-    Moment,
     Person,
     Source,
     Track,
@@ -118,7 +116,7 @@ def import_album(session: Session, bundle: AlbumBundle) -> ImportReport:
         text_changed = not is_new and (claim.body, claim.body_long) != (cs.body, cs.body_long)
 
         claim.subject_type, claim.subject_id = subject_type, subject_id
-        claim.type, claim.depth, claim.phase = cs.type, cs.depth, bundle.phases[cs.id]
+        claim.type, claim.depth, claim.topic = cs.type, cs.depth, cs.topic
         claim.body, claim.body_long = cs.body, cs.body_long
         claim.author, claim.confidence = cs.author, cs.confidence
         claim.sources = [
@@ -157,8 +155,6 @@ def import_album(session: Session, bundle: AlbumBundle) -> ImportReport:
 
     # Children that the seed fully owns are replaced wholesale.
     track_ids = [t.id for t in tracks.values()]
-    session.execute(delete(Moment).where(Moment.track_id.in_(track_ids)))
-    session.execute(delete(Annotation).where(Annotation.track_id.in_(track_ids)))
     session.execute(delete(Credit).where(Credit.track_id.in_(track_ids)))
     session.execute(delete(Credit).where(Credit.album_id == album.id))
     session.execute(
@@ -195,21 +191,6 @@ def import_album(session: Session, bundle: AlbumBundle) -> ImportReport:
         track = tracks[id(ts)]
         add_credits(ts.credits, track_id=track.id)
         add_links(ts.links, EntityType.track, track.id)
-        for m in ts.moments:
-            session.add(
-                Moment(
-                    track_id=track.id, start_ms=m.at, end_ms=m.until, claim_id=claims[m.claim].id
-                )
-            )
-        for a in ts.annotations:
-            session.add(
-                Annotation(
-                    track_id=track.id,
-                    line_start=a.lines[0],
-                    line_end=a.lines[1],
-                    claim_id=claims[a.claim].id,
-                )
-            )
     session.flush()
 
     report.claims = len(claims)

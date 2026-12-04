@@ -21,8 +21,8 @@ function claim(id: number, body: string, type: Claim["type"] = "fact"): Claim {
     type,
     body,
     body_long: null,
-    phase: "during",
-    depth: "listen",
+    topic: "making",
+    depth: "summary",
     author: null,
     confidence: null,
     sources: [],
@@ -42,22 +42,19 @@ const album = {
     { number: 2, disc: 1, title: "River Guard", duration_ms: 382_000, apple_music_id: null },
   ],
   credits: [{ person: "Jim O'Rourke", role: "producer" }],
-  before: [claim(100, "Recorded in ten days.")],
-  after: [],
+  claims: [claim(100, "Recorded in ten days.")],
 } as unknown as AlbumDetail;
 
 const details = [
   {
     number: 1,
     claims: [claim(1, "Held was the first single.")],
-    moments: [],
     credits: [],
     links: [],
   },
   {
     number: 2,
     claims: [claim(2, "River Guard was written on a drive.")],
-    moments: [{ start_ms: 134_000, end_ms: null, claim: claim(3, "The drums come in halfway.") }],
     credits: [],
     links: [],
   },
@@ -79,16 +76,6 @@ describe("AlbumSession", () => {
     expect(screen.getByRole("button", { name: /River Guard/ }).getAttribute("aria-current")).toBe(
       "true",
     );
-  });
-
-  it("offers Listen for only on songs that have moments", () => {
-    render(<AlbumSession album={album} details={details} />);
-    fireEvent.click(screen.getByRole("button", { name: /Held/ }));
-    expect(screen.queryByRole("tab", { name: "Listen for" })).toBeNull();
-    fireEvent.click(screen.getByRole("button", { name: /River Guard/ }));
-    fireEvent.click(screen.getByRole("tab", { name: "Listen for" }));
-    expect(screen.getByText("At 2:14")).toBeTruthy();
-    expect(screen.getByText("The drums come in halfway.")).toBeTruthy();
   });
 
   it("returns to the whole album from the song, and from the album title", () => {

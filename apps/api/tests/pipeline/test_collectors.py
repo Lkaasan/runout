@@ -124,7 +124,7 @@ def test_musicbrainz_unknown_album_gives_a_note(tmp_path):
 
 
 def bundle() -> AlbumBundle:
-    claim = ClaimSeed(id="c", type=ClaimType.trivia, phase="before", body="x")
+    claim = ClaimSeed(id="c", type=ClaimType.trivia, topic="background", body="x")
     track = lambda n, t: TrackSeed(number=n, title=t)  # noqa: E731
     return AlbumBundle(
         album=AlbumSeed(

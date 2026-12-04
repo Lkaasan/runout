@@ -93,7 +93,7 @@ export interface paths {
         };
         /**
          * Get Album
-         * @description Album, tracklist, credits and the `before` and `after` claims (approved only).
+         * @description Album, tracklist, credits and the claims about the album and its artist (approved only).
          */
         get: operations["get_album_albums__slug__get"];
         put?: never;
@@ -113,7 +113,7 @@ export interface paths {
         };
         /**
          * Get Track
-         * @description Track with its `between` intro, `during` moments, annotations, credits and links.
+         * @description Track with its claims, credits and links.
          */
         get: operations["get_track_albums__slug__tracks__number__get"];
         put?: never;
@@ -242,7 +242,6 @@ export interface components {
             id: number;
             /** Key */
             key: string;
-            phase: components["schemas"]["Phase"];
             /** Problems */
             problems: string[];
             /** Sources */
@@ -251,12 +250,11 @@ export interface components {
             /** Subject Id */
             subject_id: number;
             subject_type: components["schemas"]["EntityType"];
+            topic: components["schemas"]["Topic"];
             type: components["schemas"]["ClaimType"];
         };
         /** AlbumDetail */
         AlbumDetail: {
-            /** After */
-            after: components["schemas"]["ClaimOut"][];
             /** Apple Music Id */
             apple_music_id: string | null;
             /** Artist */
@@ -265,8 +263,8 @@ export interface components {
             artist_slug: string;
             /** Artwork Url */
             artwork_url: string | null;
-            /** Before */
-            before: components["schemas"]["ClaimOut"][];
+            /** Claims */
+            claims: components["schemas"]["ClaimOut"][];
             /** Credits */
             credits: components["schemas"]["CreditOut"][];
             /** Release Date */
@@ -292,14 +290,6 @@ export interface components {
             slug: string;
             /** Title */
             title: string;
-        };
-        /** AnnotationOut */
-        AnnotationOut: {
-            claim: components["schemas"]["ClaimOut"];
-            /** Line End */
-            line_end: number;
-            /** Line Start */
-            line_start: number;
         };
         /** ArtistDetail */
         ArtistDetail: {
@@ -336,12 +326,12 @@ export interface components {
             depth: components["schemas"]["Depth"];
             /** Id */
             id: number;
-            phase: components["schemas"]["Phase"];
             /** Sources */
             sources: components["schemas"]["ClaimSourceOut"][];
             /** Subject Id */
             subject_id: number;
             subject_type: components["schemas"]["EntityType"];
+            topic: components["schemas"]["Topic"];
             type: components["schemas"]["ClaimType"];
         };
         /** ClaimPatch */
@@ -380,7 +370,7 @@ export interface components {
          * Depth
          * @enum {string}
          */
-        Depth: "listen" | "study";
+        Depth: "summary" | "deep";
         /** EntityDetail */
         EntityDetail: {
             /** Claims */
@@ -438,19 +428,6 @@ export interface components {
             to_id: number | null;
             to_type: components["schemas"]["EntityType"];
         };
-        /** MomentOut */
-        MomentOut: {
-            claim: components["schemas"]["ClaimOut"];
-            /** End Ms */
-            end_ms: number | null;
-            /** Start Ms */
-            start_ms: number;
-        };
-        /**
-         * Phase
-         * @enum {string}
-         */
-        Phase: "before" | "during" | "between" | "after";
         /**
          * Relation
          * @enum {string}
@@ -500,15 +477,18 @@ export interface components {
          * @enum {string}
          */
         Tier: "primary" | "secondary" | "tertiary";
+        /**
+         * Topic
+         * @description What part of the record's story a claim belongs to.
+         * @enum {string}
+         */
+        Topic: "background" | "making" | "meaning" | "reception" | "legacy";
         /** TrackDetail */
         TrackDetail: {
             /** Album Slug */
             album_slug: string;
-            /** Annotations */
-            annotations: components["schemas"]["AnnotationOut"][];
             /** Apple Music Id */
             apple_music_id: string | null;
-            between: components["schemas"]["ClaimOut"] | null;
             /** Claims */
             claims: components["schemas"]["ClaimOut"][];
             /** Credits */
@@ -521,8 +501,6 @@ export interface components {
             isrc: string | null;
             /** Links */
             links: components["schemas"]["LinkOut"][];
-            /** Moments */
-            moments: components["schemas"]["MomentOut"][];
             /** Number */
             number: number;
             /** Title */

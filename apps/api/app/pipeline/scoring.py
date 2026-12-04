@@ -208,8 +208,8 @@ def proposal_from_seed(bundle: AlbumBundle) -> Proposal:
             subject=subject,  # type: ignore[arg-type]
             track_number=track_number,
             type=cs.type,
+            topic=cs.topic,
             depth=cs.depth,
-            phase=bundle.phases.get(cs.id),
             body=cs.body,
             body_long=cs.body_long,
             author=cs.author,

@@ -52,7 +52,7 @@ def pages() -> list[Page]:
 
 def bundle() -> AlbumBundle:
     seed_claim = ClaimSeed(
-        id="seed", type=ClaimType.fact, phase="before", body="Pink Floyd made Animals"
+        id="seed", type=ClaimType.fact, topic="background", body="Pink Floyd made Animals"
     )
     return AlbumBundle(
         album=AlbumSeed(
@@ -86,8 +86,8 @@ def claim(page, excerpt, body="A claim", **kw) -> dict:
     return {
         "subject": "album",
         "type": "fact",
-        "depth": "listen",
-        "phase": "before",
+        "depth": "summary",
+        "topic": "background",
         "body": body,
         "evidence": [{"page": page, "excerpt": excerpt, "stance": "supports"}],
         **kw,
@@ -173,7 +173,7 @@ def test_write_run_creates_valid_seed_style_files_that_the_importer_ignores(tmp_
         "Waters wrote the words.",
         subject="track",
         track_number=1,
-        phase="during",
+        topic="meaning",
     )
     backend = FakeBackend([{"claims": []}, {"claims": [good]}])
     result = run_extraction(

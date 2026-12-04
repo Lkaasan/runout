@@ -1,10 +1,10 @@
 import type { Claim } from "@/api/client";
 import { ClaimCard } from "./ClaimCard";
 
-/** Listen-depth claims first; study-depth ones sit behind a quiet disclosure. */
+/** Summary claims first; deep ones sit behind a quiet disclosure. */
 export function ClaimList({ claims }: { claims: Claim[] }) {
-  const main = claims.filter((c) => c.depth === "listen");
-  const deeper = claims.filter((c) => c.depth === "study");
+  const main = claims.filter((c) => c.depth === "summary");
+  const deeper = claims.filter((c) => c.depth === "deep");
   return (
     <div className="space-y-6">
       {main.map((c) => (

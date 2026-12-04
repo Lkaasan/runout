@@ -231,7 +231,7 @@ def migrate(content: Path, *, dry_run: bool) -> list[str]:
         for path, seed in [(p, True) for p in seed_files] + [(p, False) for p in proposals]:
             lines: list[str] = []
 
-            def change(text, seed=seed, lines=lines):
+            def change(text, slug=slug, known=known, seed=seed, lines=lines):
                 new, found = migrate_yaml(text, slug, known, seed=seed)
                 lines.extend(found)
                 return new
@@ -241,7 +241,7 @@ def migrate(content: Path, *, dry_run: bool) -> list[str]:
                 out.append(f"# {path.relative_to(content).as_posix()}")
                 out.extend(lines)
         for path in sorted(album.glob("proposals/*/proposal.json")):
-            changed += _rewrite(path, lambda text: migrate_json(text, known), dry_run)
+            changed += _rewrite(path, lambda text, known=known: migrate_json(text, known), dry_run)
     verb = "would change" if dry_run else "changed"
     out.append(f"# {verb} {changed} file(s)")
     return out
