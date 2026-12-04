@@ -34,7 +34,7 @@ Source: [Wikipedia: Animals (Pink Floyd album)](https://en.wikipedia.org/wiki/An
 | 2 | 4 | Sheep | 10:20 | Waters |
 | 2 | 5 | Pigs on the Wing (Part Two) | 1:24 | Waters |
 
-Source: [Wikipedia](https://en.wikipedia.org/wiki/Animals_(Pink_Floyd_album)). For the app, durations should be checked against Apple Music, which is what playback uses.
+Source: [Wikipedia](https://en.wikipedia.org/wiki/Animals_(Pink_Floyd_album)). For the app, durations should be checked against Apple Music.
 
 ## Personnel
 

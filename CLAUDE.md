@@ -1,6 +1,6 @@
 # Album Deep-Dive App
 
-Plan: [docs/PLAN.md](docs/PLAN.md). One PR per milestone; stop for review after each.
+A sourced reference for albums, artists and the music industry. Current plan: [plans/reference-pivot/plan.md](plans/reference-pivot/plan.md) (original foundations: [docs/PLAN.md](docs/PLAN.md)). One PR per milestone or slice; stop for review after each.
 
 ## Commands
 - `pnpm setup` one-time: install deps, migrate, import the placeholder album (copy `.env.example` to `.env` first; use the SQLite line in it if you have no Docker)
@@ -24,6 +24,5 @@ Plan: [docs/PLAN.md](docs/PLAN.md). One PR per milestone; stop for review after 
 ## Rules
 - Node >= 22.12 (see `.nvmrc`), Python 3.12.
 - Every factual statement is a claim with sources; public endpoints return only `approved` claims.
-- Never store lyric text in the DB; lyrics come from `LyricsProvider` at runtime.
-- Check Apple MusicKit details against current Apple docs before coding.
+- Never store lyric text anywhere.
 - Secrets (.env, .p8) are never committed.

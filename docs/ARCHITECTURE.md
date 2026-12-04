@@ -1,5 +1,7 @@
 # Architecture
 
+> **Partly out of date (2026-12-04).** The [reference pivot plan](../plans/reference-pivot/plan.md) turns Runout into a music reference. This page still describes code that is being removed or changed: playback and the player, MusicKit and its token endpoint, lyrics and annotations, timed moments, claim phases and the listen/study depth names, the old panel tabs and the milestone table. It will be updated alongside the code (slices 3 and 5 of that plan).
+
 How the app is built today (after Milestone 4). For the product plan and milestones see [PLAN.md](PLAN.md).
 
 **Status:** the app is runnable. You can browse the shelf, play an album and read about the song that is playing in a side panel (tabs: Meaning, Listen for, Album). An album can be played from its page: through Apple Music (about 30 s previews until full-length playback is switched on, see below) or, with no Apple credentials, through a demo player that has no audio. The listening screen phases, entity pages, the admin UI and the PWA shell are not built yet (Milestones 5 to 8).

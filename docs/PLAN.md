@@ -1,5 +1,9 @@
 # Album Deep-Dive App — Foundations Build Plan
 
+> **Partly out of date (2026-12-04).** Direction is now set by the [reference pivot plan](../plans/reference-pivot/plan.md): Runout is a sourced reference for albums, artists and the music industry, and listening happens elsewhere.
+> Out of date below: the product context and principles, everything about playback, Apple Music MusicKit, lyrics, timed moments, the listening screen and its phases, listen/study depth names, the folder layout, and the remaining milestones.
+> Still holds: claims and sources, the claim rules, the seed-file content model, the importer, the public and admin API, and the monorepo and tooling choices.
+
 Source: the "Album Deep-Dive App — Foundations Build Plan" doc (20 Nov 2026). Mockups: the "Album Deep-Dive App — Mockups" design canvas.
 
 ## Context

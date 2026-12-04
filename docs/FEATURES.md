@@ -1,110 +1,92 @@
 # Feature backlog
 
 The living list of what we want to build. Tick items off as they ship, add new ideas at the bottom of the right section, and keep the status line current.
-[PLAN.md](PLAN.md) holds the original foundations plan; this file is where it grows from here.
+The current direction is set by [plans/reference-pivot/plan.md](../plans/reference-pivot/plan.md); [PLAN.md](PLAN.md) holds the original foundations plan.
 
 **How to use it**
 - `[x]` shipped, `[~]` in progress, `[ ]` not started. Put the PR link next to anything finished.
-- IDs (`P1`, `S3`...) are stable so we can refer to them in PRs and chat. Don't renumber.
+- IDs (`S1`, `K2`...) are stable so we can refer to them in PRs and chat. Don't renumber.
 - One feature per PR where possible. Features are grouped by area, not ordered: you decide what to build next and move it into **Next up**.
 - Anything with a ⚠️ has a legal, licensing or account decision to make before building.
 
-**Status (2026-11-23):** direction change: playback is **parked** and the app is browse-first, a place to dive deep into what is known about a record (search, a homepage and artist pages are in; Making, Sources and Connections tabs are next). The album page has the tracklist on the left and a panel with Meaning, Listen for and Album tabs on the right, opened by picking a song (`?track=N` links straight to one). The player code stays in the repo, unused, ready to come back.
+**Status (2026-12-04):** Runout is a sourced reference for albums, artists and the music industry. Search, the homepage, artist pages and the album page (tracklist beside an information panel; `?track=N` links straight to a song) are in. The [reference pivot](../plans/reference-pivot/plan.md) is under way: the panel still has the older Meaning, Listen for and Album tabs, and leftover code from the earlier direction is removed in its next slices.
 
 ## The vision
 
-Press play on an album and it plays song by song. While a song plays, a panel on the right shows what you can read about it, organised in tabs. The listening experience comes first; content serves it.
+A place to dive deep into a record, the people who made it and the business around it. Every statement is sourced and typed (fact, artist intent, interpretation or trivia). Listening happens elsewhere; we only link out.
 
 ```
-┌──────────────────────────────────────────┬───────────────────────┐
-│  Album art                               │ [Now][Lyrics][Meaning]│
-│  Track list, current song highlighted    │ [Making][Links][Live] │
-│                                          │ ───────────────────── │
-│  ◀◀   ▶ / ❚❚   ▶▶    ─────●────  2:14   │  tab content          │
-│                                          │  (moment cards fade   │
-│                                          │   in as the song      │
-│  [Listen | Study]                        │   plays)              │
-└──────────────────────────────────────────┴───────────────────────┘
+┌──────────────────────────┬──────────────────────────────────────┐
+│  Cover, title, artist    │ [Overview][Meaning][Making]          │
+│  Label · year            │ [Connections][Sources]               │
+│  Listen on Apple Music ↗ │ ──────────────────────────────────── │
+│                          │  tab content                         │
+│  Tracklist               │  (each card: short body, then        │
+│   1  ...            (6)  │   "Go deeper" for the long text,     │
+│   2  ... selected  (11)  │   excerpts and sources)              │
+└──────────────────────────┴──────────────────────────────────────┘
 ```
 
 ---
 
-## Play the music (parked)
+## The album page and its tabs
 
-Parked on 2026-11-23: nothing here is shown in the app. The code (`apps/web/src/player/`, `PlayerBar`, `TrackPlayButton`, the developer-token endpoint) is kept and still tested.
+The core product surface.
 
-Foundations milestone 4.
+- [x] **S1 Panel shell.** Tracklist on the left, information panel on the right on laptop and tablet; on small screens they stack (a true bottom sheet is still to do, see X3). Tab bar that remembers the last tab; picking a song opens it.
+- [x] **S2 Embedded depth.** Cards show the short body with a "Go deeper" disclosure for the long text and sources.
+- [ ] **S5 Layers.** Artist, album and track layers one tap away.
+- [ ] **S6 Topics.** Claims are grouped by topic (background, making, meaning, reception, legacy). Reference pivot slice 3.
+- [ ] **S7 Tabs by topic.** The tabs below, hiding any with nothing to show (except Overview). Reference pivot slice 4.
 
-- [x] **P1 Player interface and fake player.** Use the existing `PlayerAdapter` interface. Build a `FakePlayer` with a fake clock and real track durations so everything below can be built and tested without Apple credentials.
-- [x] **P2 Playback state provider.** One `PlaybackProvider` context owns the player. All timing comes from the player's time events, never our own timers.
-- [x] **P3 Player bar.** Play/pause, next/previous, seek, current time, track title. Press play on the album to start track 1; songs play in order, no shuffle.
-- [~] **P4 Apple Music playback ⚠️.** (built in PR #4, not yet tested with real credentials) `MusicKitPlayer` using MusicKit JS, plus `GET /musickit/developer-token` on the API (ES256 JWT from the .p8 key, cached). Needs the Apple Developer Program account and a MusicKit key. Match tracks by Apple Music ID, fall back to ISRC.
-- [x] **P5 Non-subscriber handling.** Detect preview-only playback, show a gentle banner, keep the content readable.
-- [x] **P6 Track highlighting and queue.** Current song highlighted in the tracklist; click a song to jump to it.
-
-**Decision needed ⚠️:** does full playback for public users need an organisation developer account? (Open since the plan.) Also pick the first real album.
-
-## The side panel and its tabs
-
-The core product surface. Foundations milestone 5. The panel shell comes before any individual tab.
-
-- [x] **S1 Side panel shell.** Tracklist on the left, information panel on the right on laptop and tablet; on small screens it stacks above the tracklist (a true bottom sheet is still to do, see X3). Tab bar, remembers the last tab, follows the playing song with a browse pin, never interrupts playback.
-- [x] **S2 Embedded depth.** Replaces the Listen/Study toggle. Cards show the short body with a "Go deeper" disclosure; study-depth notes sit under "Deeper notes" and show as small chips in Now.
-- [~] **S3 "Now" tab: moments.** (built and unit-tested; the Playwright 500 ms check is still to do) Cards fade in at `start_ms` and out after `end_ms` (or about 12 seconds), including after a seek. Respect `prefers-reduced-motion`. Test: each moment appears within 500 ms of its timestamp on the fake player.
-- [x] **S4 Between-songs intro.** A short intro card for the next song that fades after about 8 seconds unless tapped.
-- [ ] **S5 Layers.** Artist, album and track layers one tap away without stopping playback.
-
-### Proposed tabs
+### Tabs
 
 | Tab | What it shows | Depends on |
 |-----|---------------|------------|
-| **Now** | Timed moment cards for the current song | S3 |
-| **Lyrics** | Synced lyrics with markers where annotations exist | L1 to L3 |
-| **Meaning** | Sourced explanation of the song: artist's own words first, then documented background, then interpretations, each styled differently | Existing claims |
-| **Community** | Other listeners' readings of the song or a line ⚠️ | C1 to C4 |
-| **Making** | How it was recorded, who played what, credits, gear, studio | Credits data |
-| **Connections** | Samples, influences, covers, people; click to play the original | G1 to G3 |
-| **Live** | Performances over time and photos from the era | V1 to V5, F1 to F5 |
-| **Sources** | Every source behind what you have read, with stance and excerpts | Existing claims |
+| **Overview** | Album-level background and summary claims | S6 |
+| **Meaning** | Sourced explanation: artist's own words first, then documented background, then interpretations, each styled differently | Existing claims |
+| **Making** | How it was recorded, who played what, credits, studio | S6, credits data |
+| **Connections** | Samples, influences, covers | Links data |
+| **Sources** | Every source behind what you have read, with tier, stance and excerpts | Existing claims |
 
-Open question: eight tabs is a lot. Probably start with Now, Lyrics, Meaning, Making and Sources, then add the rest as they earn their place. Check this with a mockup before building.
+Reception gets a tab later, once there is content for it.
 
-## Lyrics
+## Industry
 
-- [ ] **L1 Lyrics provider ⚠️.** Keep the `LyricsProvider` interface. Choose a licensed route (Musixmatch or LyricFind) before any public launch. Lyrics are never stored in our database or repo.
-- [ ] **L2 Lyrics tab.** Scrolling lyrics for the current song, synced to playback when the provider has timings, plain otherwise.
-- [ ] **L3 Annotation markers.** Lines with an annotation get a marker; click to read the claim. Annotations reference line indexes only.
-- [ ] **L4 Lyrics page.** A full-page lyrics view for reading without the player, with the same annotations.
-- [ ] **L5 Dev lyrics stub.** Tiny fake provider with made-up lines so the above can be built and tested before a licence exists.
+Labels, studios, people and the business around a record.
+
+- [ ] **I1 Labels and studios.** New entities beside people: name, country, founded, parent label. Reference pivot slice 5.
+- [ ] **I2 Label and person pages.** `/label/<slug>` and `/person/<slug>` list albums, credits and claims; the album page links to them. Reference pivot slice 5.
+- [ ] **I3 Release and chart facts.** Ordinary sourced claims about an album or a label.
+- [ ] **I4 Management and signings.** Who managed and signed whom (`managed_by`, `signed_to` links).
+- [ ] **I5 Studio pages.** What was recorded where.
 
 ## Content depth
 
 Making the content that exists richer and more trustworthy.
 
-- [ ] **K1 Real first album.** Pick it, write its seed content with every fact sourced. *Animals* research is already in [research/](research/); the song-meaning gaps list what to chase.
+- [x] **K1 Real first album.** Four researched albums are in: *Animals*, *It Goes On*, *Knock Knock* and *Ants From Up There*.
 - [ ] **K2 Primary-source retrieval.** For each artist-intent claim, find the original interview or book and record it as a primary source. This is the hardest and most valuable content step.
 - [ ] **K3 Credits and "Making" data.** Per-track credits (players, engineers, studios, gear) from seed files and MusicBrainz.
-- [ ] **K4 Source-conflict display.** Show disputed claims honestly in Study mode (already styled; needs review).
-- [~] **K5 Album shelf and artwork.** Cover art is shown on the album page and the shelf, hot-linked from the Cover Art Archive through each album's `artwork_url` (never copied into the repo; a placeholder shows if it is missing or fails). Still to do: a better shelf page, and Apple Music artwork once credentials exist.
+- [ ] **K4 Source-conflict display.** Show disputed claims honestly (already styled; needs review).
+- [~] **K5 Album shelf and artwork.** Cover art is shown on the album page and the homepage, hot-linked from each album's `artwork_url` (never copied into the repo; a placeholder shows if it is missing or fails). Still to do: a better shelf.
+- [ ] **K6 A niche of 20 to 30 albums.** Chosen and reviewed by the owner. Reference pivot slice 6.
 
 ## Connections (the deep-dive graph)
 
-Foundations milestone 6.
-
 - [ ] **G1 Entity pages.** People, samples and influences, with links in both directions.
-- [ ] **G2 Play the original.** From a sample moment, pause the album, play the linked track, then "Back to the album" resumes at the saved position.
 - [ ] **G3 Graph browsing.** Follow links across albums and artists.
 
 ## Live layer and photos ⚠️
 
-Your idea to see the band at shows from around the time the album came out, plus performances of each song.
+See the band at shows from around the time the album came out, plus performances of each song.
 
 - [ ] **F1 Photo data model.** Store links, IDs, credits and licences only, never copies. Fields: image URL at source, photographer, licence, date, venue, source page.
 - [ ] **F2 Photos from open sources.** Wikimedia Commons first (clear licences). Show photographer credit and licence on every image.
 - [ ] **F3 Photos tab.** Era-matched gallery for the album (shows around release, tour, studio), grouped by date or tour leg.
 - [ ] **F4 Photo rights decisions ⚠️.** Press photos from labels, fan uploads with a licence grant, and anything from photographers directly each need an explicit rule before use.
-- [ ] **V1 Performances data.** Per song: official YouTube embeds, Apple Music live recordings, Internet Archive recordings, with notes on what changed live.
-- [ ] **V2 Live tab.** Performances of the current song over time.
+- [ ] **V1 Performances data.** Per song: links to official videos and Internet Archive recordings, with notes on what changed live.
+- [ ] **V2 Live tab.** Performances of each song over time.
 - [ ] **V3 Shows and setlists ⚠️.** setlist.fm data is free for non-commercial use only; agree terms before charging.
 - [ ] **V4 Tour timeline.** Where the band was while the album came out.
 
@@ -112,14 +94,14 @@ Your idea to see the band at shows from around the time the album came out, plus
 
 Needs user accounts, which the foundations plan explicitly left out. Decide the rules before building anything.
 
-- [ ] **C1 Accounts.** Sign-in beyond Apple Music, so contributions have an author.
-- [ ] **C2 Submit a reading.** Let a listener write their interpretation of a song or a lyric line. These are always shown as interpretation, credited to the author, never as fact.
+- [ ] **C1 Accounts.** Sign-in, so contributions have an author.
+- [ ] **C2 Submit a reading.** Let a reader write their interpretation of a song. These are always shown as interpretation, credited to the author, never as fact.
 - [ ] **C3 Moderation.** Review queue for submissions (reuse the admin review flow), reporting, removal.
-- [ ] **C4 Community tab.** Show approved readings per song and per line, with votes or "this helped me".
+- [ ] **C4 Community tab.** Show approved readings per song, with votes or "this helped me".
 - [ ] **C5 Fact suggestions.** Let people propose a fact with a source; it goes through the same claim rules as everything else.
 - [ ] **C6 Reputation and verified artists.** Later.
 
-**Decisions needed ⚠️:** who may post, whether readings need approval before showing, how to handle abuse, and what the legal terms say about user content. Also whether community readings can ever be quoted back as lyrics-adjacent content (they must not reproduce lyric text).
+**Decisions needed ⚠️:** who may post, whether readings need approval before showing, how to handle abuse, and what the legal terms say about user content. Submissions must never reproduce lyric text.
 
 ## Admin and operations
 
@@ -131,7 +113,7 @@ Needs user accounts, which the foundations plan explicitly left out. Decide the 
 ## Polish
 
 - [ ] **X1 PWA shell.** Manifest, icons, installable on Chrome and iPad Safari.
-- [ ] **X2 Accessibility pass.** No serious issues in an automated check; keyboard control of the player.
+- [ ] **X2 Accessibility pass.** No serious issues in an automated check; keyboard control of search and tabs.
 - [ ] **X3 Tablet and phone layouts.** Laptop and tablet first, phone second.
 - [ ] **X4 Calm design pass.** Dark theme, large type, motion respects reduced-motion.
 - [~] **X5 Search.** Artists and albums in the library by name (`GET /search`, homepage box with suggestions, `/search` page); artists have pages at `/artist/<slug>`. Still to do: songs, people and claims.
@@ -149,9 +131,7 @@ Needs user accounts, which the foundations plan explicitly left out. Decide the 
   - [ ] Z1.5 Proposals as a PR with provenance
   - [ ] Z1.6 Eval loop on held-out albums; second gold album
   - [ ] Z1.7 Admin-queue integration (needs A1)
-- [ ] **Z2 Spotify support.**
 - [ ] **Z3 Native iOS and Android apps.**
-- [ ] **Z4 Saved sessions and listening history.**
 - [ ] **Z5 Social features and sharing.**
 - [ ] **Z6 Payments.**
 
@@ -159,34 +139,62 @@ Needs user accounts, which the foundations plan explicitly left out. Decide the 
 
 ## Next up
 
-Features you have chosen to build next, in order. Move IDs here from the sections above.
+The [reference pivot](../plans/reference-pivot/plan.md) slices, one PR each, in order:
 
-1. Side panel tabs, one PR each (Now, Meaning and Album are done): Lyrics (dev stub), then Making and Sources. See [plans/side-panel/plan.md](../plans/side-panel/plan.md).
-
-Dependencies to keep in mind when choosing (not a build order): the player bar (P3) and playback provider (P2) need the fake player (P1); every tab needs the panel shell (S1); the Lyrics tab (L2) can be built on the dev stub (L5) before a licence exists; the Live and Photos tabs need their data models (F1, V1); Community (C) needs accounts (C1).
+1. Docs and positioning.
+2. Remove the player, Apple Music server code and lyrics code; add "Listen on Apple Music" links.
+3. Topics replace phases; moments and annotations go (S6).
+4. Album page by topic (S7).
+5. Labels, studios and their pages (I1, I2).
+6. Content: a niche of 20 to 30 albums (K6, human-led).
 
 ## Open decisions
 
 | # | Decision | Needed before |
 |---|----------|---------------|
-| D1 | Apple Developer account and MusicKit key; org account needed for public playback? | P4 |
-| D2 | First real album | K1 |
+| D2 | Which niche the first 20 to 30 albums come from | K6 |
 | D3 | Working name for the app | First public link |
-| D4 | Lyrics licence route (Musixmatch or LyricFind) | L1, public launch |
-| D5 | ~~Which tabs ship first~~ Decided: Now, Meaning, Lyrics, Making, Sources | S1 |
+| D5 | ~~Which tabs ship first~~ Decided: Overview, Meaning, Making, Connections, Sources | S7 |
 | D6 | Photo and video rights policy | F2 |
 | D7 | Community rules, moderation and legal terms | C1 |
 | D8 | Hosting | A3 |
 
 ## Done log
 
-Shipped items with PR links go here, newest first.
+Shipped items with PR links go here, newest first. Older entries describe the product as it was then.
 
+- Search, homepage and artist pages (X5, part): [#20](https://github.com/Lkaasan/runout/pull/20)
+- Browse-first album page: [#19](https://github.com/Lkaasan/runout/pull/19)
 - Layout: tracklist left, information right; Album tab (before, after, credits) and Meaning tab (all of a song's approved claims, grouped by who is speaking)
 - Animals seed content: [#6](https://github.com/Lkaasan/runout/pull/6)
-- Side panel shell and Now tab, embedded depth: [#5](https://github.com/Lkaasan/runout/pull/5)
-- Side panel shell and Now tab, embedded depth (S1, S2, S3, S4)
+- Side panel shell and Now tab, embedded depth (S1, S2, S3, S4): [#5](https://github.com/Lkaasan/runout/pull/5)
 - Foundations M4 player foundation (P1 to P6): [#4](https://github.com/Lkaasan/runout/pull/4)
 - Foundations M1 repo and tooling: [#1](https://github.com/Lkaasan/runout/pull/1)
 - Foundations M2 data model, migrations, importer: [#2](https://github.com/Lkaasan/runout/pull/2)
 - Foundations M3 read API, typed client, admin API, runnable web UI: [#3](https://github.com/Lkaasan/runout/pull/3)
+
+---
+
+## Parked / removed
+
+The product was first built around reading along while a record played. Playback was parked on 2026-11-23 and the idea was dropped on 2026-12-04. IDs are kept so old PRs still make sense. Nothing here is planned.
+
+### Play the music (removed in reference pivot slice 2)
+
+- **P1 to P3, P5, P6** (shipped in [#4](https://github.com/Lkaasan/runout/pull/4)): player interface and fake player, playback state provider, player bar, non-subscriber handling, track highlighting and queue.
+- **P4 Apple Music playback** (built in #4, never tested with real credentials): `MusicKitPlayer` and `GET /musickit/developer-token`.
+
+### Reading in time with the music
+
+- **S3 "Now" tab: moments.** Cards that fade in at a timestamp.
+- **S4 Between-songs intro.** A short card before the next song.
+- **G2 Play the original.** Pause the album to play a sampled track.
+- **Z2 Spotify support** and **Z4 Saved sessions and listening history.**
+
+### Lyrics (removed in reference pivot slices 2 and 3)
+
+- **L1 Lyrics provider**, **L2 Lyrics tab**, **L3 Annotation markers**, **L4 Lyrics page**, **L5 Dev lyrics stub.** None shipped beyond the interface. Lyric text is never stored.
+
+### Closed decisions
+
+- **D1** Apple Developer account and MusicKit key, and **D4** lyrics licence route: no longer needed.

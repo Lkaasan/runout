@@ -1,6 +1,6 @@
 # runout
 
-Album deep-dive listening app. See [docs/PLAN.md](docs/PLAN.md).
+A sourced reference for albums, artists and the music industry. Every statement is a claim with sources, typed as fact, artist intent, interpretation or trivia. Direction: [plans/reference-pivot/plan.md](plans/reference-pivot/plan.md).
 
 ## Quick start
 Requires Node >= 22.12, pnpm, uv. Docker is optional (SQLite works for local dev).
