@@ -62,8 +62,8 @@ claims:
 - track: album
   id: proposed-001
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The album was recorded at Chale Abbey on the Isle of Wight and produced by the band's live sound
     engineer Sergio Maschetzko.
   reviewed: false
@@ -75,8 +75,8 @@ claims:
 - track: album
   id: proposed-002
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: It is the final album to feature lead vocalist and guitarist Isaac Wood, who announced his departure
     four days before release.
   reviewed: false
@@ -88,8 +88,8 @@ claims:
 - track: album
   id: proposed-003
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album was written during COVID-19 lockdowns and road-tested during brief touring in support
     of the band's debut album.
   reviewed: false
@@ -101,8 +101,8 @@ claims:
 - track: album
   id: proposed-004
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: 'It was preceded by four singles: ''Chaos Space Marine'', ''Bread Song'', ''Concorde'' and ''Snow
     Globes''.'
   reviewed: false
@@ -113,8 +113,8 @@ claims:
 - track: album
   id: proposed-005
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The band aimed to make the album feel like one collective body of work, focusing on vulnerable
     topics rather than fictional scenarios and apathetic lyrics.
   author: Black Country, New Road
@@ -127,8 +127,8 @@ claims:
 - track: album
   id: proposed-006
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The album became the band's highest-charting, debuting at number 3 on the UK Albums Chart and
     reaching the top 10 in Australia, Germany and the Netherlands.
   reviewed: false
@@ -140,8 +140,8 @@ claims:
 - track: album
   id: proposed-007
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: A deluxe edition featuring live songs was released about four months after the original album.
   reviewed: false
   sources:
@@ -151,8 +151,8 @@ claims:
 - track: album
   id: proposed-008
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Bassist Tyler Hyde said the band had figured out what they were trying to say, making the follow-up
     make more sense, with some songs intentionally shorter.
   author: Tyler Hyde
@@ -165,8 +165,8 @@ claims:
 - track: album
   id: proposed-009
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Drummer Charlie Wayne said the band needed the summer 2021 tour to workshop new songs and see
     how they fared live before recording them.
   author: Charlie Wayne
@@ -181,8 +181,8 @@ claims:
 - track: album
   id: proposed-010
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Wayne said recording began the day lockdown restrictions lifted across the UK, calling the album
     a continuation of their isolation.
   author: Charlie Wayne
@@ -197,8 +197,8 @@ claims:
 - track: album
   id: proposed-011
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Recording took place over three weeks at Chale Abbey Studios with Sergio Maschetzko, the band's
     live sound engineer, producing despite never having produced an album before.
   reviewed: false
@@ -213,8 +213,8 @@ claims:
 - track: album
   id: proposed-012
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Hyde said Maschetzko sometimes knew the band's playing better than they did themselves.
   author: Tyler Hyde
   reviewed: false
@@ -225,8 +225,8 @@ claims:
 - track: 3
   id: proposed-013
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Concorde'' marked the first time Isaac Wood used double-tracked vocals, as the band experimented
     with vocal overdubs throughout the album.'
   reviewed: false
@@ -238,8 +238,8 @@ claims:
 - track: album
   id: proposed-014
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album draws on post-rock, chamber pop and indie rock, with the band citing influences including
     Arcade Fire's Funeral, Sufjan Stevens' Illinois, Arthur Russell's Iowa Dream and Billie Eilish's Happier
     Than Ever.
@@ -253,8 +253,8 @@ claims:
 - track: album
   id: proposed-015
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Hyde and Wayne said the album took structural inspiration from pop music, describing it as more
     conceptually pop than sounding like pop.
   author: Tyler Hyde
@@ -266,8 +266,8 @@ claims:
 - track: album
   id: proposed-016
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Many tracks stemmed from writing sessions between Wood, Hyde and guitarist Luke Mark, who lived
     together during the first lockdown; the full band convened in January 2021 to develop new material
     further.
@@ -284,8 +284,8 @@ claims:
 - track: 1
   id: proposed-017
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Intro'' is a 54-second instrumental incorporating klezmer elements and was one of the first
     songs the band wrote, predating their debut album.'
   reviewed: false
@@ -300,8 +300,8 @@ claims:
 - track: 2
   id: proposed-018
   type: trivia
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '''Chaos Space Marine'' got its name from the eponymous miniature figurines in the Warhammer 40,000
     franchise.'
   reviewed: false
@@ -313,8 +313,8 @@ claims:
 - track: 2
   id: proposed-019
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The song's melody draws on glam rock, with lyrics combining grandiose imagery with introspective
     anxiety referencing England and pop culture figures like Billie Eilish.
   reviewed: false
@@ -326,8 +326,8 @@ claims:
 - track: 3
   id: proposed-020
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Concorde'' was inspired by science fiction stories such as Luca and 2012, and the band used
     mandolin to give it an unpredictable, spiky element.'
   reviewed: false
@@ -341,8 +341,8 @@ claims:
 - track: 3
   id: proposed-021
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Gigwise interpreted 'Concorde' as portraying the yearning for a lost relationship through the
     metaphor of the Concorde fallacy.
   author: Gigwise
@@ -355,8 +355,8 @@ claims:
 - track: 4
   id: proposed-022
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Bread Song'' is rooted in baroque pop and post-rock, drawing on Steve Reich''s Music for 18
     Musicians, with the band playing without definitive timing and cues.'
   reviewed: false
@@ -368,8 +368,8 @@ claims:
 - track: 4
   id: proposed-023
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The song's narrator is left feeding on crumbs of the lasting memory of a one-sided affair and
     being kicked out of bed for eating toast.
   reviewed: false
@@ -381,8 +381,8 @@ claims:
 - track: 5
   id: proposed-024
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: While working on 'Good Will Hunting' the band listened to Kurt Vile and blended Midwest emo, jazz,
     and grunge textures, writing two versions with different time signatures that were combined.
   reviewed: false
@@ -398,8 +398,8 @@ claims:
 - track: 6
   id: proposed-025
   type: trivia
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Haldern'' was named after the Germany-based Haldern Pop music festival the band played during
     the pandemic.'
   reviewed: false
@@ -411,8 +411,8 @@ claims:
 - track: 6
   id: proposed-026
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Built on minimalist piano patterns, 'Haldern' crescendos from staccato strings and saxophone,
     with lyrics wrestling with self-pity, and is the only song on the album to originate from an improvisation
     session.
@@ -431,8 +431,8 @@ claims:
 - track: 7
   id: proposed-027
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Mark''s Theme'' is a saxophone-led instrumental written by Lewis Evans following the death
     of his uncle Mark from COVID-19 in 2021.'
   reviewed: false
@@ -444,8 +444,8 @@ claims:
 - track: 7
   id: proposed-028
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The track was described as akin to Tom Waits or Edward Hopper's visual world, according to a comparison
     noted by MusicOMH.
   author: MusicOMH
@@ -457,8 +457,8 @@ claims:
 - track: 8
   id: proposed-029
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '''The Place Where He Inserted the Blade'' is a flute-led track dealing lyrically with trust and
     vulnerability in relationships, and its recording was noted as difficult due to a technical error
     by Wayne.'
@@ -474,8 +474,8 @@ claims:
 - track: 9
   id: proposed-030
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Snow Globes'' is a nearly 10-minute post-rock epic beginning with a repetitive guitar pattern
     that builds tension through harmonising guitar and polyrhythmic drumming, and was inspired by Frank
     Ocean''s ''White Ferrari''.'
@@ -491,8 +491,8 @@ claims:
 - track: 9
   id: proposed-031
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '''Snow Globes'' was performed as early as January 2020 and featured on a 2020 Christmas livestream
     concert with Black Midi, evolving with new elements at each live performance before its first studio
     take was used on the album.'
@@ -506,8 +506,8 @@ claims:
 - track: 10
   id: proposed-032
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Basketball Shoes'' is a twelve-minute closing track structured like a surrealist three-act
     play, containing leitmotifs from ''Concorde'', ''Snow Globes'' and ''Intro'' and climaxing with saxophone,
     violin, and vocals.'
@@ -524,8 +524,8 @@ claims:
 - track: 10
   id: proposed-033
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '''Basketball Shoes'' was one of the band''s earliest songs, predating their debut album, and
     originally described an unhealthy obsession with Charli XCX before its lyrics were changed for the
     final version.'
@@ -539,8 +539,8 @@ claims:
 - track: album
   id: proposed-034
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Isaac Wood described 'Chaos Space Marine', the album's first single, as the best song the band
     had ever written.
   author: Isaac Wood
@@ -552,8 +552,8 @@ claims:
 - track: album
   id: proposed-035
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: meaning
   body: The album's title, finalised on the day of its deadline, refers to how people appear when viewed
     from an airplane, tying into the cover art and the recurring lyrical theme of the Concorde jet.
   reviewed: false
@@ -568,8 +568,8 @@ claims:
 - track: album
   id: proposed-036
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album cover artwork was made by Simon Monk, while promotional material artwork came from the
     band members' own childhood drawings.
   reviewed: false
@@ -581,8 +581,8 @@ claims:
 - track: album
   id: proposed-037
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: Four days before release, Isaac Wood announced his departure from the band citing mental health
     reasons, clarifying he remained on good terms with them.
   reviewed: false
@@ -594,8 +594,8 @@ claims:
 - track: album
   id: proposed-038
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: background
   body: The remaining members said they would not perform music written with Wood after his departure,
     and the planned February tour was cancelled, though a new tour launched in May without him.
   reviewed: false
@@ -610,8 +610,8 @@ claims:
 - track: album
   id: proposed-039
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The band road-tested new material on their 2022 tour that later became the live album Live at
     Bush Hall, and a deluxe edition of Ants from Up There featured songs performed live at the Queen Elizabeth
     Hall.
@@ -628,8 +628,8 @@ claims:
 - track: album
   id: proposed-040
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The album received universal acclaim, averaging a score of 92 on Metacritic and ranking as the
     third-most critically acclaimed album of 2022 according to that site.
   reviewed: false
@@ -643,8 +643,8 @@ claims:
 - track: album
   id: proposed-041
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Will Richards of NME said the band pivoted toward more accessible sounds without sacrificing inventiveness,
     calling the album a future cult classic in light of Wood's departure.
   author: Will Richards
@@ -660,8 +660,8 @@ claims:
 - track: album
   id: proposed-042
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Ian Cohen of Pitchfork praised the album's life-affirming, emo-like sentimentality, comparing
     it to adjacent masterpieces like In the Aeroplane Over the Sea, The Monitor, and Teens of Denial.
   author: Ian Cohen
@@ -676,8 +676,8 @@ claims:
 - track: album
   id: proposed-043
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: AllMusic's Timothy Monger described the album as impressive and rife with forward momentum, but
     preempted by its own self-mythology regarding Wood.
   author: Timothy Monger
@@ -689,8 +689,8 @@ claims:
 - track: album
   id: proposed-044
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Dafydd Jenkins of Loud and Quiet felt the album fell short of its predecessor, with its songs
     leading to interesting trajectories of almost-pop near-misses, and called 'Chaos Space Marine' a low-light.
   author: Dafydd Jenkins
@@ -706,8 +706,8 @@ claims:
 - track: album
   id: proposed-045
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The Line of Best Fit's Kyle Kohner gave the album a perfect score, praising Wood as a clairvoyant
     author of witty, abstract storytelling and the band's wry mouthpiece for a generation of young people.
   author: Kyle Kohner
@@ -720,8 +720,8 @@ claims:
 - track: album
   id: proposed-046
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Tom Morgan of PopMatters applauded the band's bold, progressive compositions and distinguished
     Wood's lyrics as unique, profound, and more contemporarily relevant than those of his indie peers.
   author: Tom Morgan
@@ -735,8 +735,8 @@ claims:
 - track: album
   id: proposed-047
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Damien Morris of The Observer noted that Wood was often the best thing about the band and called
     his voice and lyricism 'a hoot'.
   author: Damien Morris
@@ -749,8 +749,8 @@ claims:
 - track: 10
   id: proposed-048
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Sam Richards of Uncut compared 'Basketball Shoes' favourably to 'Marquee Moon' and Godspeed You!
     Black Emperor, calling it a gut-wrenching epic of Dostoevskian proportions.
   author: Sam Richards
@@ -764,8 +764,8 @@ claims:
 - track: 10
   id: proposed-049
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Kyle Kohner characterized 'Basketball Shoes' emotional impact as devastating yet cleansing.
   author: Kyle Kohner
   reviewed: false
@@ -776,8 +776,8 @@ claims:
 - track: album
   id: proposed-050
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Mark Beaumont of The Independent said the album's grace and ambition would be tough for 2022 to
     top, citing grunge rock crescendos on 'Good Will Hunting' and gargantuan arias on 'Basketball Shoes'
     as highlights.
@@ -794,8 +794,8 @@ claims:
 - track: 2
   id: proposed-051
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '"Chaos Space Marine" was released as the lead single from Ants from Up There on 12 October 2021,
     alongside the album''s announcement.'
   reviewed: false
@@ -810,8 +810,8 @@ claims:
 - track: 2
   id: proposed-052
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Isaac Wood said the song's creation was a fast, whimsical process where the band threw every idea
     they had at it.
   author: Isaac Wood
@@ -827,8 +827,8 @@ claims:
 - track: 2
   id: proposed-053
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Isaac Wood described "Chaos Space Marine" as the best song the band had ever written.
   author: Isaac Wood
   reviewed: false
@@ -839,8 +839,8 @@ claims:
 - track: 2
   id: proposed-054
   type: trivia
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The song's title references the Chaos Space Marine miniatures from the Warhammer 40,000 franchise,
     and its lyrics tell the story of a surrealist character of that name.
   reviewed: false
@@ -856,8 +856,8 @@ claims:
 - track: 2
   id: proposed-055
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: The song's lyrics include quotations from the Smiths and the Bible as Wood contemplates leaving
     London for New York City and the high seas.
   reviewed: false
@@ -869,8 +869,8 @@ claims:
 - track: 2
   id: proposed-056
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The track's melody draws on glam rock as well as classical music and jazz, and at times resembles
     the sound of Arcade Fire.
   reviewed: false
@@ -885,8 +885,8 @@ claims:
 - track: 2
   id: proposed-057
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: The song's opening has been compared to Roxy Music's "Re-Make/Re-Model" and its chorus likened
     to the emphatic "yeahhhhs" on Pink Floyd's The Wall.
   reviewed: false
@@ -901,8 +901,8 @@ claims:
 - track: 2
   id: proposed-058
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The track closes with soft backing vocals from Tyler Hyde and May Kershaw, a piano cadence, and
     a melancholic saxophone part as Lewis Evans slows the tempo.
   reviewed: false
@@ -914,8 +914,8 @@ claims:
 - track: 2
   id: proposed-059
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Matthew Prudham of The Indiependent said the track is masterfully planned and works well despite
     its musical surprises.
   author: Matthew Prudham
@@ -928,8 +928,8 @@ claims:
 - track: 2
   id: proposed-060
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Aran Grover of Exposé wrote that the single presents a more refined sound than the band's debut.
   author: Aran Grover
   reviewed: false
@@ -940,8 +940,8 @@ claims:
 - track: 2
   id: proposed-061
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Dafydd Jenkins of Loud and Quiet called "Chaos Space Marine" a low point on the album, calling
     it a victim of the album's overblown approach, while Niall Doherty of Rolling Stone compared it negatively
     to a high school band showing off for a new teacher.
@@ -958,8 +958,8 @@ claims:
 - track: album
   id: proposed-062
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Ants From Up There was recorded at Chale Abbey Studios on the Isle of Wight with longtime collaborator
     Sergio Maschetzko.
   reviewed: false
@@ -971,8 +971,8 @@ claims:
 - track: album
   id: proposed-063
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The album is the follow-up to the band's 2020 Mercury Prize-nominated debut 'For The First Time'.
   reviewed: false
   sources:
@@ -989,8 +989,8 @@ claims:
 - track: 3
   id: proposed-064
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '''Concorde'' was released as the third single showcased from Ants From Up There, following ''Bread
     Song'' and ''Chaos Space Marine''.'
   reviewed: false
@@ -1006,8 +1006,8 @@ claims:
 - track: 4
   id: proposed-065
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '''Bread Song'' is described as a Steve Reich-inspired single.'
   reviewed: false
   sources:
@@ -1018,8 +1018,8 @@ claims:
 - track: album
   id: proposed-066
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Bassist Tyler Hyde said making the album was such a pleasure that it might be the best thing she's
     ever part of.
   author: Tyler Hyde
@@ -1032,8 +1032,8 @@ claims:
 - track: album
   id: proposed-067
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: The album's release coincides with a large UK tour, including the band's largest headline show
     to date at London's Roundhouse on February 8.
   reviewed: false
@@ -1049,8 +1049,8 @@ claims:
 - track: album
   id: proposed-068
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The band had postponed their remaining 2021 UK and Ireland tour dates due to ongoing illness within
     the band.
   reviewed: false
@@ -1062,8 +1062,8 @@ claims:
 - track: album
   id: proposed-069
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Compared to the debut's breakneck pace, this album favors a colossal slowness that adds greater
     heaviness and spaciousness.
   author: James Kilkenny
@@ -1078,8 +1078,8 @@ claims:
 - track: 1
   id: proposed-070
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The Intro is a more succinct version of the klezmer-centred intro from the debut, segueing fluidly
     into 'Chaos Space Marine'.
   author: James Kilkenny
@@ -1094,8 +1094,8 @@ claims:
 - track: 8
   id: proposed-071
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '''The Place Where He Inserted the Blade'' leans into a bluesy, late-period Dylan influence, inspired
     by his 2020 album.'
   author: James Kilkenny
@@ -1108,8 +1108,8 @@ claims:
 - track: 5
   id: proposed-072
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '''Good Will Hunting'' is described as an electronic-swirling elegy that builds to a gloriously
     filthy skronk.'
   author: James Kilkenny
@@ -1122,8 +1122,8 @@ claims:
 - track: 4
   id: proposed-073
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Wood explained that 'Bread Song' has no time signature and was inspired by Steve Reich's technique
     of letting a musician's breath drive bar length, applied so the band plays without cueing each other.
   body_long: The band adapted Steve Reich's 'Music For 18 Musicians' approach, where a bar's length is
@@ -1141,8 +1141,8 @@ claims:
 - track: 6
   id: proposed-074
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Wood said 'Haldern' was the first time the band wrote a whole song out of jamming.
   author: Wood
   reviewed: false
@@ -1153,8 +1153,8 @@ claims:
 - track: 6
   id: proposed-075
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '''Haldern'' builds from staccato strings, effusive sax and percussive piano into a climax of
     hurried saxophone stabs and piano capturing an improvisatory energy.'
   author: James Kilkenny
@@ -1171,8 +1171,8 @@ claims:
 - track: album
   id: proposed-076
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The review calls the album more melodic and anthemic than ever, capturing the band at a critically
     transformative point.
   author: James Kilkenny
@@ -1185,8 +1185,8 @@ claims:
 - track: album
   id: proposed-077
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: In the same week that Ants From Up There was released, frontman Isaac Wood announced he was leaving
     the band, citing mental health issues.
   reviewed: false
@@ -1198,8 +1198,8 @@ claims:
 - track: album
   id: proposed-078
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: A reviewer described the album as a blow-out open to all-comers, calling it Wood's swansong, and
     said it embraces accessibility compared to the band's debut.
   author: MB
@@ -1214,8 +1214,8 @@ claims:
 - track: 2
   id: proposed-079
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: A critic characterized this track as a glam showtune with a chorus big enough to risk comparison
     to The Killers.
   author: MB
@@ -1228,8 +1228,8 @@ claims:
 - track: 3
   id: proposed-080
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: A reviewer described this song as an alt-folk waltz.
   author: MB
   reviewed: false
@@ -1240,8 +1240,8 @@ claims:
 - track: 8
   id: proposed-081
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: This track is described as a glorious carnival sway-along, part of the album's shift toward more
     accessible, bloom-like arrangements.
   author: MB
@@ -1253,8 +1253,8 @@ claims:
 - track: 5
   id: proposed-082
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: A critic noted this song pairs grunge rock crescendos with imagery of burning starships.
   author: MB
   reviewed: false
@@ -1265,8 +1265,8 @@ claims:
 - track: 10
   id: proposed-083
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The closing track is highlighted for its gargantuan, aria-like vocal moments across its roughly
     12-minute length.
   author: MB
@@ -1278,8 +1278,8 @@ claims:
 - track: album
   id: proposed-084
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: A reviewer compared Isaac Wood's spoken-sung vocal style to a mix of David Byrne, Orlando Weeks
     and a baritone Jarvis Cocker, noting his lyrics were full of pop culture references.
   author: MB
@@ -1292,8 +1292,8 @@ claims:
 - track: album
   id: proposed-085
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: The reviewer noted Wood sings lugubriously about death, technological isolation, a girl's 'Billie
     Eilish style' and the Atkins diet amid shifting time signatures.
   author: MB
@@ -1310,8 +1310,8 @@ claims:
 - track: album
   id: proposed-086
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Isaac Wood left Black Country, New Road before or around the album's release, leaving behind what
     the review calls a profound parting message about the need for human connection.
   reviewed: false
@@ -1323,8 +1323,8 @@ claims:
 - track: album
   id: proposed-087
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The album is credited as the work of a seven-piece band led by frontman Isaac Wood.
   reviewed: false
   sources:
@@ -1338,8 +1338,8 @@ claims:
 - track: 10
   id: proposed-088
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '"Basketball Shoes" is a three-part epic that makes up the final twelve minutes of the record
     and had long been a fan favorite before the album''s release.'
   reviewed: false
@@ -1351,8 +1351,8 @@ claims:
 - track: 3
   id: proposed-089
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"Concorde," described as the record''s centerpiece, builds from a big, billowing sound into a
     euphoric display that contrasts with the grim news delivered in its lyrics.'
   reviewed: false
@@ -1364,8 +1364,8 @@ claims:
 - track: 4
   id: proposed-090
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '"Bread Song" uses everyday domestic details, like a faulty wi-fi connection and half-burned scented
     candles, set against lush, baroque-pop instrumentation.'
   reviewed: false
@@ -1377,8 +1377,8 @@ claims:
 - track: 4
   id: proposed-091
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '"Bread Song" includes an unexpected reference to Billie Eilish amid its otherwise intimate, ambiguous
     imagery.'
   reviewed: false
@@ -1390,8 +1390,8 @@ claims:
 - track: 9
   id: proposed-092
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"Snow Globes" is marked by a frantic percussive breakdown.'
   reviewed: false
   sources:
@@ -1402,8 +1402,8 @@ claims:
 - track: 7
   id: proposed-093
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"Mark''s Theme" is a mournful, largely instrumental piece.'
   reviewed: false
   sources:
@@ -1414,8 +1414,8 @@ claims:
 - track: album
   id: proposed-094
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: meaning
   body: The review connects the album's themes to photographer Wolfgang Tillmans' "Concorde Grid" series,
     which captured the Concorde jet in flight shortly before the aircraft program ended.
   body_long: The reviewer draws a parallel between Isaac Wood's departure and Tillmans' photo project,
@@ -1429,8 +1429,8 @@ claims:
 - track: album
   id: proposed-095
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Frontman Isaac Wood left Black Country, New Road during the lead-up to the album's release, citing
     mental health reasons.
   body_long: His departure was described as a significant blow for the young band, even as his health
@@ -1443,8 +1443,8 @@ claims:
 - track: album
   id: proposed-096
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The band has often been compared to 1990s experimental rock group Slint, though the page argues
     this comparison is largely inaccurate.
   body_long: The two acts are said to share little beyond a patient compositional approach, with Slint's
@@ -1461,8 +1461,8 @@ claims:
 - track: 6
   id: proposed-097
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The song's ending drops the rhythm section, leaving the orchestral instruments alone to build
     toward a gradually synchronizing crescendo.
   reviewed: false
@@ -1474,8 +1474,8 @@ claims:
 - track: album
   id: proposed-098
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The band's musical craft had developed since their previous release, For the First Time, with
     louder and quieter passages both pushed further.
   reviewed: false
@@ -1489,8 +1489,8 @@ claims:
 - track: album
   id: proposed-099
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The album moves between very different musical textures, from trilling klezmer to stately piano
     to cacophonous brass, while still feeling unified.
   body_long: Despite shifting dramatically in style from track to track, the record is described as maintaining
@@ -1507,8 +1507,8 @@ claims:
 - track: album
   id: proposed-100
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Half of the album's ten songs run longer than six minutes.
   reviewed: false
   sources:
@@ -1518,8 +1518,8 @@ claims:
 - track: 2
   id: proposed-101
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Chaos Space Marine is built around string-laden melodrama.
   reviewed: false
   sources:
@@ -1529,8 +1529,8 @@ claims:
 - track: 6
   id: proposed-102
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Haldern features stately piano.
   reviewed: false
   sources:
@@ -1540,8 +1540,8 @@ claims:
 - track: 8
   id: proposed-103
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The Place Where He Inserted the Blade is driven by bluesy guitar.
   reviewed: false
   sources:
@@ -1555,8 +1555,8 @@ claims:
 - track: 9
   id: proposed-104
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Snow Globes is marked by cacophonous brass.
   reviewed: false
   sources:
@@ -1566,8 +1566,8 @@ claims:
 - track: 3
   id: proposed-105
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Isaac Wood delivers a winding narrative as the lyricist on Concorde.
   reviewed: false
   sources:
@@ -1578,8 +1578,8 @@ claims:
 - track: 8
   id: proposed-106
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Isaac Wood delivers a winding narrative as the lyricist on The Place Where He Inserted the Blade.
   reviewed: false
   sources:
@@ -1590,8 +1590,8 @@ claims:
 - track: album
   id: proposed-107
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Somewhere on the album a whispered line references 'Billie Eilish style'.
   reviewed: false
   sources:
@@ -1601,8 +1601,8 @@ claims:
 - track: album
   id: proposed-108
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The reviewer singles out Concorde, Chaos Space Marine and Snow Globes as the tracks to listen
     to.
   reviewed: false
@@ -1613,8 +1613,8 @@ claims:
 - track: album
   id: proposed-109
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: Frontman Isaac Wood unexpectedly left Black Country, New Road shortly before this review of the
     album was published.
   reviewed: false
@@ -1625,8 +1625,8 @@ claims:
 - track: album
   id: proposed-110
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The reviewer calls the album a baroque pop masterpiece, saying the band excels at creating remarkable
     baroque pop soundworlds.
   author: Isaac Wood
@@ -1639,8 +1639,8 @@ claims:
 - track: album
   id: proposed-111
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The reviewer argues the band's playfulness and humour, comparable to Arcade Fire's, is often overlooked
     beneath their intense sound.
   reviewed: false
@@ -1652,8 +1652,8 @@ claims:
 - track: album
   id: proposed-112
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Compared to the band's 2021 debut For the First Time, this album has less free-jazz influence
     but still features abrupt time signature changes and slow-building songs.
   reviewed: false
@@ -1665,8 +1665,8 @@ claims:
 - track: album
   id: proposed-113
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The reviewer recommends listening to the album in a single sitting, repeatedly, to get its full
     effect.
   reviewed: false
@@ -1677,8 +1677,8 @@ claims:
 - track: 10
   id: proposed-114
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: Basketball Shoes, long awaited by fans, functions as a shifting set closer that reprises earlier
     parts of the album and builds to a startling, vicious crescendo.
   reviewed: false
@@ -1690,8 +1690,8 @@ claims:
 - track: 10
   id: proposed-115
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Basketball Shoes had been long-awaited by the band's live audiences before appearing on this album.
   reviewed: false
   sources:
@@ -1702,8 +1702,8 @@ claims:
 - track: album
   id: proposed-116
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: On January 31, Black Country, New Road announced through a letter from Isaac Wood that he would
     no longer be a member of the group.
   body_long: The announcement came just days before the album's release, with the remaining members stating
@@ -1717,8 +1717,8 @@ claims:
 - track: 3
   id: proposed-117
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: Pitchfork's reviewer calls "Concorde" the thematic centerpiece of the album, built around the
     Concorde jet as a metaphor for a doomed, sunk-cost romance.
   reviewed: false
@@ -1730,8 +1730,8 @@ claims:
 - track: album
   id: proposed-118
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Before Wood's departure was announced, the album could be heard as a classic breakup record, with
     the band amplifying his emotional swings.
   reviewed: false
@@ -1742,8 +1742,8 @@ claims:
 - track: album
   id: proposed-119
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Saxophonist Lewis Evans said there would be a clear break between the band's first 18 months and
     the new material that followed, reflecting a new creative direction.
   author: Lewis Evans
@@ -1756,8 +1756,8 @@ claims:
 - track: 1
   id: proposed-120
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The "Intro" lasts only 54 seconds before leading directly into "Chaos Space Marine."
   reviewed: false
   sources:
@@ -1768,8 +1768,8 @@ claims:
 - track: 2
   id: proposed-121
   type: trivia
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: The band itself has called "Chaos Space Marine" the best song they've ever written.
   reviewed: false
   sources:
@@ -1779,8 +1779,8 @@ claims:
 - track: 2
   id: proposed-122
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '"Chaos Space Marine" was released as the album''s lead single in October of the prior year.'
   reviewed: false
   sources:
@@ -1790,8 +1790,8 @@ claims:
 - track: album
   id: proposed-123
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Bassist Tyler Hyde said that while writing Ants From Up There, the band became obsessed with Arcade
     Fire.
   author: Tyler Hyde
@@ -1804,8 +1804,8 @@ claims:
 - track: album
   id: proposed-124
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Drummer Charlie Wayne implied the band set out to write an album full of hits after running up
     debts that put them at serious risk.
   author: Charlie Wayne
@@ -1818,8 +1818,8 @@ claims:
 - track: album
   id: proposed-125
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Of the album's ten songs, two are instrumentals and five run at least six minutes long.
   reviewed: false
   sources:
@@ -1830,8 +1830,8 @@ claims:
 - track: 4
   id: proposed-126
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The placeholder title "Bread Song" reflects the track's origins as an improvised exploration rather
     than a finished, deliberately named composition.
   reviewed: false
@@ -1842,8 +1842,8 @@ claims:
 - track: 6
   id: proposed-127
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '"Haldern" grew out of a 12-minute improvised jam during a half-hour festival livestream, played
     between "Athens, France" and a Weezer cover.'
   reviewed: false
@@ -1855,8 +1855,8 @@ claims:
 - track: 9
   id: proposed-128
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '"Snow Globes" grows from what could have been a one-minute interlude into a full nine-minute
     piece.'
   reviewed: false
@@ -1867,8 +1867,8 @@ claims:
 - track: 10
   id: proposed-129
   type: trivia
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The closing track "Basketball Shoes" has been spoken of with hushed reverence by fans since the
     band's early days and went through numerous versions and rewrites since 2019.
   body_long: The reviewer likens its legendary status among fans to Radiohead's long-bootlegged "True
@@ -1882,8 +1882,8 @@ claims:
 - track: album
   id: proposed-130
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Ants From Up There debuted on the ARIA Top 50 Albums chart at a peak position of number 6 for
     the week of 14 February 2022.
   reviewed: false

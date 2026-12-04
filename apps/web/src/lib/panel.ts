@@ -17,13 +17,9 @@ export function nextTab(available: string[], current: string, key: string): stri
   return current;
 }
 
-export type TabId = "meaning" | "listen" | "album";
+export type TabId = "meaning" | "album";
 
-/**
- * Song tabs exist only when a song is selected; the Album tab is always there. "Listen for" lists
- * the moments worth noticing in a song, so it only appears when the song has some.
- */
-export function availableTabs(hasSong: boolean, hasListenFor = false): TabId[] {
-  if (!hasSong) return ["album"];
-  return hasListenFor ? ["meaning", "listen", "album"] : ["meaning", "album"];
+/** Song tabs exist only when a song is selected; the Album tab is always there. */
+export function availableTabs(hasSong: boolean): TabId[] {
+  return hasSong ? ["meaning", "album"] : ["album"];
 }

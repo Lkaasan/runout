@@ -7,8 +7,8 @@ apple_music_id: '81379261'
 claims:
 - id: auto-021
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"Left Only With Love" closes the album as a weary, resigned farewell, serving as the mirror opposite
     of the opening track''s optimism.'
   author: the Pitchfork reviewer

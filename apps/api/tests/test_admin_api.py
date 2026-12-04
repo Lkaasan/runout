@@ -65,7 +65,8 @@ def test_approve_makes_claim_public(seeded):
     claim = drafts(seeded)["opener-intro"]
     r = patch(seeded, claim, status="approved")
     assert r.status_code == 200 and r.json()["status"] == "approved"
-    assert seeded.get(f"/albums/{SLUG}/tracks/1").json()["between"]["id"] == claim["id"]
+    track = seeded.get(f"/albums/{SLUG}/tracks/1").json()
+    assert claim["id"] in [c["id"] for c in track["claims"]]
 
 
 def test_human_can_approve_flagged_claim_and_reject_others(seeded):

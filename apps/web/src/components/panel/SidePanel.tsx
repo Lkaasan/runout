@@ -4,7 +4,6 @@ import { useSyncExternalStore } from "react";
 import type { AlbumDetail, TrackDetail } from "@/api/client";
 import { availableTabs, nextTab, resolveTab, type TabId } from "@/lib/panel";
 import { AlbumTab } from "./AlbumTab";
-import { ListenForTab } from "./ListenForTab";
 import { MeaningTab } from "./MeaningTab";
 import { usePanel } from "./PanelProvider";
 
@@ -16,7 +15,7 @@ export interface PanelTrack {
   detail: TrackDetail | null;
 }
 
-const LABELS: Record<TabId, string> = { meaning: "Meaning", listen: "Listen for", album: "Album" };
+const LABELS: Record<TabId, string> = { meaning: "Meaning", album: "Album" };
 
 const STORAGE_KEY = "runout.panel.tab";
 const listeners = new Set<() => void>();
@@ -55,7 +54,7 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
 
   const track = tracks.find((t) => t.id === selectedId) ?? null;
   const detail = track?.detail ?? null;
-  const tabIds = availableTabs(detail !== null, (detail?.moments.length ?? 0) > 0);
+  const tabIds = availableTabs(detail !== null);
   const tab = (resolveTab(stored, tabIds) ?? "album") as TabId;
   const songView = track && detail && tab !== "album";
 
@@ -129,7 +128,6 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
       >
         {tab === "album" && <AlbumTab album={album} />}
         {tab === "meaning" && track && detail && <MeaningTab key={track.id} detail={detail} />}
-        {tab === "listen" && track && detail && <ListenForTab key={track.id} detail={detail} />}
       </div>
     </aside>
   );
