@@ -112,11 +112,30 @@ describe("AlbumSession", () => {
     expect(screen.getByRole("link", { name: "Smog" }).getAttribute("href")).toBe("/artist/smog");
   });
 
-  it("shows how many notes each song has, and nothing about playback", () => {
+  it("shows how many notes each song has", () => {
     render(<AlbumSession album={album} details={details} />);
     const row = screen.getByRole("button", { name: /Held/ });
     expect(within(row).getByTitle("1 notes about this song")).toBeTruthy();
-    expect(screen.queryByRole("button", { name: /^Play/ })).toBeNull();
-    expect(screen.queryByRole("region", { name: "Player" })).toBeNull();
+  });
+
+  it("links out to Apple Music for the album and each song that has an ID", () => {
+    const linked = {
+      ...album,
+      apple_music_id: "100",
+      tracks: [{ ...album.tracks[0], apple_music_id: "101" }, album.tracks[1]],
+    };
+    render(<AlbumSession album={linked} details={details} />);
+    expect(screen.getByRole("link", { name: "Listen on Apple Music" }).getAttribute("href")).toBe(
+      "https://music.apple.com/album/100",
+    );
+    expect(
+      screen.getByRole("link", { name: "Listen to Held on Apple Music" }).getAttribute("href"),
+    ).toBe("https://music.apple.com/album/100?i=101");
+    expect(screen.queryByRole("link", { name: "Listen to River Guard on Apple Music" })).toBeNull();
+  });
+
+  it("shows no listening link without an Apple Music ID", () => {
+    render(<AlbumSession album={album} details={details} />);
+    expect(screen.queryByRole("link", { name: /Apple Music/ })).toBeNull();
   });
 });
