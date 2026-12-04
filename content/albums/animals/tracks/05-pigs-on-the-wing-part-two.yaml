@@ -1,12 +1,11 @@
 number: 5
 title: "Pigs on the Wing (Part Two)"
 duration: "1:24"
-between:
-  claim: pow2-intro
 claims:
   - id: pow2-intro
     type: fact
-    depth: listen
+    topic: making
+    depth: summary
     body: "The second half of the bookend: the same gentle song, after three songs of anger."
     sources:
       - ref: wiki-pigs-wing
@@ -14,8 +13,8 @@ claims:
 
   - id: pow2-reading
     type: interpretation
-    phase: during
-    depth: listen
+    topic: meaning
+    depth: summary
     author: Brice Ezell, Consequence of Sound (2017)
     body: "Part Two reminds us that people find ways to stick together under a harsh, capitalist order."
     sources:

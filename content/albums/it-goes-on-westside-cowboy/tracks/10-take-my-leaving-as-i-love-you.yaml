@@ -7,8 +7,8 @@ apple_music_id: '6767652052'
 claims:
 - id: auto-010
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '"Take My Leaving As I Love You" kept an early, stripped-down take from pre-production because
     the other members insisted on it.'
   reviewed: true
@@ -19,8 +19,8 @@ claims:
       on keeping'
 - id: auto-051
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Take My Leaving As I Love You'' is a country-flecked ballad showing the band''s softer side.'
   reviewed: true
   sources:
@@ -30,8 +30,8 @@ claims:
       into balladry with genuinely stunning results
 - id: auto-084
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: Carter describes the song's couplets as quietly heartwrenching with a Cohen-esque quality.
   author: Daisy Carter
   reviewed: true

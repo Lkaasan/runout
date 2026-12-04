@@ -7,8 +7,8 @@ apple_music_id: '1586070261'
 claims:
 - id: auto-012
   type: trivia
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '''Chaos Space Marine'' got its name from the eponymous miniature figurines in the Warhammer 40,000
     franchise.'
   reviewed: true
@@ -19,8 +19,8 @@ claims:
       40,000 franchise'
 - id: auto-013
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The song's melody draws on glam rock, with lyrics combining grandiose imagery with introspective
     anxiety referencing England and pop culture figures like Billie Eilish.
   reviewed: true
@@ -31,8 +31,8 @@ claims:
       with introspective anxiety that references England and pop culture figures like Billie Eilish
 - id: auto-043
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '"Chaos Space Marine" was released as the lead single from Ants from Up There on 12 October 2021,
     alongside the album''s announcement.'
   reviewed: true
@@ -46,8 +46,8 @@ claims:
       Up There.
 - id: auto-044
   type: trivia
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The song's title references the Chaos Space Marine miniatures from the Warhammer 40,000 franchise,
     and its lyrics tell the story of a surrealist character of that name.
   reviewed: true
@@ -62,8 +62,8 @@ claims:
       Warhammer 40,000.
 - id: auto-045
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: The song's lyrics include quotations from the Smiths and the Bible as Wood contemplates leaving
     London for New York City and the high seas.
   reviewed: true
@@ -74,8 +74,8 @@ claims:
       from the Smiths ("though England is mine") and the Bible
 - id: auto-046
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The track's melody draws on glam rock as well as classical music and jazz, and at times resembles
     the sound of Arcade Fire.
   reviewed: true
@@ -89,8 +89,8 @@ claims:
     excerpt: The track at times resembles the sound of the band Arcade Fire.
 - id: auto-047
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The track closes with soft backing vocals from Tyler Hyde and May Kershaw, a piano cadence, and
     a melancholic saxophone part as Lewis Evans slows the tempo.
   reviewed: true
@@ -101,8 +101,8 @@ claims:
       piano cadence from Kershaw, and a melancholic saxophone sigh as Lewis Evans slows the tempo.
 - id: auto-048
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Matthew Prudham of The Indiependent said the track is masterfully planned and works well despite
     its musical surprises.
   author: Matthew Prudham
@@ -114,8 +114,8 @@ claims:
       its musical surprises, it works very well.
 - id: auto-049
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Aran Grover of Exposé wrote that the single presents a more refined sound than the band's debut.
   author: Aran Grover
   reviewed: true
@@ -125,8 +125,8 @@ claims:
     excerpt: BCNR with this single present a perhaps more refined sound than their debut
 - id: auto-062
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: A critic characterized this track as a glam showtune with a chorus big enough to risk comparison
     to The Killers.
   author: MB
@@ -138,8 +138,8 @@ claims:
       Space Marine”)
 - id: auto-080
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Chaos Space Marine is built around string-laden melodrama.
   reviewed: true
   sources:
@@ -148,8 +148,8 @@ claims:
     excerpt: string-laden melodrama (Chaos Space Marine)
 - id: auto-090
   type: trivia
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: The band itself has called "Chaos Space Marine" the best song they've ever written.
   reviewed: true
   sources:
@@ -158,8 +158,8 @@ claims:
     excerpt: barging right into what the band has called the “best song we’ve ever written.”
 - id: auto-091
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '"Chaos Space Marine" was released as the album''s lead single in October of the prior year.'
   reviewed: true
   sources:

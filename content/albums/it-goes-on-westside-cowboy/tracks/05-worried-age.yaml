@@ -7,8 +7,8 @@ apple_music_id: '6767652042'
 claims:
 - id: auto-012
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '"Worried Age" started as a ten-minute piece influenced by LCD Soundsystem and New Order before
     being shortened, with Future Islands'' In Evening Air becoming a reference as it was finished.'
   reviewed: true
@@ -22,8 +22,8 @@ claims:
     excerpt: As they completed the song, Future Islands' In Evening Air became a reference for it.
 - id: auto-049
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Worried Age'' is described as a thunderous, racket-like track.'
   reviewed: true
   sources:
@@ -32,8 +32,8 @@ claims:
     excerpt: ‘Worried Age’ is a thunderous racket
 - id: auto-078
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Carter hears echoes of The Wedding Present in this song's galloping, fast-paced guitars.
   author: Daisy Carter
   reviewed: true
@@ -43,8 +43,8 @@ claims:
     excerpt: they channel The Wedding Present with galloping, mile-a-minute guitars (‘Worried Age’)
 - id: auto-083
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Carter compares bassist Aoife Anson O'Connell's vocal on this song to Adrianne Lenker's.
   author: Daisy Carter
   reviewed: true

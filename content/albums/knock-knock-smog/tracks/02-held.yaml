@@ -7,8 +7,8 @@ apple_music_id: '81379243'
 claims:
 - id: auto-004
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Held" was released as the first single from Knock Knock.'
   reviewed: true
   sources:
@@ -17,8 +17,8 @@ claims:
     excerpt: '"Held" was the first single from Knock Knock.'
 - id: auto-005
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: legacy
   body: Indie rock band Spoon has covered "Held" live and included the cover on their 2022 album Lucifer
     on the Sofa; the song also featured in a 2008 Cadillac Escalade ad.
   reviewed: true
@@ -33,8 +33,8 @@ claims:
       2008 Cadillac Escalade.
 - id: auto-023
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '"Held" is described as a song about contentment and trust, climaxing in a line about moving away
     from within the reach of oneself for the first time.'
   author: the Pitchfork reviewer
@@ -46,8 +46,8 @@ claims:
       baby.”
 - id: auto-042
   type: trivia
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Held," a propulsive celebration of intimacy, later ended up soundtracking a car commercial featuring
     Bob Dylan.'
   reviewed: true
