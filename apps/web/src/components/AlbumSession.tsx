@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { AlbumDetail, TrackDetail } from "@/api/client";
 import { formatMs } from "@/lib/format";
+import { appleMusicAlbumUrl, appleMusicTrackUrl } from "@/lib/listen";
 import { trackKey } from "@/lib/tracks";
 import { AlbumCover } from "./AlbumCover";
 import { PanelProvider, usePanel } from "./panel/PanelProvider";
@@ -27,6 +28,8 @@ export function AlbumSession({
     detail: details[i] ?? null,
   }));
 
+  const albumUrl = appleMusicAlbumUrl(album.apple_music_id);
+
   return (
     <PanelProvider tracks={panelTracks} initialId={initialTrackId}>
       <main className="mx-auto max-w-6xl px-6 pb-24 pt-12">
@@ -48,6 +51,13 @@ export function AlbumSession({
               </Link>
               {album.release_date ? ` · ${album.release_date.slice(0, 4)}` : ""}
             </p>
+            {albumUrl && (
+              <p className="mt-2 text-sm">
+                <ListenLink href={albumUrl} className="text-neutral-400 hover:text-neutral-100">
+                  Listen on Apple Music <span aria-hidden="true">↗</span>
+                </ListenLink>
+              </p>
+            )}
           </div>
         </header>
 
@@ -63,6 +73,7 @@ export function AlbumSession({
                   title={t.title}
                   durationMs={album.tracks[i].duration_ms}
                   notes={t.detail?.claims.length ?? 0}
+                  listenUrl={appleMusicTrackUrl(album.apple_music_id, album.tracks[i].apple_music_id)}
                 />
               ))}
             </ol>
@@ -99,6 +110,7 @@ function TrackRow({
   title,
   durationMs,
   notes,
+  listenUrl,
 }: {
   id: string;
   number: number;
@@ -106,12 +118,13 @@ function TrackRow({
   durationMs: number | null;
   /** How many approved claims we have about this song. */
   notes: number;
+  listenUrl: string | null;
 }) {
   const { selectedId, select } = usePanel();
   const selected = selectedId === id;
 
   return (
-    <li>
+    <li className="flex items-center gap-1">
       <button
         type="button"
         onClick={() => {
@@ -120,7 +133,7 @@ function TrackRow({
         }}
         aria-current={selected ? "true" : undefined}
         title="Read about this song"
-        className={`flex w-full items-center gap-4 rounded-lg px-3 py-2 text-left hover:bg-neutral-900 ${
+        className={`flex min-w-0 flex-1 items-center gap-4 rounded-lg px-3 py-2 text-left hover:bg-neutral-900 ${
           selected ? "bg-neutral-900" : ""
         }`}
       >
@@ -144,6 +157,41 @@ function TrackRow({
           <span className="tabular-nums text-neutral-500">{formatMs(durationMs)}</span>
         )}
       </button>
+      {listenUrl && (
+        <ListenLink
+          href={listenUrl}
+          label={`Listen to ${title} on Apple Music`}
+          className="rounded-lg px-2 py-2 text-neutral-500 hover:bg-neutral-900 hover:text-neutral-100"
+        >
+          <span aria-hidden="true">↗</span>
+        </ListenLink>
+      )}
     </li>
+  );
+}
+
+/** Listening happens elsewhere: a plain outbound link, no embed. */
+function ListenLink({
+  href,
+  label,
+  className,
+  children,
+}: {
+  href: string;
+  label?: string;
+  className: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={label}
+      title={label}
+      className={className}
+    >
+      {children}
+    </a>
   );
 }

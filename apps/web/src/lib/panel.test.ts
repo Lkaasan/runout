@@ -10,7 +10,7 @@ describe("resolveTab", () => {
     expect(resolveTab(null, ["album"])).toBe("album");
     expect(resolveTab(null, [])).toBeNull();
   });
-  it("forgets tabs from the old player layout", () => {
+  it("forgets tabs from an older layout", () => {
     expect(resolveTab("now", availableTabs(true))).toBe("meaning");
   });
 });
