@@ -1,5 +1,7 @@
 # Plan: the side panel and its tabs
 
+> **Superseded (2026-12-04)** by the [reference pivot plan](../reference-pivot/plan.md). Kept as a record; do not build from it.
+
 ## Context
 
 Playback now exists (PR #4: `PlaybackProvider`, `FakePlayer`, `MusicKitPlayer`, `PlayerBar`). The album page is still one long scrolling column that prints every track's content inline. The product vision is different: press play, and a panel beside the player shows what you can read about the song that is playing, split into tabs. This plan settles what the panel does and what the first tabs are, and slices the work so each slice is one PR.

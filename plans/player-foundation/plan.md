@@ -1,5 +1,7 @@
 # Plan: play an album (Milestone 4 + a minimal player UI)
 
+> **Superseded (2026-12-04)** by the [reference pivot plan](../reference-pivot/plan.md). Kept as a record; do not build from it.
+
 ## Context
 
 The app can show an album's content (Milestones 1–3, merged) but cannot play anything. The feature list in the original plan didn't make it to this computer, so for now the goal is narrow: **get the app to a state where an album can be played start to finish.** This is [PLAN.md](../../Documents/Projects/runout/docs/PLAN.md) Milestone 4 (player foundation), plus just enough UI on the existing album page to use it. The timed phases, moment cards, lyrics, entity pages, admin UI and PWA (Milestones 5–8) stay out.
