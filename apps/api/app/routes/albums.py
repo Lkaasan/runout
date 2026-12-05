@@ -34,6 +34,16 @@ def _credits(session: Session, **where) -> list[CreditOut]:
     return [CreditOut(person=c.person.name, role=c.role) for c in rows]
 
 
+def _links(session: Session, from_type: EntityType, from_id: int, depth: Depth | None):
+    rows = session.scalars(
+        select(Link)
+        .where(Link.from_type == from_type, Link.from_id == from_id)
+        .options(ser.selectinload(Link.claim).options(ser.CLAIM_LOAD))
+        .order_by(Link.id)
+    )
+    return [out for link in rows if (out := ser.link_out(link, depth))]
+
+
 @router.get("/albums")
 def list_albums(session: SessionDep) -> list[AlbumSummary]:
     """Curated album shelf."""
@@ -43,7 +53,7 @@ def list_albums(session: SessionDep) -> list[AlbumSummary]:
 
 @router.get("/albums/{slug}")
 def get_album(slug: str, session: SessionDep, depth: Depth | None = None) -> AlbumDetail:
-    """Album, tracklist, credits and the claims about the album and its artist (approved only)."""
+    """Album, tracklist, credits, links and claims about the album and artist (approved only)."""
     album = _album(session, slug)
     subjects = [(EntityType.artist, album.artist_id), (EntityType.album, album.id)]
 
@@ -58,6 +68,7 @@ def get_album(slug: str, session: SessionDep, depth: Depth | None = None) -> Alb
         tracks=[TrackSummary.model_validate(t, from_attributes=True) for t in album.tracks],
         credits=_credits(session, album_id=album.id),
         claims=[ser.claim_out(c) for c in ser.public_claims(session, subjects, depth=depth)],
+        links=_links(session, EntityType.album, album.id, depth),
     )
 
 
@@ -73,12 +84,6 @@ def get_track(
     if track is None:
         raise HTTPException(404, f"No track {number} on '{slug}'")
 
-    links = session.scalars(
-        select(Link)
-        .where(Link.from_type == EntityType.track, Link.from_id == track.id)
-        .options(ser.selectinload(Link.claim).options(ser.CLAIM_LOAD))
-        .order_by(Link.id)
-    )
     return TrackDetail(
         **TrackSummary.model_validate(track, from_attributes=True).model_dump(),
         isrc=track.isrc,
@@ -88,5 +93,5 @@ def get_track(
             for c in ser.public_claims(session, [(EntityType.track, track.id)], depth=depth)
         ],
         credits=_credits(session, track_id=track.id),
-        links=[out for link in links if (out := ser.link_out(link, depth))],
+        links=_links(session, EntityType.track, track.id, depth),
     )

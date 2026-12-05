@@ -4,10 +4,11 @@ import Link from "next/link";
 import type { AlbumDetail, TrackDetail } from "@/api/client";
 import { formatMs } from "@/lib/format";
 import { appleMusicAlbumUrl, appleMusicTrackUrl } from "@/lib/listen";
+import { revealPanel } from "@/lib/panel";
 import { trackKey } from "@/lib/tracks";
 import { AlbumCover } from "./AlbumCover";
 import { PanelProvider, usePanel } from "./panel/PanelProvider";
-import { type PanelTrack, selectPanelTab, SidePanel } from "./panel/SidePanel";
+import { PANEL_ID, type PanelTrack, selectPanelTab, SidePanel } from "./panel/SidePanel";
 
 /** The album page: the tracklist on the left, everything we know on the right. */
 export function AlbumSession({
@@ -32,17 +33,17 @@ export function AlbumSession({
 
   return (
     <PanelProvider tracks={panelTracks} initialId={initialTrackId}>
-      <main className="mx-auto max-w-6xl px-6 pb-24 pt-12">
+      <main className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6">
         <nav className="text-sm text-neutral-400">
           <Link href="/" className="hover:text-neutral-100">
             ← Albums
           </Link>
         </nav>
 
-        <header className="mt-8 flex items-end gap-5">
-          <AlbumCover url={album.artwork_url} title={album.title} className="size-32" />
+        <header className="mt-8 flex items-end gap-4 sm:gap-5">
+          <AlbumCover url={album.artwork_url} title={album.title} className="size-24 sm:size-32" />
           <div className="min-w-0">
-            <h1 className="text-4xl font-semibold tracking-tight">
+            <h1 className="break-words text-3xl font-semibold tracking-tight sm:text-4xl">
               <AlbumTitle title={album.title} />
             </h1>
             <p className="mt-1 text-lg text-neutral-400">
@@ -61,7 +62,7 @@ export function AlbumSession({
           </div>
         </header>
 
-        <div className="mt-8 grid items-start gap-8 lg:grid-cols-[22rem_minmax(0,1fr)]">
+        <div className="mt-8 grid grid-cols-[minmax(0,1fr)] items-start gap-8 lg:grid-cols-[22rem_minmax(0,1fr)]">
           <section aria-label="Tracklist" className="lg:sticky lg:top-6">
             <h2 className="text-sm uppercase tracking-widest text-neutral-500">Tracks</h2>
             <ol className="mt-3 space-y-1">
@@ -94,7 +95,7 @@ function AlbumTitle({ title }: { title: string }) {
       type="button"
       onClick={() => {
         select(null);
-        selectPanelTab("album");
+        selectPanelTab("overview");
       }}
       title="About the album"
       className="text-left hover:text-neutral-300"
@@ -129,7 +130,7 @@ function TrackRow({
         type="button"
         onClick={() => {
           select(id);
-          selectPanelTab("meaning");
+          revealPanel(document.getElementById(PANEL_ID));
         }}
         aria-current={selected ? "true" : undefined}
         title="Read about this song"

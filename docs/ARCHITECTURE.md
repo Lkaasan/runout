@@ -2,7 +2,7 @@
 
 How the app is built today. For direction see the [reference pivot plan](../plans/reference-pivot/plan.md); [PLAN.md](PLAN.md) is the original foundations plan.
 
-**Status:** Runout is a sourced reference for albums, artists and the music industry. You can search, browse artists and albums, pick a song and read what we know about it, with sources. Listening happens elsewhere: albums and songs link out to Apple Music. The panel has **Meaning** and **Album** tabs; the Overview, Making, Connections and Sources tabs (slice 4) and labels and studios (slice 5) are not built yet.
+**Status:** Runout is a sourced reference for albums, artists and the music industry. You can search, browse artists and albums, pick a song and read what we know about it, with sources. Listening happens elsewhere: albums and songs link out to Apple Music. The information panel has **Overview**, **Meaning**, **Making**, **Connections** and **Sources** tabs for the album or the selected song. Labels and studios (slice 5) are not built yet.
 
 ## System overview
 
@@ -77,8 +77,8 @@ runout/
 │       └── src/
 │           ├── app/                 Routes: /, /search, /artist/[slug], /album/[slug]
 │           ├── api/                 client.ts (typed client), schema.d.ts (generated)
-│           ├── components/          AlbumSession, SearchBox, cards, ClaimCard, ClaimList, panel/
-│           └── lib/                 format, panel, meaning, search, tracks, listen (outbound links)
+│           ├── components/          AlbumSession, SearchBox, cards, ClaimCard, ClaimList, panel/ (one file per tab)
+│           └── lib/                 format, panel, meaning, sources, search, tracks, listen (outbound links)
 ├── content/albums/<slug>/
 │   ├── album.yaml                   Artist, album, credits, album and artist claims
 │   ├── sources.yaml                 Sources that claims cite
@@ -203,7 +203,7 @@ sequenceDiagram
     N->>A: GET /albums/placeholder-album
     A->>S: approved claims on the album and artist
     S->>DB: SELECT ... WHERE status = approved
-    A-->>N: AlbumDetail (tracks, credits, claims)
+    A-->>N: AlbumDetail (tracks, credits, claims, links)
     loop each track (in parallel)
         N->>A: GET /albums/slug/tracks/N
         A-->>N: TrackDetail (claims, credits, links)
@@ -212,7 +212,18 @@ sequenceDiagram
 ```
 
 - The page fetches everything at every depth and the UI decides what to fold away. The API's `depth` filter exists but the web app does not use it.
-- `AlbumSession` (client) wraps the page in `PanelProvider`. The tracklist is on the left (each song shows how many notes we have) and the information panel on the right. Nothing is selected at first, so the panel shows the **Album** tab (claims grouped by topic, then credits). Picking a song opens **Meaning** (every approved claim on the track, grouped by who is speaking). The selected song is mirrored in the address as `?track=N`.
+- `AlbumSession` (client) wraps the page in `PanelProvider`. The tracklist is on the left (each song shows how many notes we have) and the information panel on the right; on narrow screens they stack, and picking a song scrolls the panel into view. The selected song is mirrored in the address as `?track=N`.
+- The panel's tabs describe whatever is selected, the album (nothing selected) or one song:
+
+| Tab | Shows | Offered when |
+|-----|-------|--------------|
+| Overview | Claims with topic background, reception or legacy | always |
+| Meaning | Claims with topic meaning, grouped by who is speaking | there is one |
+| Making | Claims with topic making, then credits | there is either |
+| Connections | `Link`s starting at the album or song | there is one |
+| Sources | Every source behind the claims, primary first, with the claims it backs or disputes | there is a claim |
+
+- The last tab used is remembered in `localStorage`. If the new selection lacks it, a song falls back to Meaning and then Overview; the album falls back to Overview.
 - "Listen on Apple Music" links are built from the stored Apple Music IDs (`lib/listen.ts`) and only show when the album has one.
 - The typed client (`api.GET("/albums/{slug}", ...)`) is generated from the API schema, so a mismatch is a TypeScript error.
 - Pages are server-rendered with `cache: "no-store"`, so newly approved claims show up on the next load.
@@ -259,7 +270,7 @@ CI "client" job re-runs pnpm gen:api and fails on any git diff
 |--------|------|------|---------|
 | GET | `/health` | none | `{status: "ok"}` |
 | GET | `/albums` | none | Shelf of albums |
-| GET | `/albums/{slug}` | none | Album, tracklist, credits, album and artist claims |
+| GET | `/albums/{slug}` | none | Album, tracklist, credits, album links, album and artist claims |
 | GET | `/albums/{slug}/tracks/{number}` | none | Track with claims, credits, links (`?disc=` optional) |
 | GET | `/search?q=` | none | Artists and albums by name |
 | GET | `/artists`, `/artists/{slug}` | none | Artists, and one with their albums and claims |
@@ -289,7 +300,7 @@ Requirements: Node 22.12 or newer, pnpm, uv. Docker is optional.
 ## Testing and CI
 
 - **API:** pytest against in-memory SQLite. Covers each claim rule, the importer (including broken YAML errors and idempotent re-import), that migrations match the models, that constraint names are unique under the Postgres dialect, public endpoints (drafts and rejected claims never leak, depth filter) and admin endpoints (auth, rule enforcement).
-- **Web:** Vitest for helpers, ESLint, and a production build.
+- **Web:** Vitest for helpers and components (each tab empty and populated), ESLint, and a production build.
 - **CI** (`.github/workflows/ci.yml`), on every PR:
   - `api`: ruff, pytest, then migrations and a double import against a real Postgres service.
   - `web`: lint, test, build.
@@ -299,6 +310,5 @@ Requirements: Node 22.12 or newer, pnpm, uv. Docker is optional.
 
 | Next | Adds |
 |------|------|
-| Slice 4 | Album page tabs by topic: Overview, Meaning, Making, Connections, Sources |
 | Slice 5 | Labels and studios, label and person pages |
 | Later | Admin review UI, hosting, photos and performances (see [FEATURES.md](FEATURES.md)) |
