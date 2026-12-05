@@ -1,12 +1,11 @@
 """Reads and validates an album's seed files. Reports file, path and reason for every error."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
 from pydantic import BaseModel, ValidationError
 
-from app.models.enums import Phase
 from app.services.seed_schema import AlbumSeed, SourceSeed, SourcesFile, TrackSeed
 
 
@@ -32,8 +31,6 @@ class AlbumBundle:
     album: AlbumSeed
     sources: list[SourceSeed]
     tracks: list[TrackSeed]
-    # claim id -> resolved phase
-    phases: dict[str, Phase] = field(default_factory=dict)
 
 
 def _format_path(loc: tuple) -> str:
@@ -115,7 +112,6 @@ def _check_references(
 
     claim_ids: dict[str, str] = {}
     seen_tracks: dict[tuple[int, int], str] = {}
-    all_claims: list = []
     groups = [(album_file, bundle.album.claims)] + [(rel, t.claims) for rel, t in tracks]
     for rel, claims in groups:
         for i, claim in enumerate(claims):
@@ -128,7 +124,6 @@ def _check_references(
                     )
                 )
             claim_ids[claim.id] = rel
-            all_claims.append((rel, f"claims[{i}]", claim))
             for j, cs in enumerate(claim.sources):
                 if cs.ref not in source_ids:
                     errors.append(
@@ -137,13 +132,9 @@ def _check_references(
                         )
                     )
 
-    used_as: dict[str, set[Phase]] = {}
-
-    def use(rel: str, path: str, claim_id: str, phase: Phase | None) -> None:
+    def check_claim(rel: str, path: str, claim_id: str) -> None:
         if claim_id not in claim_ids:
             errors.append(SeedError(rel, path, f"unknown claim '{claim_id}'"))
-        elif phase:
-            used_as.setdefault(claim_id, set()).add(phase)
 
     for rel, t in tracks:
         key = (t.disc, t.number)
@@ -152,43 +143,9 @@ def _check_references(
                 SeedError(rel, "number", f"duplicate track {t.number} (also {seen_tracks[key]})")
             )
         seen_tracks[key] = rel
-        if t.between:
-            use(rel, "between.claim", t.between.claim, Phase.between)
-        for i, m in enumerate(t.moments):
-            use(rel, f"moments[{i}].claim", m.claim, Phase.during)
-        for i, a in enumerate(t.annotations):
-            use(rel, f"annotations[{i}].claim", a.claim, Phase.during)
         for i, link in enumerate(t.links):
             if link.claim:
-                use(rel, f"links[{i}].claim", link.claim, None)
+                check_claim(rel, f"links[{i}].claim", link.claim)
     for i, link in enumerate(bundle.album.links):
         if link.claim:
-            use(album_file, f"links[{i}].claim", link.claim, None)
-
-    for rel, path, claim in all_claims:
-        needed = used_as.get(claim.id, set())
-        if len(needed) > 1:
-            errors.append(
-                SeedError(rel, path, "used in conflicting phases: " + ", ".join(sorted(needed)))
-            )
-        elif needed:
-            (phase,) = needed
-            if claim.phase and claim.phase != phase:
-                errors.append(
-                    SeedError(
-                        rel,
-                        f"{path}.phase",
-                        f"claim is used as '{phase}' but declares '{claim.phase}'",
-                    )
-                )
-            bundle.phases[claim.id] = phase
-        elif claim.phase:
-            bundle.phases[claim.id] = claim.phase
-        else:
-            errors.append(
-                SeedError(
-                    rel,
-                    f"{path}.phase",
-                    "phase is required for a claim not used by a moment, annotation or 'between'",
-                )
-            )
+            check_claim(album_file, f"links[{i}].claim", link.claim)

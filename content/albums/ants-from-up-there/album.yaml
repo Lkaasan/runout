@@ -13,8 +13,8 @@ artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/6a/c6/8f6ac
 claims:
 - id: auto-001
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The album was recorded at Chale Abbey on the Isle of Wight and produced by the band's live sound
     engineer Sergio Maschetzko.
   reviewed: true
@@ -25,8 +25,8 @@ claims:
       engineer Sergio Maschetzko
 - id: auto-002
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: It is the final album to feature lead vocalist and guitarist Isaac Wood, who announced his departure
     four days before release.
   reviewed: true
@@ -37,8 +37,8 @@ claims:
       from the band four days prior to the album's release
 - id: auto-003
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album was written during COVID-19 lockdowns and road-tested during brief touring in support
     of the band's debut album.
   reviewed: true
@@ -49,8 +49,8 @@ claims:
       of the debut album, For the First Time (2021)
 - id: auto-004
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: 'It was preceded by four singles: ''Chaos Space Marine'', ''Bread Song'', ''Concorde'' and ''Snow
     Globes''.'
   reviewed: true
@@ -60,8 +60,8 @@ claims:
     excerpt: 'was preceded by four singles: "Chaos Space Marine", "Bread Song", "Concorde" and "Snow Globes"'
 - id: auto-005
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The album became the band's highest-charting, debuting at number 3 on the UK Albums Chart and
     reaching the top 10 in Australia, Germany and the Netherlands.
   reviewed: true
@@ -72,8 +72,8 @@ claims:
       Albums Chart and reaching the top 10 in Australia, Germany and the Netherlands
 - id: auto-006
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: A deluxe edition featuring live songs was released about four months after the original album.
   reviewed: true
   sources:
@@ -82,8 +82,8 @@ claims:
     excerpt: A deluxe edition of the album featuring live songs was released four months after
 - id: auto-007
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Recording took place over three weeks at Chale Abbey Studios with Sergio Maschetzko, the band's
     live sound engineer, producing despite never having produced an album before.
   reviewed: true
@@ -97,8 +97,8 @@ claims:
       the band wanted to capture their material in a live setting
 - id: auto-009
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album draws on post-rock, chamber pop and indie rock, with the band citing influences including
     Arcade Fire's Funeral, Sufjan Stevens' Illinois, Arthur Russell's Iowa Dream and Billie Eilish's Happier
     Than Ever.
@@ -111,8 +111,8 @@ claims:
       Happier Than Ever (2021)
 - id: auto-010
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Many tracks stemmed from writing sessions between Wood, Hyde and guitarist Luke Mark, who lived
     together during the first lockdown; the full band convened in January 2021 to develop new material
     further.
@@ -128,8 +128,8 @@ claims:
       own constituent parts" to songs
 - id: auto-027
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: meaning
   body: The album's title, finalised on the day of its deadline, refers to how people appear when viewed
     from an airplane, tying into the cover art and the recurring lyrical theme of the Concorde jet.
   reviewed: true
@@ -143,8 +143,8 @@ claims:
       cover and the recurring lyrical theme of the Concorde jet
 - id: auto-028
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album cover artwork was made by Simon Monk, while promotional material artwork came from the
     band members' own childhood drawings.
   reviewed: true
@@ -155,8 +155,8 @@ claims:
       came from the band members' childhood drawings
 - id: auto-029
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: Four days before release, Isaac Wood announced his departure from the band citing mental health
     reasons, clarifying he remained on good terms with them.
   reviewed: true
@@ -167,8 +167,8 @@ claims:
       mental health reasons. He clarified he was still on good terms with the band
 - id: auto-030
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: background
   body: The remaining members said they would not perform music written with Wood after his departure,
     and the planned February tour was cancelled, though a new tour launched in May without him.
   reviewed: true
@@ -182,8 +182,8 @@ claims:
       another tour that concluded in September
 - id: auto-031
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The band road-tested new material on their 2022 tour that later became the live album Live at
     Bush Hall, and a deluxe edition of Ants from Up There featured songs performed live at the Queen Elizabeth
     Hall.
@@ -199,8 +199,8 @@ claims:
       the Queen Elizabeth Hall
 - id: auto-032
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The album received universal acclaim, averaging a score of 92 on Metacritic and ranking as the
     third-most critically acclaimed album of 2022 according to that site.
   reviewed: true
@@ -213,8 +213,8 @@ claims:
     excerpt: it was the third-most critically acclaimed album of 2022
 - id: auto-033
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Will Richards of NME said the band pivoted toward more accessible sounds without sacrificing inventiveness,
     calling the album a future cult classic in light of Wood's departure.
   author: Will Richards
@@ -229,8 +229,8 @@ claims:
     excerpt: declaring it "truly remarkable" and a "future cult classic" in the wake of Wood's departure
 - id: auto-034
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Ian Cohen of Pitchfork praised the album's life-affirming, emo-like sentimentality, comparing
     it to adjacent masterpieces like In the Aeroplane Over the Sea, The Monitor, and Teens of Denial.
   author: Ian Cohen
@@ -244,8 +244,8 @@ claims:
       Teens of Denial"
 - id: auto-035
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: AllMusic's Timothy Monger described the album as impressive and rife with forward momentum, but
     preempted by its own self-mythology regarding Wood.
   author: Timothy Monger
@@ -256,8 +256,8 @@ claims:
     excerpt: an impressive one, rife with forward momentum but preempted by its own self-mythology
 - id: auto-036
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Dafydd Jenkins of Loud and Quiet felt the album fell short of its predecessor, with its songs
     leading to interesting trajectories of almost-pop near-misses, and called 'Chaos Space Marine' a low-light.
   author: Dafydd Jenkins
@@ -272,8 +272,8 @@ claims:
     excerpt: Jenkins also called "Chaos Space Marine" a low-light of the album
 - id: auto-037
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The Line of Best Fit's Kyle Kohner gave the album a perfect score, praising Wood as a clairvoyant
     author of witty, abstract storytelling and the band's wry mouthpiece for a generation of young people.
   author: Kyle Kohner
@@ -285,8 +285,8 @@ claims:
       upon his position as "the wry mouthpiece of a band... keenly speaking to a generation of young people"
 - id: auto-038
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Tom Morgan of PopMatters applauded the band's bold, progressive compositions and distinguished
     Wood's lyrics as unique, profound, and more contemporarily relevant than those of his indie peers.
   author: Tom Morgan
@@ -299,8 +299,8 @@ claims:
       relevance"
 - id: auto-039
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Damien Morris of The Observer noted that Wood was often the best thing about the band and called
     his voice and lyricism 'a hoot'.
   author: Damien Morris
@@ -312,8 +312,8 @@ claims:
       and called his voice and lyricism "a hoot"
 - id: auto-042
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Mark Beaumont of The Independent said the album's grace and ambition would be tough for 2022 to
     top, citing grunge rock crescendos on 'Good Will Hunting' and gargantuan arias on 'Basketball Shoes'
     as highlights.
@@ -329,8 +329,8 @@ claims:
       Hunting', and gargantuan arias on the 12-minute 'Basketball Shoes'" as track highlights
 - id: auto-050
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Ants From Up There was recorded at Chale Abbey Studios on the Isle of Wight with longtime collaborator
     Sergio Maschetzko.
   reviewed: true
@@ -341,8 +341,8 @@ claims:
       Maschetzko
 - id: auto-053
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The band had postponed their remaining 2021 UK and Ireland tour dates due to ongoing illness within
     the band.
   reviewed: true
@@ -353,8 +353,8 @@ claims:
       postpone our remaining 2021 dates in the UK and Ireland
 - id: auto-054
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Compared to the debut's breakneck pace, this album favors a colossal slowness that adds greater
     heaviness and spaciousness.
   author: James Kilkenny
@@ -368,8 +368,8 @@ claims:
     excerpt: The album feels much more spacious, steeped in a more contemplative, pensive romanticism
 - id: auto-059
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The review calls the album more melodic and anthemic than ever, capturing the band at a critically
     transformative point.
   author: James Kilkenny
@@ -381,8 +381,8 @@ claims:
       at a critically transformative juncture
 - id: auto-060
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: In the same week that Ants From Up There was released, frontman Isaac Wood announced he was leaving
     the band, citing mental health issues.
   reviewed: true
@@ -393,8 +393,8 @@ claims:
       from the band, citing mental health issues.
 - id: auto-061
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: A reviewer described the album as a blow-out open to all-comers, calling it Wood's swansong, and
     said it embraces accessibility compared to the band's debut.
   author: MB
@@ -408,8 +408,8 @@ claims:
     excerpt: But now, embracing accessibility, they bloom into glorious carnival sway-alongs
 - id: auto-066
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: A reviewer compared Isaac Wood's spoken-sung vocal style to a mix of David Byrne, Orlando Weeks
     and a baritone Jarvis Cocker, noting his lyrics were full of pop culture references.
   author: MB
@@ -421,8 +421,8 @@ claims:
       Jarvis Cocker) and impressionist lyrics speckled with pop culture references
 - id: auto-073
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: meaning
   body: The review connects the album's themes to photographer Wolfgang Tillmans' "Concorde Grid" series,
     which captured the Concorde jet in flight shortly before the aircraft program ended.
   body_long: The reviewer draws a parallel between Isaac Wood's departure and Tillmans' photo project,
@@ -435,8 +435,8 @@ claims:
       in flight only a few years before the entire operation finally folded
 - id: auto-074
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Frontman Isaac Wood left Black Country, New Road during the lead-up to the album's release, citing
     mental health reasons.
   body_long: His departure was described as a significant blow for the young band, even as his health
@@ -448,8 +448,8 @@ claims:
     excerpt: the band’s frontman Issac Wood left Black Country, New Road, citing mental health reasons
 - id: auto-075
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The band has often been compared to 1990s experimental rock group Slint, though the page argues
     this comparison is largely inaccurate.
   body_long: The two acts are said to share little beyond a patient compositional approach, with Slint's
@@ -465,8 +465,8 @@ claims:
     excerpt: The two share little in common besides a patient approach to composition
 - id: auto-077
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The band's musical craft had developed since their previous release, For the First Time, with
     louder and quieter passages both pushed further.
   reviewed: true
@@ -479,8 +479,8 @@ claims:
     excerpt: the loud moments are more muscular and ornate, the quiet moments more poised and nuanced
 - id: auto-078
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The album moves between very different musical textures, from trilling klezmer to stately piano
     to cacophonous brass, while still feeling unified.
   body_long: Despite shifting dramatically in style from track to track, the record is described as maintaining
@@ -496,8 +496,8 @@ claims:
       without ever sacrificing a sense of unity
 - id: auto-079
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Half of the album's ten songs run longer than six minutes.
   reviewed: true
   sources:
@@ -506,8 +506,8 @@ claims:
     excerpt: With half the album's ten songs over six minutes long, you'd expect a little space to breathe
 - id: auto-083
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Somewhere on the album a whispered line references 'Billie Eilish style'.
   reviewed: true
   sources:
@@ -516,8 +516,8 @@ claims:
     excerpt: a whispered line about 'Billie Eilish style' or piercing saxophone run can hit just as effectively
 - id: auto-084
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The reviewer singles out Concorde, Chaos Space Marine and Snow Globes as the tracks to listen
     to.
   reviewed: true
@@ -527,8 +527,8 @@ claims:
     excerpt: 'Listen to: Concorde, Chaos Space Marine, Snow Globes'
 - id: auto-085
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: Frontman Isaac Wood unexpectedly left Black Country, New Road shortly before this review of the
     album was published.
   reviewed: true
@@ -538,8 +538,8 @@ claims:
     excerpt: Shame that he unexpectedly left the band last week, as he’s often the best thing about it.
 - id: auto-086
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The reviewer calls the album a baroque pop masterpiece, saying the band excels at creating remarkable
     baroque pop soundworlds.
   author: Isaac Wood
@@ -551,8 +551,8 @@ claims:
       outstanding at those
 - id: auto-088
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: background
   body: On January 31, Black Country, New Road announced through a letter from Isaac Wood that he would
     no longer be a member of the group.
   body_long: The announcement came just days before the album's release, with the remaining members stating
@@ -565,8 +565,8 @@ claims:
       group anymore,” and that the remaining members will carry on without him
 - id: auto-092
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Of the album's ten songs, two are instrumentals and five run at least six minutes long.
   reviewed: true
   sources:
@@ -576,8 +576,8 @@ claims:
       long
 - id: auto-097
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Ants From Up There debuted on the ARIA Top 50 Albums chart at a peak position of number 6 for
     the week of 14 February 2022.
   reviewed: true

@@ -36,8 +36,8 @@ claims:
 - track: album
   id: proposed-001
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: Bill Callahan wrote most of the songs in 1998 while driving from South Carolina to Chicago after
     his relationship with musician Chan Marshall (Cat Power) ended.
   body_long: He had previously lived with Marshall in an eight-room farmhouse in Prosperity, South Carolina.
@@ -54,8 +54,8 @@ claims:
 - track: album
   id: proposed-002
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album was produced and recorded by Callahan with Jim O'Rourke, though O'Rourke's involvement
     was originally uncredited on the album.
   body_long: Callahan had previously worked with O'Rourke on his earlier album Red Apple Falls.
@@ -68,8 +68,8 @@ claims:
 - track: album
   id: proposed-003
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The recording sessions lasted 10 days and featured a band including two drummers, a Plush guitarist,
     avant-garde guitarist Loren Mazzacane Connors, a string quartet, and a children's choir.
   reviewed: false
@@ -84,8 +84,8 @@ claims:
 - track: album
   id: proposed-004
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Callahan said Knock Knock felt exciting because it was his first time having a full band, which
     gave the record a different, more expansive energy than his earlier solo-feeling work.
   body_long: He said having O'Rourke as an engineer who liked his music encouraged him to go in a more
@@ -104,8 +104,8 @@ claims:
 - track: 2
   id: proposed-005
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Held" was released as the first single from Knock Knock.'
   reviewed: false
   sources:
@@ -115,8 +115,8 @@ claims:
 - track: 2
   id: proposed-006
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: legacy
   body: Indie rock band Spoon has covered "Held" live and included the cover on their 2022 album Lucifer
     on the Sofa; the song also featured in a 2008 Cadillac Escalade ad.
   reviewed: false
@@ -132,8 +132,8 @@ claims:
 - track: 6
   id: proposed-007
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: '"Cold Blooded Old Times" was released as the second single from the album and appeared as a b-side
     on the original Drag City release.'
   reviewed: false
@@ -144,8 +144,8 @@ claims:
 - track: album
   id: proposed-008
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Heather Phares of AllMusic called Knock Knock Bill Callahan's subtlest collection of songs yet,
     noting the songs' subjects move toward maturity and acceptance rather than claustrophobic struggle.
   author: Heather Phares
@@ -160,8 +160,8 @@ claims:
 - track: album
   id: proposed-009
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Michele Romero of Entertainment Weekly said the album's energy makes Callahan's lyrics feel cathartic
     rather than depressing.
   author: Michele Romero
@@ -174,8 +174,8 @@ claims:
 - track: album
   id: proposed-010
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Knock Knock was named the 10th best album of 1999 by NME, and Steve Jelbert of The Independent
     named it the best pop album of 1999.
   reviewed: false
@@ -189,8 +189,8 @@ claims:
 - track: album
   id: proposed-011
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Bill Callahan came to live with Chan Marshall (Cat Power) in Prosperity, South Carolina in 1997,
     and he wrote the album's songs while driving from there to Chicago after things went south.
   body_long: The two shared an eight-room farmhouse; when their cohabitation ended, Callahan drove north
@@ -207,8 +207,8 @@ claims:
 - track: album
   id: proposed-012
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Knock Knock was Callahan's ninth full-length as Smog and his sixth release for Drag City.
   reviewed: false
   sources:
@@ -226,8 +226,8 @@ claims:
 - track: album
   id: proposed-013
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: Callahan again recorded with producer Jim O'Rourke, this time spending 10 days in the studio,
     twice as long as on the previous album Red Apple Falls.
   reviewed: false
@@ -239,8 +239,8 @@ claims:
 - track: album
   id: proposed-014
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album's musicians included drummers Thymme Jones and Tim Mulvenna, guitarist Liam Hayes of
     Plush, and guitarist Loren Mazzacane Connors, though the lyric sheet doesn't specify who played on
     what.
@@ -257,8 +257,8 @@ claims:
 - track: album
   id: proposed-015
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Callahan said recording with a full band was energizing and let him share creative responsibility
     rather than carrying it alone.
   author: Bill Callahan
@@ -271,8 +271,8 @@ claims:
 - track: album
   id: proposed-016
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Producer Jim O'Rourke also contributed guitar, bass, and piano to the album, and was more creatively
     invested than some of Callahan's previous studio engineers.
   reviewed: false
@@ -284,8 +284,8 @@ claims:
 - track: album
   id: proposed-017
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The album features a string quartet and a children's choir, the latter appearing on "No Dancing"
     and "Hit the Ground Running."
   reviewed: false
@@ -298,8 +298,8 @@ claims:
 - track: album
   id: proposed-018
   type: artist_intent
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Callahan called Knock Knock his album for teenagers, though it's unclear how seriously he meant
     it, as he preferred fax interviews that often confused journalists.
   author: Bill Callahan
@@ -312,8 +312,8 @@ claims:
 - track: album
   id: proposed-019
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan told the Chicago Reader that the album cover's lightning bolt and wildcat were meant
     to represent objects young people like, and that themes of moving and traveling relate to teenage
     ideas adults usually abandon.
@@ -330,8 +330,8 @@ claims:
 - track: 6
   id: proposed-020
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The Pitchfork reviewer calls "Cold Blooded Old Times" a highlight that sounds peppy and catchy
     at first but actually tells a story of domestic abuse.
   author: the Pitchfork reviewer
@@ -344,8 +344,8 @@ claims:
 - track: 6
   id: proposed-021
   type: trivia
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Cold Blooded Old Times" was featured on the 2000 High Fidelity movie soundtrack alongside songs
     by the Kinks, the Velvet Underground, Elvis Costello, and Bob Dylan.'
   reviewed: false
@@ -357,8 +357,8 @@ claims:
 - track: 5
   id: proposed-022
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: meaning
   body: '"Teenage Spaceship" was loosely based on Callahan''s adolescent habit of wandering his neighborhood
     at night, imagining himself as a flying saucer.'
   reviewed: false
@@ -370,8 +370,8 @@ claims:
 - track: 5
   id: proposed-023
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan later said that the word 'Smog' meant nothing to him, comparing it to meaningless slot-machine
     symbols, and realized it was the face he was presenting to people.
   author: Bill Callahan
@@ -387,8 +387,8 @@ claims:
 - track: album
   id: proposed-024
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The reviewer notes the album's 10 songs form a loose narrative arc, an implicit story with beginning,
     middle and end, something new for Callahan.
   author: the Pitchfork reviewer
@@ -402,8 +402,8 @@ claims:
 - track: 1
   id: proposed-025
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"Let''s Move to the Country," the opening track, sets up the album''s narrative: a wandering
     man ready to settle down.'
   author: the Pitchfork reviewer
@@ -416,8 +416,8 @@ claims:
 - track: 9
   id: proposed-026
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"I Could Drive Forever" serves as the subdued counterpart to the energetic "Hit the Ground Running,"
     offering a measured meditation on regret.'
   author: the Pitchfork reviewer
@@ -430,8 +430,8 @@ claims:
 - track: 10
   id: proposed-027
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"Left Only With Love" closes the album as a weary, resigned farewell, serving as the mirror opposite
     of the opening track''s optimism.'
   author: the Pitchfork reviewer
@@ -447,8 +447,8 @@ claims:
 - track: album
   id: proposed-028
   type: artist_intent
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Callahan has repeatedly rejected the idea that his songs are autobiographical, telling different
     outlets he tries to keep himself out of his work.
   author: Bill Callahan
@@ -463,8 +463,8 @@ claims:
 - track: album
   id: proposed-029
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan told The Quietus in 2010 that the question of autobiography must be all-or-nothing and
     that he isn't interested in it, eventually describing his songs as 'musicbiographical.'
   author: Bill Callahan
@@ -480,8 +480,8 @@ claims:
 - track: 3
   id: proposed-030
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: The reviewer suggests "River Guard," about a prison guard watching swimming prisoners, may be
     a metaphor for the act of interpreting songs and deferring final judgment on their meaning.
   author: the Pitchfork reviewer
@@ -494,8 +494,8 @@ claims:
 - track: 2
   id: proposed-031
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '"Held" is described as a song about contentment and trust, climaxing in a line about moving away
     from within the reach of oneself for the first time.'
   author: the Pitchfork reviewer
@@ -508,8 +508,8 @@ claims:
 - track: album
   id: proposed-032
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Years later Callahan admitted the Knock Knock era wasn't his best time, describing himself as
     inchoate and wandering and unable to be healthily honest with himself and others.
   author: Bill Callahan
@@ -522,8 +522,8 @@ claims:
 - track: album
   id: proposed-033
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Knock Knock was Callahan's seventh album and the fourth he made with producer and musician Jim
     O'Rourke, featuring a string quartet and a small children's choir.
   reviewed: false
@@ -545,8 +545,8 @@ claims:
 - track: 6
   id: proposed-034
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Cold Blooded Old Times," the album''s best known track, appeared on the High Fidelity soundtrack.'
   reviewed: false
   sources:
@@ -556,8 +556,8 @@ claims:
 - track: 3
   id: proposed-035
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan said he wrote the song in 1998 while in South Carolina or traveling from there to Chicago,
     when he was 32, and that he wrote most of the album during that drive.
   author: Bill Callahan
@@ -573,8 +573,8 @@ claims:
 - track: 3
   id: proposed-036
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan said he came up with the title "River Guard" first and then built a story to match it.
   author: Bill Callahan
   reviewed: false
@@ -586,8 +586,8 @@ claims:
 - track: 3
   id: proposed-037
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan recalled a Belgian interviewer who insisted on calling him "Mr. Callahan" after hearing
     the song.
   reviewed: false
@@ -599,8 +599,8 @@ claims:
 - track: 3
   id: proposed-038
   type: artist_intent
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Callahan explained the "tall grass" line is about giving people the freedom to do what they're
     meant to instead of being locked up.
   author: Bill Callahan
@@ -613,8 +613,8 @@ claims:
 - track: 3
   id: proposed-039
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan mentioned a four-year-old fan who loved the album and would dictate letters to her parents
     asking him about the "tall grass" line.
   reviewed: false
@@ -628,8 +628,8 @@ claims:
 - track: album
   id: proposed-040
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan said that at the time of writing the album he felt aimless and dishonest with himself,
     and that his relationship with Chan Marshall (Cat Power) had recently ended.
   author: Bill Callahan
@@ -644,8 +644,8 @@ claims:
 - track: 3
   id: proposed-041
   type: artist_intent
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Callahan said the line "We are constantly on trial, it's a way to be free" refers broadly to the
     inconclusive nature of being human, not just musicians.
   author: Bill Callahan
@@ -657,8 +657,8 @@ claims:
 - track: 3
   id: proposed-042
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan said he hasn't visited a prison but feels incarceration is close at hand, comparing jails
     to a collective unconscious holding what people deny.
   author: Bill Callahan
@@ -674,8 +674,8 @@ claims:
 - track: 3
   id: proposed-043
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan said Jim O'Rourke likely played piano on the track, with drums entering halfway through,
     and that he himself played the only acoustic guitar part on the album.
   author: Bill Callahan
@@ -691,8 +691,8 @@ claims:
 - track: 3
   id: proposed-044
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan said both Jim O'Rourke and Liam wanted to play the guitar solo at the end, so they recorded
     dueling solos based on something he had whistled or sung.
   author: Bill Callahan
@@ -708,8 +708,8 @@ claims:
 - track: 3
   id: proposed-045
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan noted that actress Milla Jovovich had said in interviews she would watch the ending of
     the movie Contact with the sound off while listening to "River Guard."
   reviewed: false
@@ -721,8 +721,8 @@ claims:
 - track: 3
   id: proposed-046
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan said he wished someone would create a slow-motion edit pairing "River Guard" with the
     prison-escape scene from season two of Orange Is the New Black.
   reviewed: false
@@ -734,8 +734,8 @@ claims:
 - track: 3
   id: proposed-047
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan said he stopped playing the song live for a long time but has recently started performing
     it again.
   reviewed: false
@@ -746,8 +746,8 @@ claims:
 - track: 3
   id: proposed-048
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Callahan opens the song with a line about taking prisoners swimming, and sings they "have the
     time of their lives," setting up a sparse arrangement over which the song explores a prison guard's
     existential struggle.
@@ -761,8 +761,8 @@ claims:
 - track: album
   id: proposed-049
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Knock Knock was released on Drag City and is a full-blown Jim O'Rourke production, even though
     his name does not appear anywhere in the album's credits.
   reviewed: false
@@ -774,8 +774,8 @@ claims:
 - track: album
   id: proposed-050
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Smog is the recording name of singer-songwriter Bill Callahan.
   reviewed: false
   sources:
@@ -785,8 +785,8 @@ claims:
 - track: album
   id: proposed-051
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album features avant-garde guitarist Loren Mazzacane-Connors as a contributor.
   reviewed: false
   sources:
@@ -796,8 +796,8 @@ claims:
 - track: album
   id: proposed-052
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: A children's choir appears on a couple of the album's tracks.
   reviewed: false
   sources:
@@ -807,8 +807,8 @@ claims:
 - track: album
   id: proposed-053
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Bill Callahan is labelmates with David Berman of Silver Jews, both on Drag City.
   reviewed: false
   sources:
@@ -819,8 +819,8 @@ claims:
 - track: album
   id: proposed-054
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: For Knock Knock, Callahan did not sing with the Chicago Children's Choir in the booth; he stood
     outside watching through glass while they recorded their parts for two songs.
   reviewed: false
@@ -831,8 +831,8 @@ claims:
 - track: album
   id: proposed-055
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan explained he mouthed along outside the recording booth because the children wanted to
     watch him sing.
   author: Bill Callahan
@@ -844,8 +844,8 @@ claims:
 - track: album
   id: proposed-056
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Knock Knock was the second and final album Callahan made with producer Jim O'Rourke, and the first
     on which he used a full band.
   reviewed: false
@@ -861,8 +861,8 @@ claims:
 - track: album
   id: proposed-057
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: meaning
   body: The album's recurring theme of escape reflects Callahan's own childhood, which involved frequent
     moving due to his parents' jobs with the National Security Agency.
   reviewed: false
@@ -874,8 +874,8 @@ claims:
 - track: 3
   id: proposed-058
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"River Guard" is narrated by a prison guard who watches inmates swim and reflects on that image
     as a metaphor for his own life.'
   reviewed: false
@@ -887,8 +887,8 @@ claims:
 - track: 5
   id: proposed-059
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: In "Teenage Spaceship," Callahan imagines himself as an enormous presence looming over his sleepy
     hometown at night.
   reviewed: false
@@ -900,8 +900,8 @@ claims:
 - track: album
   id: proposed-060
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan reportedly said he had not heard Leonard Cohen's music until critics began drawing comparisons
     between the two songwriters.
   reviewed: false
@@ -912,8 +912,8 @@ claims:
 - track: album
   id: proposed-061
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Knock Knock was released between Red Apple Falls (1997) and Dongs Of Sevotion (2000), during what
     the piece calls Callahan's 'collage phase.'
   reviewed: false
@@ -925,8 +925,8 @@ claims:
 - track: 1
   id: proposed-062
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '"Let''s Move To The Country" opens with droning Americana cellos before Callahan''s voice enters,
     mimicking their pulse; the arrangement is full of deliberate blank spaces.'
   reviewed: false
@@ -942,8 +942,8 @@ claims:
 - track: 7
   id: proposed-063
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The austere arrangements of "Sweet Treat" and "Left Only With Love" convey the loneliness of a
     dissolved relationship, the former full of pent-up anxiety.
   body_long: The piece contrasts the two songs, describing "Sweet Treat" as pent-up anxiety and "Left
@@ -957,8 +957,8 @@ claims:
 - track: 2
   id: proposed-064
   type: trivia
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Held," a propulsive celebration of intimacy, later ended up soundtracking a car commercial featuring
     Bob Dylan.'
   reviewed: false
@@ -970,8 +970,8 @@ claims:
 - track: album
   id: proposed-065
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: 'At release, many listeners read Knock Knock as a concept album that could be divided into three
     acts: new love and nature, childhood trauma, and a long farewell.'
   reviewed: false
@@ -986,8 +986,8 @@ claims:
 - track: album
   id: proposed-066
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan told Pitchfork that his records cohere through subconscious recurring themes rather than
     deliberate concept-making.
   author: Bill Callahan
@@ -999,8 +999,8 @@ claims:
 - track: album
   id: proposed-067
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Knock Knock arrived within months of two other landmark Drag City/Domino releases, Silver Jews'
     American Water and Bonnie 'Prince' Billy's I See A Darkness.
   reviewed: false
@@ -1012,8 +1012,8 @@ claims:
 - track: 3
   id: proposed-068
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"River Guard"''s arrangement of mournful piano and slide guitar moves slowly like light rain
     but builds toward something life-affirming.'
   reviewed: false
@@ -1025,8 +1025,8 @@ claims:
 - track: 6
   id: proposed-069
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: meaning
   body: '"Cold Blooded Old Times" depicts visions of domestic abuse, yet the song remains notably free
     of cynicism.'
   reviewed: false
@@ -1038,8 +1038,8 @@ claims:
 - track: album
   id: proposed-070
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Callahan told the Chicago Reader that some of the album's themes relate to teenage feelings of
     having big plans and wanting to live freely, which most adults abandon.
   author: Bill Callahan
@@ -1055,8 +1055,8 @@ claims:
 - track: 9
   id: proposed-071
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '"I Could Drive Forever" serves as the album''s dreary penultimate track before its closing farewell.'
   reviewed: false
   sources:
@@ -1066,8 +1066,8 @@ claims:
 - track: album
   id: proposed-072
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Knock Knock received a 20th anniversary half-speed master vinyl reissue.
   body_long: Drag City released a half-speed mastered vinyl edition of Knock Knock to mark the album's
     20th anniversary.
@@ -1079,8 +1079,8 @@ claims:
 - track: album
   id: proposed-073
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The album was co-produced by Bill Callahan and Jim O'Rourke.
   reviewed: false
   sources:
@@ -1090,8 +1090,8 @@ claims:
 - track: album
   id: proposed-074
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The 20th anniversary reissue's half-speed mastering was done at Abbey Road studios.
   body_long: The page states the half-speed mastering work that brought out more detail in the sound was
     performed at Abbey Road.

@@ -8,12 +8,12 @@ from app.models.enums import (
     ClaimType,
     Depth,
     EntityType,
-    Phase,
     Relation,
     SourceKind,
     Stance,
     Status,
     Tier,
+    Topic,
 )
 
 
@@ -41,7 +41,7 @@ class ClaimOut(BaseModel):
     type: ClaimType
     body: str
     body_long: str | None
-    phase: Phase
+    topic: Topic
     depth: Depth
     author: str | None
     confidence: float | None
@@ -101,14 +101,6 @@ class TrackSummary(BaseModel):
     apple_music_id: str | None
 
 
-class AlbumDetail(AlbumSummary):
-    apple_music_id: str | None
-    tracks: list[TrackSummary]
-    credits: list[CreditOut]
-    before: list[ClaimOut]
-    after: list[ClaimOut]
-
-
 class LinkOut(BaseModel):
     relation: Relation
     from_type: EntityType
@@ -120,26 +112,21 @@ class LinkOut(BaseModel):
     claim: ClaimOut | None
 
 
-class MomentOut(BaseModel):
-    start_ms: int
-    end_ms: int | None
-    claim: ClaimOut
-
-
-class AnnotationOut(BaseModel):
-    line_start: int
-    line_end: int
-    claim: ClaimOut
+class AlbumDetail(AlbumSummary):
+    apple_music_id: str | None
+    tracks: list[TrackSummary]
+    credits: list[CreditOut]
+    # Approved claims about the album and its artist.
+    claims: list[ClaimOut]
+    # Samples, influences and the like that start at the album.
+    links: list[LinkOut]
 
 
 class TrackDetail(TrackSummary):
     isrc: str | None
     album_slug: str
-    between: ClaimOut | None
-    # Every approved claim about this track (the between intro and moment claims included).
+    # Every approved claim about this track.
     claims: list[ClaimOut]
-    moments: list[MomentOut]
-    annotations: list[AnnotationOut]
     credits: list[CreditOut]
     links: list[LinkOut]
 

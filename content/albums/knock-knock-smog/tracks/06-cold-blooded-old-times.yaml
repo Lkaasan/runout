@@ -7,8 +7,8 @@ apple_music_id: '81379251'
 claims:
 - id: auto-006
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: '"Cold Blooded Old Times" was released as the second single from the album and appeared as a b-side
     on the original Drag City release.'
   reviewed: true
@@ -18,8 +18,8 @@ claims:
     excerpt: The original Drag City-release featured the second single "Cold Blooded Old Times" as a b-side.
 - id: auto-015
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The Pitchfork reviewer calls "Cold Blooded Old Times" a highlight that sounds peppy and catchy
     at first but actually tells a story of domestic abuse.
   author: the Pitchfork reviewer
@@ -31,8 +31,8 @@ claims:
       of abuse, of a father'
 - id: auto-016
   type: trivia
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Cold Blooded Old Times" was featured on the 2000 High Fidelity movie soundtrack alongside songs
     by the Kinks, the Velvet Underground, Elvis Costello, and Bob Dylan.'
   reviewed: true
@@ -43,8 +43,8 @@ claims:
       alongside songs from the Kinks, the Velvet Underground, Elvis Costello, and Bob Dylan.
 - id: auto-024
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: '"Cold Blooded Old Times," the album''s best known track, appeared on the High Fidelity soundtrack.'
   reviewed: true
   sources:
@@ -53,8 +53,8 @@ claims:
     excerpt: The album’s best known track “Cold Blooded Old Times”, appeared on the High Fidelity soundtrack
 - id: auto-046
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: meaning
   body: '"Cold Blooded Old Times" depicts visions of domestic abuse, yet the song remains notably free
     of cynicism.'
   reviewed: true

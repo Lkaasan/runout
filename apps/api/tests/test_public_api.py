@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from app.models import Claim, Link, Track
+from app.models import Album, Claim, Link, Track
 from app.models.enums import Status
 
 
@@ -23,30 +23,40 @@ def test_album_detail_has_only_approved_claims(seeded):
     album = seeded.get("/albums/placeholder-album").json()
     assert [t["title"] for t in album["tracks"]] == ["Opener", "Closer"]
     # contested-date is a flagged draft, so it is absent
-    assert [c["body"][:8] for c in album["before"]] == ["Recorded"]
-    assert [c["type"] for c in album["after"]] == ["interpretation"]
-    assert album["after"][0]["author"] == "Placeholder Critic"
+    by_topic = {c["topic"]: c for c in album["claims"]}
+    assert set(by_topic) == {"background", "reception"}
+    assert by_topic["background"]["body"].startswith("Recorded")
+    assert by_topic["reception"]["author"] == "Placeholder Critic"
     assert album["credits"] == [{"person": "Pat Producer", "role": "producer"}]
 
 
+def test_album_links_are_returned_only_when_their_claim_is_public(seeded, engine):
+    assert seeded.get("/albums/placeholder-album").json()["links"] == []
+    with Session(engine) as s:
+        link = s.query(Link).one()
+        album_id = s.query(Album).one().id
+        link.from_type, link.from_id = "album", album_id
+        s.commit()
+    (link,) = seeded.get("/albums/placeholder-album").json()["links"]
+    assert link["target_title"] == "Original Break"
+    with Session(engine) as s:
+        s.query(Claim).filter_by(key="placeholder-album/drum-sample").one().status = Status.draft
+        s.commit()
+    assert seeded.get("/albums/placeholder-album").json()["links"] == []
+
+
 def test_depth_filter(seeded):
-    listen = seeded.get("/albums/placeholder-album", params={"depth": "listen"}).json()
-    assert len(listen["before"]) == 1
-    assert listen["after"] == []  # the only approved 'after' claim is study depth
-    study = seeded.get("/albums/placeholder-album", params={"depth": "study"}).json()
-    assert study["before"] == []
-    assert len(study["after"]) == 1
+    summary = seeded.get("/albums/placeholder-album", params={"depth": "summary"}).json()
+    assert [c["topic"] for c in summary["claims"]] == ["background"]
+    deep = seeded.get("/albums/placeholder-album", params={"depth": "deep"}).json()
+    assert [c["topic"] for c in deep["claims"]] == ["reception"]
     assert seeded.get("/albums/placeholder-album", params={"depth": "bogus"}).status_code == 422
 
 
 def test_track_detail(seeded):
     track = seeded.get("/albums/placeholder-album/tracks/1").json()
-    assert track["between"] is None  # opener-intro is an unreviewed draft
-    (moment,) = track["moments"]
-    assert (moment["start_ms"], moment["end_ms"]) == (45_000, 60_000)
-    assert moment["claim"]["sources"][0]["source"]["title"].startswith("Placeholder Artist")
-    (annotation,) = track["annotations"]
-    assert (annotation["line_start"], annotation["line_end"]) == (2, 4)
+    claims = {c["topic"]: c for c in track["claims"]}
+    assert claims["making"]["sources"][0]["source"]["title"].startswith("Placeholder Artist")
     (link,) = track["links"]
     assert link["relation"] == "samples" and link["target_title"] == "Original Break"
     assert track["credits"] == [{"person": "Sam Drummer", "role": "drums"}]
@@ -58,10 +68,9 @@ def test_draft_claims_never_appear_publicly(seeded, engine):
             c.status = Status.draft
         s.commit()
     album = seeded.get("/albums/placeholder-album").json()
-    assert album["before"] == [] and album["after"] == []
+    assert album["claims"] == []
     track = seeded.get("/albums/placeholder-album/tracks/1").json()
-    assert track["moments"] == [] and track["annotations"] == [] and track["links"] == []
-    assert track["between"] is None
+    assert track["claims"] == [] and track["links"] == []
 
 
 def test_rejected_claims_never_appear_publicly(seeded, engine):
@@ -70,7 +79,7 @@ def test_rejected_claims_never_appear_publicly(seeded, engine):
         claim.status = Status.rejected
         s.commit()
     track = seeded.get("/albums/placeholder-album/tracks/1").json()
-    assert track["moments"] == [] and track["links"] == []
+    assert track["links"] == []
 
 
 def test_entity_card_links_both_directions(seeded, engine):
@@ -96,8 +105,8 @@ def test_track_claims_are_approved_only_and_respect_depth(seeded):
     assert not any("first song written" in b for b in bodies)
     assert {c["subject_type"] for c in track["claims"]} == {"track"}
 
-    listen = seeded.get("/albums/placeholder-album/tracks/1", params={"depth": "listen"}).json()
-    assert [c["depth"] for c in listen["claims"]] == ["listen"]
+    summary = seeded.get("/albums/placeholder-album/tracks/1", params={"depth": "summary"}).json()
+    assert [c["depth"] for c in summary["claims"]] == ["summary"]
 
 
 def test_track_claims_hide_rejected(seeded, engine):

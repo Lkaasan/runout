@@ -3,10 +3,12 @@
 import { useSyncExternalStore } from "react";
 import type { AlbumDetail, TrackDetail } from "@/api/client";
 import { availableTabs, nextTab, resolveTab, type TabId } from "@/lib/panel";
-import { AlbumTab } from "./AlbumTab";
-import { ListenForTab } from "./ListenForTab";
+import { ConnectionsTab } from "./ConnectionsTab";
+import { MakingTab } from "./MakingTab";
 import { MeaningTab } from "./MeaningTab";
+import { OverviewTab } from "./OverviewTab";
 import { usePanel } from "./PanelProvider";
+import { SourcesTab } from "./SourcesTab";
 
 export interface PanelTrack {
   /** See trackKey. */
@@ -16,7 +18,15 @@ export interface PanelTrack {
   detail: TrackDetail | null;
 }
 
-const LABELS: Record<TabId, string> = { meaning: "Meaning", listen: "Listen for", album: "Album" };
+const LABELS: Record<TabId, string> = {
+  overview: "Overview",
+  meaning: "Meaning",
+  making: "Making",
+  connections: "Connections",
+  sources: "Sources",
+};
+
+export const PANEL_ID = "about-panel";
 
 const STORAGE_KEY = "runout.panel.tab";
 const listeners = new Set<() => void>();
@@ -29,7 +39,7 @@ function readStoredTab(): string | null {
   }
 }
 
-/** Choose a tab (and remember it). Also used by the album title and by picking a song. */
+/** Choose a tab (and remember it). Also used by the album title. */
 export function selectPanelTab(id: TabId) {
   try {
     localStorage.setItem(STORAGE_KEY, id);
@@ -54,32 +64,38 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
   const stored = useSyncExternalStore(subscribe, readStoredTab, () => null);
 
   const track = tracks.find((t) => t.id === selectedId) ?? null;
-  const detail = track?.detail ?? null;
-  const tabIds = availableTabs(detail !== null, (detail?.moments.length ?? 0) > 0);
-  const tab = (resolveTab(stored, tabIds) ?? "album") as TabId;
-  const songView = track && detail && tab !== "album";
+  // The tabs are about the picked song, or about the album when none is picked.
+  const subject = track ? track.detail : album;
+  const claims = subject?.claims ?? [];
+  const credits = subject?.credits ?? [];
+  const links = subject?.links ?? [];
+  const tabIds = availableTabs({
+    meaning: claims.some((c) => c.topic === "meaning"),
+    making: claims.some((c) => c.topic === "making") || credits.length > 0,
+    connections: links.length > 0,
+    sources: claims.some((c) => c.sources.length > 0),
+  });
+  const tab = resolveTab(stored, tabIds, track ? "meaning" : "overview") ?? "overview";
 
   return (
     <aside
+      id={PANEL_ID}
       aria-label="About this album and song"
-      className="rounded-xl border border-neutral-800 bg-neutral-900/40 p-5 lg:min-h-[24rem]"
+      className="min-w-0 scroll-mt-4 rounded-xl border border-neutral-800 bg-neutral-900/40 p-4 sm:p-5 lg:min-h-[24rem]"
     >
       <header className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <div className="text-xs uppercase tracking-widest text-neutral-500">
-            {songView ? "About the song" : "About the album"}
+            {track ? "About the song" : "About the album"}
           </div>
           <h2 className="truncate text-xl">
-            {songView ? `${track.number}. ${track.title}` : album.title}
+            {track ? `${track.number}. ${track.title}` : album.title}
           </h2>
         </div>
         {track && (
           <button
             type="button"
-            onClick={() => {
-              select(null);
-              selectPanelTab("album");
-            }}
+            onClick={() => select(null)}
             className="shrink-0 rounded-full border border-neutral-600 px-3 py-1 text-sm hover:border-neutral-300"
           >
             Whole album
@@ -90,7 +106,7 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
       <div
         role="tablist"
         aria-label="Information"
-        className="mt-4 flex gap-1 border-b border-neutral-800"
+        className="mt-4 flex overflow-x-auto border-b border-neutral-800 sm:gap-1"
         onKeyDown={(e) => {
           const next = nextTab(tabIds, tab, e.key) as TabId;
           if (next !== tab) {
@@ -110,7 +126,7 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
             aria-controls={`tabpanel-${id}`}
             tabIndex={tab === id ? 0 : -1}
             onClick={() => selectPanelTab(id)}
-            className={`-mb-px border-b-2 px-3 py-2 text-sm ${
+            className={`shrink-0 border-b-2 px-2 py-2 text-sm sm:px-3 ${
               tab === id
                 ? "border-neutral-100 text-neutral-100"
                 : "border-transparent text-neutral-500 hover:text-neutral-300"
@@ -122,14 +138,25 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
       </div>
 
       <div
+        key={`${selectedId ?? "album"}-${tab}`}
         role="tabpanel"
         id={`tabpanel-${tab}`}
         aria-labelledby={`tab-${tab}`}
-        className="mt-5"
+        className="panel-fade mt-5 break-words"
       >
-        {tab === "album" && <AlbumTab album={album} />}
-        {tab === "meaning" && track && detail && <MeaningTab key={track.id} detail={detail} />}
-        {tab === "listen" && track && detail && <ListenForTab key={track.id} detail={detail} />}
+        {!subject ? (
+          <p className="text-neutral-500">This song could not be loaded. Reload to try again.</p>
+        ) : tab === "overview" ? (
+          <OverviewTab claims={claims} about={track ? "song" : "album"} />
+        ) : tab === "meaning" ? (
+          <MeaningTab claims={claims} />
+        ) : tab === "making" ? (
+          <MakingTab claims={claims} credits={credits} />
+        ) : tab === "connections" ? (
+          <ConnectionsTab links={links} />
+        ) : (
+          <SourcesTab claims={claims} />
+        )}
       </div>
     </aside>
   );

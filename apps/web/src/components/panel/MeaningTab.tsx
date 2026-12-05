@@ -1,13 +1,13 @@
-import type { TrackDetail } from "@/api/client";
+import type { Claim } from "@/api/client";
 import { groupMeaning } from "@/lib/meaning";
 import { ClaimCard } from "../ClaimCard";
 
-/** Everything we can say about a song, grouped by who is speaking. */
-export function MeaningTab({ detail }: { detail: TrackDetail }) {
-  const { sections, deeper } = groupMeaning(detail.claims);
+/** What it is about, grouped by who is speaking. */
+export function MeaningTab({ claims }: { claims: Claim[] }) {
+  const { sections, deeper } = groupMeaning(claims.filter((c) => c.topic === "meaning"));
 
   if (sections.length === 0 && deeper.length === 0) {
-    return <p className="text-neutral-500">Nothing reviewed about this song yet.</p>;
+    return <p className="text-neutral-500">Nothing reviewed about its meaning yet.</p>;
   }
 
   return (

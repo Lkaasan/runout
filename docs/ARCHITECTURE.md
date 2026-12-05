@@ -1,10 +1,8 @@
 # Architecture
 
-> **Partly out of date (2026-12-04).** The [reference pivot plan](../plans/reference-pivot/plan.md) turns Runout into a music reference. This page still describes code that is being removed or changed: playback and the player, MusicKit and its token endpoint, lyrics and annotations, timed moments, claim phases and the listen/study depth names, the old panel tabs and the milestone table. It will be updated alongside the code (slices 3 and 5 of that plan).
+How the app is built today. For direction see the [reference pivot plan](../plans/reference-pivot/plan.md); [PLAN.md](PLAN.md) is the original foundations plan.
 
-How the app is built today (after Milestone 4). For the product plan and milestones see [PLAN.md](PLAN.md).
-
-**Status:** the app is runnable. You can browse the shelf, play an album and read about the song that is playing in a side panel (tabs: Meaning, Listen for, Album). An album can be played from its page: through Apple Music (about 30 s previews until full-length playback is switched on, see below) or, with no Apple credentials, through a demo player that has no audio. The listening screen phases, entity pages, the admin UI and the PWA shell are not built yet (Milestones 5 to 8).
+**Status:** Runout is a sourced reference for albums, artists and the music industry. You can search, browse artists and albums, pick a song and read what we know about it, with sources. Listening happens elsewhere: albums and songs link out to Apple Music. The information panel has **Overview**, **Meaning**, **Making**, **Connections** and **Sources** tabs for the album or the selected song. Labels and studios (slice 5) are not built yet.
 
 ## System overview
 
@@ -43,7 +41,7 @@ flowchart LR
 
 Two ideas run through everything:
 
-1. **Everything a user reads is a claim.** A claim has a subject (artist, album, track), a type (fact, artist intent, interpretation, trivia), a phase (before, during, between, after), a depth (listen or study) and sources. Only `approved` claims are ever public.
+1. **Everything a user reads is a claim.** A claim has a subject (artist, album, track), a type (fact, artist intent, interpretation, trivia), a topic (background, making, meaning, reception, legacy), a depth (summary or deep) and sources. Only `approved` claims are ever public.
 2. **Content is data, not code.** Albums are hand-written YAML, validated and imported into the database. Review decisions live in the database and survive re-imports.
 
 ## Folder structure
@@ -55,40 +53,40 @@ runout/
 │   │   ├── app/
 │   │   │   ├── main.py              App, CORS, router registration
 │   │   │   ├── config.py            Settings from env / .env
-│   │   │   ├── db.py                Engine + SessionLocal
-│   │   │   ├── deps.py              get_session, admin basic-auth dependency
+│   │   │   ├── db.py, deps.py       Engine, session, admin basic auth
 │   │   │   ├── schemas.py           Pydantic request/response models (drive the TS client)
-│   │   │   ├── seed.py              CLI: python -m app.seed import <slug>
+│   │   │   ├── seed.py              CLI: python -m app.seed import <slug> | --all
+│   │   │   ├── research.py          CLI for the information finder
 │   │   │   ├── export_openapi.py    Writes the OpenAPI schema for the client
 │   │   │   ├── models/              SQLAlchemy models + enums
-│   │   │   ├── routes/              health, albums, entities, admin
+│   │   │   ├── routes/              health, albums, browse (search, artists), entities, admin
 │   │   │   ├── services/
 │   │   │   │   ├── claim_rules.py   The five claim rules (single place status changes)
 │   │   │   │   ├── seed_schema.py   Pydantic models for the YAML files
 │   │   │   │   ├── seed_loader.py   Read + validate + cross-reference seed files
 │   │   │   │   ├── importer.py      Idempotent upsert into the database
+│   │   │   │   ├── browse.py        Search and artist pages
 │   │   │   │   └── serialize.py     ORM -> API models; approved-only claim queries
-│   │   │   └── pipeline/            Empty. Future AI collector/extractor/verifier
-│   │   ├── alembic/                 Migrations (0001 = initial schema)
+│   │   │   └── pipeline/            Information finder: collect, extract, verify, trace, promote
+│   │   ├── alembic/                 Migrations (0001 initial, 0002 artist slug, 0003 claim topic)
+│   │   ├── evals/                   Gold sets and run log for the finder
+│   │   ├── scripts/                 One-off migrations of seed files
 │   │   └── tests/                   pytest (SQLite in memory)
 │   └── web/                         Next.js 16 frontend (App Router, Tailwind 4)
 │       ├── openapi.json             Generated. Committed, CI checks it is fresh
 │       └── src/
-│           ├── app/                 Routes: / (shelf), /album/[slug]
+│           ├── app/                 Routes: /, /search, /artist/[slug], /album/[slug]
 │           ├── api/                 client.ts (typed client), schema.d.ts (generated)
-│           ├── components/          AlbumSession, AlbumCover, ClaimCard, ClaimList, PlayerBar, panel/ (PanelProvider, SidePanel, NowTab, MeaningTab, AlbumTab)
-│           ├── lib/                 format, moment timing (moments.ts) and panel (panel.ts) helpers
-│           ├── player/              PlayerAdapter, FakePlayer, MusicKitPlayer, PlaybackProvider
-│           └── lyrics/              LyricsProvider interface + stub
-├── content/albums/placeholder-album/   Fake two-track album used for dev and tests
-│   ├── album.yaml                   Artist, album, credits, before/after claims
+│           ├── components/          AlbumSession, SearchBox, cards, ClaimCard, ClaimList, panel/ (one file per tab)
+│           └── lib/                 format, panel, meaning, sources, search, tracks, listen (outbound links)
+├── content/albums/<slug>/
+│   ├── album.yaml                   Artist, album, credits, album and artist claims
 │   ├── sources.yaml                 Sources that claims cite
-│   └── tracks/01-opener.yaml ...    Per track: moments, annotations, links, claims
-├── docs/                            PLAN.md, ARCHITECTURE.md, adr/
+│   ├── tracks/NN-*.yaml             Per track: claims, links, credits
+│   ├── research.yaml                Extra pages for the finder (optional)
+│   └── proposals/<run>/             Finder output: the audit trail, never imported
+├── docs/, plans/                    Docs and plans
 ├── .github/workflows/ci.yml         CI (api, web, client freshness)
-├── docker-compose.yml               Postgres 16 (optional locally)
-├── .env.example                     Copy to .env
-├── package.json                     Root scripts (setup, dev, gen:api, lint, test)
 └── CLAUDE.md                        Commands and rules for working in the repo
 ```
 
@@ -103,10 +101,6 @@ erDiagram
     TRACK  ||--o{ CREDIT : ""
     CLAIM  ||--o{ CLAIM_SOURCE : "backed by"
     SOURCE ||--o{ CLAIM_SOURCE : ""
-    TRACK  ||--o{ MOMENT : "shown at timestamp"
-    TRACK  ||--o{ ANNOTATION : "anchored to lyric lines"
-    CLAIM  ||--o{ MOMENT : ""
-    CLAIM  ||--o{ ANNOTATION : ""
     CLAIM  |o--o{ LINK : "explains"
 
     CLAIM {
@@ -114,8 +108,8 @@ erDiagram
         enum subject_type "artist album track person"
         int subject_id "polymorphic, no FK"
         enum type "fact artist_intent interpretation trivia"
-        enum phase "before during between after"
-        enum depth "listen study"
+        enum topic "background making meaning reception legacy"
+        enum depth "summary deep"
         enum status "draft approved rejected"
         bool flagged "has a contradicting source"
         string author "required for interpretations"
@@ -143,7 +137,8 @@ erDiagram
 Notes:
 - `claim.subject_*` and `link.from_*` / `to_*` are polymorphic references, so they are not foreign keys.
 - A link can point at something that is not in the database (for example a sampled original). It is then described by `target_title` and `target_apple_music_id`.
-- Lyric text is never stored. Annotations only hold line indexes.
+- Lyric text is never stored.
+- `topic` says what part of the record's story a claim belongs to. `depth` says whether it shows up front (`summary`) or under "Deeper notes" (`deep`); either way a card shows `body`, and "Go deeper" reveals `body_long`, excerpts and sources.
 - Enums are stored as VARCHAR with a CHECK constraint, so the same schema works on Postgres and SQLite.
 
 ## The claim rules
@@ -172,7 +167,7 @@ sequenceDiagram
 
     CLI->>LD: load_album(content_dir, slug)
     LD->>LD: parse YAML, validate with Pydantic
-    LD->>LD: cross-check source refs, claim refs, phases
+    LD->>LD: cross-check source refs and claim refs
     alt any error
         LD-->>CLI: errors (file, path, reason), nothing imported
     else valid
@@ -184,15 +179,15 @@ sequenceDiagram
             IM->>CR: refresh_flag, approve(auto=True) if reviewed
             CR-->>IM: ok or violations (stays draft + warning)
         end
-        IM->>DB: replace moments, annotations, links, credits
+        IM->>DB: replace links, credits
         IM-->>CLI: report (counts, warnings)
     end
 ```
 
 Behaviour worth knowing:
-- **Phase** is derived from usage: a claim used by a moment or annotation is `during`, one used by `between:` is `between`. Album-level claims must declare `phase`.
-- **Re-importing is safe.** Existing claims keep their status unless the text changed or they no longer pass the rules, in which case they go back to `draft`. Moments, annotations, links and credits are replaced wholesale.
-- Timestamps in YAML must be quoted (`"2:14"`), because unquoted values are parsed as numbers.
+- Every claim must declare a `topic`; leaving it out fails validation and says which values are allowed.
+- **Re-importing is safe.** Existing claims keep their status unless the text changed or they no longer pass the rules, in which case they go back to `draft`. Links and credits are replaced wholesale.
+- Timestamps in YAML (track durations) must be quoted (`"2:14"`), because unquoted values are parsed as numbers.
 
 ### 2. Reading an album in the browser
 
@@ -206,18 +201,30 @@ sequenceDiagram
 
     B->>N: GET /album/placeholder-album
     N->>A: GET /albums/placeholder-album
-    A->>S: approved claims, phase before and after
+    A->>S: approved claims on the album and artist
     S->>DB: SELECT ... WHERE status = approved
-    A-->>N: AlbumDetail (tracks, credits, before, after)
+    A-->>N: AlbumDetail (tracks, credits, claims, links)
     loop each track (in parallel)
         N->>A: GET /albums/slug/tracks/N
-        A-->>N: TrackDetail (between, moments, annotations, links)
+        A-->>N: TrackDetail (claims, credits, links)
     end
     N-->>B: server-rendered HTML
 ```
 
-- There is no Listen/Study mode. The page fetches everything at every depth and the UI decides: a claim card shows its short body and a "Go deeper" disclosure for the long text and sources; study-depth claims sit under "Deeper notes". The API's `depth` filter still exists but the web app does not use it.
-- `AlbumSession` (client) wraps the page in `PanelProvider`. The page is two columns: the tracklist on the left (each song shows how many notes we have) and the information panel on the right. Nothing is selected at first, so the panel shows the **Album** tab (before and after claims, credits). Picking a song selects it, opens **Meaning** (every approved claim on the track, `TrackDetail.claims`, grouped by who is speaking) and, if the song has timestamped moments, **Listen for**. The selected song is mirrored in the address as `?track=N` so a song can be linked to. Playback is parked: the player code under `src/player/` and `PlayerBar` is unused.
+- The page fetches everything at every depth and the UI decides what to fold away. The API's `depth` filter exists but the web app does not use it.
+- `AlbumSession` (client) wraps the page in `PanelProvider`. The tracklist is on the left (each song shows how many notes we have) and the information panel on the right; on narrow screens they stack, and picking a song scrolls the panel into view. The selected song is mirrored in the address as `?track=N`.
+- The panel's tabs describe whatever is selected, the album (nothing selected) or one song:
+
+| Tab | Shows | Offered when |
+|-----|-------|--------------|
+| Overview | Claims with topic background, reception or legacy | always |
+| Meaning | Claims with topic meaning, grouped by who is speaking | there is one |
+| Making | Claims with topic making, then credits | there is either |
+| Connections | `Link`s starting at the album or song | there is one |
+| Sources | Every source behind the claims, primary first, with the claims it backs or disputes | there is a claim |
+
+- The last tab used is remembered in `localStorage`. If the new selection lacks it, a song falls back to Meaning and then Overview; the album falls back to Overview.
+- "Listen on Apple Music" links are built from the stored Apple Music IDs (`lib/listen.ts`) and only show when the album has one.
 - The typed client (`api.GET("/albums/{slug}", ...)`) is generated from the API schema, so a mismatch is a TypeScript error.
 - Pages are server-rendered with `cache: "no-store"`, so newly approved claims show up on the next load.
 
@@ -263,43 +270,37 @@ CI "client" job re-runs pnpm gen:api and fails on any git diff
 |--------|------|------|---------|
 | GET | `/health` | none | `{status: "ok"}` |
 | GET | `/albums` | none | Shelf of albums |
-| GET | `/albums/{slug}` | none | Album, tracklist, credits, `before` and `after` claims |
-| GET | `/albums/{slug}/tracks/{number}` | none | Track with `between` intro, moments, annotations, credits, links (`?disc=` optional) |
+| GET | `/albums/{slug}` | none | Album, tracklist, credits, album links, album and artist claims |
+| GET | `/albums/{slug}/tracks/{number}` | none | Track with claims, credits, links (`?disc=` optional) |
+| GET | `/search?q=` | none | Artists and albums by name |
+| GET | `/artists`, `/artists/{slug}` | none | Artists, and one with their albums and claims |
 | GET | `/entities/{type}/{id}` | none | Name, claims, links out and links in |
 | GET | `/admin/claims?status=draft` | basic | Review queue with `problems` |
 | PATCH | `/admin/claims/{id}` | basic | Approve, reject or edit; 422 if a rule fails |
 | POST | `/admin/import/{slug}` | basic | Re-import an album's seed files |
 
-All public endpoints accept `?depth=listen|study`. Interactive docs are at `/docs` while the API runs. `GET /musickit/developer-token` returns a cached MusicKit developer token, or 503 when the Apple credentials are not set.
+The album, track and entity endpoints accept `?depth=summary|deep`. Interactive docs are at `/docs` while the API runs.
 
 Admin uses a single shared password (`ADMIN_PASSWORD`, any username). If it is empty, admin routes return 503.
-
-## Playback
-
-`PlaybackProvider` owns one `PlayerAdapter` for the album page. On mount it asks the API for a developer token: 200 means `MusicKitPlayer`, 503 or any failure means `FakePlayer` (full-length durations, no audio). `NEXT_PUBLIC_PLAYER=fake|musickit` forces one. The player bar and the per-track buttons only talk to the provider. Timing comes from the player's events, never from timers in the UI.
-
-**Previews first.** Without an Apple Music subscription MusicKit plays about 30 s per track, and `state().previewOnly` is true. The UI treats that as normal: a small notice, no blocking. The scrubber follows `state().durationMs` (what the player reports), not the catalogue duration.
-
-**Going to full length (later).** There should be no code change: a subscriber signs in with "Connect Apple Music", `previewOnly` becomes false and the full tracks play. What remains is to test full playback in Chrome and Safari over https, and to check whether public users need an organisation developer account (see "Before Milestone 4" in PLAN.md). Moment cards after 0:30 can't show in preview mode, so test timing against `FakePlayer`.
 
 ## Running it
 
 | Command | What it does |
 |---------|--------------|
-| `pnpm setup` | Install deps, run migrations, import the placeholder album |
+| `pnpm setup` | Install deps, run migrations, import every album |
 | `pnpm db` | Start Postgres in Docker (optional; SQLite works for local dev) |
 | `pnpm dev` | API on :8000 and web on :3000 together |
 | `pnpm gen:api` | Regenerate the TypeScript client |
 | `pnpm lint` / `pnpm test` | Run both apps' checks |
 
-Configuration is in `.env` (see `.env.example`): `DATABASE_URL`, `WEB_ORIGIN`, `ADMIN_PASSWORD`, `NEXT_PUBLIC_API_URL`, plus the Apple keys later. For SQLite use `DATABASE_URL=sqlite:///./dev.db`.
+Configuration is in `.env` (see `.env.example`): `DATABASE_URL`, `WEB_ORIGIN`, `ADMIN_PASSWORD`, `NEXT_PUBLIC_API_URL`. For SQLite use `DATABASE_URL=sqlite:///./dev.db`.
 
 Requirements: Node 22.12 or newer, pnpm, uv. Docker is optional.
 
 ## Testing and CI
 
 - **API:** pytest against in-memory SQLite. Covers each claim rule, the importer (including broken YAML errors and idempotent re-import), that migrations match the models, that constraint names are unique under the Postgres dialect, public endpoints (drafts and rejected claims never leak, depth filter) and admin endpoints (auth, rule enforcement).
-- **Web:** Vitest for helpers, ESLint, and a production build.
+- **Web:** Vitest for helpers and components (each tab empty and populated), ESLint, and a production build.
 - **CI** (`.github/workflows/ci.yml`), on every PR:
   - `api`: ruff, pytest, then migrations and a double import against a real Postgres service.
   - `web`: lint, test, build.
@@ -307,11 +308,7 @@ Requirements: Node 22.12 or newer, pnpm, uv. Docker is optional.
 
 ## Where the rest fits
 
-| Milestone | Adds | Lands in |
-|-----------|------|----------|
-| 4 Player foundation (done) | `PlayerAdapter` implementations (`FakePlayer`, `MusicKitPlayer`), `PlaybackProvider`, `GET /musickit/developer-token`, player bar and per-track play buttons | `web/src/player/`, `web/src/components/`, `api/app/services/` |
-| 5 Listening screen | Panel shell, Now, Meaning and Album tabs (done); Lyrics, Making and Sources tabs, layer sheet | `web/src/components/panel/` |
-| 6 Deep-dive graph | Entity pages, play-the-original and return | `web/src/app/entity/` |
-| 7 Admin review | Review queue UI | `web/src/app/admin/` |
-| 8 PWA and polish | Manifest, icons, accessibility, tablet layout | `web/` |
-| Later | AI source gathering and verification | `api/app/pipeline/` (interfaces only for now) |
+| Next | Adds |
+|------|------|
+| Slice 5 | Labels and studios, label and person pages |
+| Later | Admin review UI, hosting, photos and performances (see [FEATURES.md](FEATURES.md)) |

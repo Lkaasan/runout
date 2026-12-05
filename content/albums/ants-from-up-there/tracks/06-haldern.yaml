@@ -7,8 +7,8 @@ apple_music_id: '1586070265'
 claims:
 - id: auto-019
   type: trivia
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Haldern'' was named after the Germany-based Haldern Pop music festival the band played during
     the pandemic.'
   reviewed: true
@@ -19,8 +19,8 @@ claims:
       the pandemic'
 - id: auto-058
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '''Haldern'' builds from staccato strings, effusive sax and percussive piano into a climax of
     hurried saxophone stabs and piano capturing an improvisatory energy.'
   author: James Kilkenny
@@ -36,8 +36,8 @@ claims:
       improvisatory creation especially well
 - id: auto-076
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The song's ending drops the rhythm section, leaving the orchestral instruments alone to build
     toward a gradually synchronizing crescendo.
   reviewed: true
@@ -48,8 +48,8 @@ claims:
       synchronizing crescendo
 - id: auto-081
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Haldern features stately piano.
   reviewed: true
   sources:
@@ -58,8 +58,8 @@ claims:
     excerpt: stately piano (Haldern)
 - id: auto-094
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '"Haldern" grew out of a 12-minute improvised jam during a half-hour festival livestream, played
     between "Athens, France" and a Weezer cover.'
   reviewed: true

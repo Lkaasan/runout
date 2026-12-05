@@ -3,7 +3,7 @@
 :root { color-scheme: dark; }
 body { @apply bg-neutral-950 text-neutral-100 antialiased; }
 
-/* Panel cards fade in. Calm by default: no motion at all if the listener asks for none. */
+/* Panel content fades in. Calm by default: no motion at all if the reader asks for none. */
 @keyframes panel-fade-in {
   from { opacity: 0; }
   to { opacity: 1; }

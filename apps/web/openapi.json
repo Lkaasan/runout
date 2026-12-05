@@ -55,9 +55,6 @@
             "title": "Key",
             "type": "string"
           },
-          "phase": {
-            "$ref": "#/components/schemas/Phase"
-          },
           "problems": {
             "items": {
               "type": "string"
@@ -82,6 +79,9 @@
           "subject_type": {
             "$ref": "#/components/schemas/EntityType"
           },
+          "topic": {
+            "$ref": "#/components/schemas/Topic"
+          },
           "type": {
             "$ref": "#/components/schemas/ClaimType"
           }
@@ -93,7 +93,7 @@
           "type",
           "body",
           "body_long",
-          "phase",
+          "topic",
           "depth",
           "author",
           "confidence",
@@ -108,13 +108,6 @@
       },
       "AlbumDetail": {
         "properties": {
-          "after": {
-            "items": {
-              "$ref": "#/components/schemas/ClaimOut"
-            },
-            "title": "After",
-            "type": "array"
-          },
           "apple_music_id": {
             "anyOf": [
               {
@@ -145,11 +138,11 @@
             ],
             "title": "Artwork Url"
           },
-          "before": {
+          "claims": {
             "items": {
               "$ref": "#/components/schemas/ClaimOut"
             },
-            "title": "Before",
+            "title": "Claims",
             "type": "array"
           },
           "credits": {
@@ -157,6 +150,13 @@
               "$ref": "#/components/schemas/CreditOut"
             },
             "title": "Credits",
+            "type": "array"
+          },
+          "links": {
+            "items": {
+              "$ref": "#/components/schemas/LinkOut"
+            },
+            "title": "Links",
             "type": "array"
           },
           "release_date": {
@@ -197,8 +197,8 @@
           "apple_music_id",
           "tracks",
           "credits",
-          "before",
-          "after"
+          "claims",
+          "links"
         ],
         "title": "AlbumDetail",
         "type": "object"
@@ -254,28 +254,6 @@
           "artwork_url"
         ],
         "title": "AlbumSummary",
-        "type": "object"
-      },
-      "AnnotationOut": {
-        "properties": {
-          "claim": {
-            "$ref": "#/components/schemas/ClaimOut"
-          },
-          "line_end": {
-            "title": "Line End",
-            "type": "integer"
-          },
-          "line_start": {
-            "title": "Line Start",
-            "type": "integer"
-          }
-        },
-        "required": [
-          "line_start",
-          "line_end",
-          "claim"
-        ],
-        "title": "AnnotationOut",
         "type": "object"
       },
       "ArtistDetail": {
@@ -393,9 +371,6 @@
             "title": "Id",
             "type": "integer"
           },
-          "phase": {
-            "$ref": "#/components/schemas/Phase"
-          },
           "sources": {
             "items": {
               "$ref": "#/components/schemas/ClaimSourceOut"
@@ -410,6 +385,9 @@
           "subject_type": {
             "$ref": "#/components/schemas/EntityType"
           },
+          "topic": {
+            "$ref": "#/components/schemas/Topic"
+          },
           "type": {
             "$ref": "#/components/schemas/ClaimType"
           }
@@ -421,7 +399,7 @@
           "type",
           "body",
           "body_long",
-          "phase",
+          "topic",
           "depth",
           "author",
           "confidence",
@@ -559,29 +537,11 @@
       },
       "Depth": {
         "enum": [
-          "listen",
-          "study"
+          "summary",
+          "deep"
         ],
         "title": "Depth",
         "type": "string"
-      },
-      "DeveloperTokenOut": {
-        "properties": {
-          "expires_at": {
-            "title": "Expires At",
-            "type": "integer"
-          },
-          "token": {
-            "title": "Token",
-            "type": "string"
-          }
-        },
-        "required": [
-          "token",
-          "expires_at"
-        ],
-        "title": "DeveloperTokenOut",
-        "type": "object"
       },
       "EntityDetail": {
         "properties": {
@@ -771,45 +731,6 @@
         "title": "LinkOut",
         "type": "object"
       },
-      "MomentOut": {
-        "properties": {
-          "claim": {
-            "$ref": "#/components/schemas/ClaimOut"
-          },
-          "end_ms": {
-            "anyOf": [
-              {
-                "type": "integer"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "End Ms"
-          },
-          "start_ms": {
-            "title": "Start Ms",
-            "type": "integer"
-          }
-        },
-        "required": [
-          "start_ms",
-          "end_ms",
-          "claim"
-        ],
-        "title": "MomentOut",
-        "type": "object"
-      },
-      "Phase": {
-        "enum": [
-          "before",
-          "during",
-          "between",
-          "after"
-        ],
-        "title": "Phase",
-        "type": "string"
-      },
       "Relation": {
         "enum": [
           "samples",
@@ -959,18 +880,23 @@
         "title": "Tier",
         "type": "string"
       },
+      "Topic": {
+        "description": "What part of the record's story a claim belongs to.",
+        "enum": [
+          "background",
+          "making",
+          "meaning",
+          "reception",
+          "legacy"
+        ],
+        "title": "Topic",
+        "type": "string"
+      },
       "TrackDetail": {
         "properties": {
           "album_slug": {
             "title": "Album Slug",
             "type": "string"
-          },
-          "annotations": {
-            "items": {
-              "$ref": "#/components/schemas/AnnotationOut"
-            },
-            "title": "Annotations",
-            "type": "array"
           },
           "apple_music_id": {
             "anyOf": [
@@ -982,16 +908,6 @@
               }
             ],
             "title": "Apple Music Id"
-          },
-          "between": {
-            "anyOf": [
-              {
-                "$ref": "#/components/schemas/ClaimOut"
-              },
-              {
-                "type": "null"
-              }
-            ]
           },
           "claims": {
             "items": {
@@ -1040,13 +956,6 @@
             "title": "Links",
             "type": "array"
           },
-          "moments": {
-            "items": {
-              "$ref": "#/components/schemas/MomentOut"
-            },
-            "title": "Moments",
-            "type": "array"
-          },
           "number": {
             "title": "Number",
             "type": "integer"
@@ -1064,10 +973,7 @@
           "apple_music_id",
           "isrc",
           "album_slug",
-          "between",
           "claims",
-          "moments",
-          "annotations",
           "credits",
           "links"
         ],
@@ -1349,7 +1255,7 @@
     },
     "/albums/{slug}": {
       "get": {
-        "description": "Album, tracklist, credits and the `before` and `after` claims (approved only).",
+        "description": "Album, tracklist, credits, links and claims about the album and artist (approved only).",
         "operationId": "get_album_albums__slug__get",
         "parameters": [
           {
@@ -1405,7 +1311,7 @@
     },
     "/albums/{slug}/tracks/{number}": {
       "get": {
-        "description": "Track with its `between` intro, `during` moments, annotations, credits and links.",
+        "description": "Track with its claims, credits and links.",
         "operationId": "get_track_albums__slug__tracks__number__get",
         "parameters": [
           {
@@ -1625,28 +1531,6 @@
           }
         },
         "summary": "Health"
-      }
-    },
-    "/musickit/developer-token": {
-      "get": {
-        "description": "Short-lived MusicKit developer token. 503 when Apple credentials aren't configured.",
-        "operationId": "developer_token_musickit_developer_token_get",
-        "responses": {
-          "200": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/DeveloperTokenOut"
-                }
-              }
-            },
-            "description": "Successful Response"
-          }
-        },
-        "summary": "Developer Token",
-        "tags": [
-          "musickit"
-        ]
       }
     },
     "/search": {

@@ -1,8 +1,6 @@
 number: 4
 title: Sheep
 duration: "10:20"
-between:
-  claim: sheep-intro
 credits:
   - { person: Richard Wright, role: "Rhodes piano (introduction)" }
   - { person: Nick Mason, role: "Psalm 23 narration (vocoder)" }
@@ -11,7 +9,8 @@ credits:
 claims:
   - id: sheep-intro
     type: fact
-    depth: listen
+    topic: making
+    depth: summary
     body: "It began as \"Raving and Drooling\" in the band's 1974 live shows, and was held back from Wish You Were Here because it did not fit that album's theme of absence."
     sources:
       - ref: wiki-sheep
@@ -19,8 +18,8 @@ claims:
 
   - id: sheep-about
     type: fact
-    phase: during
-    depth: listen
+    topic: meaning
+    depth: summary
     body: "The sheep are the passive public, following the dogs and pigs without questioning, until they rise up at the end."
     body_long: "Wikipedia flags its article on the song as needing more citations, so this reading is also supported by the album article."
     sources:
@@ -30,8 +29,8 @@ claims:
 
   - id: sheep-psalm
     type: fact
-    phase: during
-    depth: listen
+    topic: making
+    depth: summary
     body: "The middle section is a parody of Psalm 23, spoken through a vocoder and recorded by Nick Mason."
     sources:
       - ref: wiki-sheep
@@ -39,8 +38,8 @@ claims:
 
   - id: sheep-opening
     type: fact
-    phase: during
-    depth: study
+    topic: making
+    depth: deep
     body: "Richard Wright plays the Rhodes piano introduction over sheep noises. Waters moved from bass to rhythm guitar and Gilmour overdubbed the bass."
     sources:
       - ref: wiki-sheep
@@ -48,8 +47,8 @@ claims:
 
   - id: sheep-first-take
     type: fact
-    phase: during
-    depth: study
+    topic: making
+    depth: deep
     body: "Engineer Brian Humphries said he told Wright \"Rick, just do your thing\" and used the first of about four takes for the opening."
     sources:
       - ref: louder-making
@@ -59,8 +58,8 @@ claims:
 
   - id: sheep-jimmy-young
     type: trivia
-    phase: during
-    depth: study
+    topic: making
+    depth: deep
     body: "The 1974 live version used a cut-up recording of the BBC DJ Jimmy Young, meant to evoke a man \"raving and drooling\"."
     sources:
       - ref: wiki-sheep

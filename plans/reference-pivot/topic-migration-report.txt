@@ -1,0 +1,904 @@
+# animals/album.yaml
+animals/orwell-concept	before	fact	meaning	override (default background): about what the record or song is saying
+animals/britannia-row	before	fact	making	override (default background): about writing, recording or the artwork
+animals/old-songs	before	fact	making	override (default background): about writing, recording or the artwork
+animals/cartoon-sketch	before	artist_intent	meaning	override (default background): about what the record or song is saying
+animals/punk-album	before	artist_intent	meaning	override (default background): about what the record or song is saying
+animals/no-wright-credit	before	fact	making	override (default background): about writing, recording or the artwork
+animals/cover-concept	before	fact	making	override (default background): about writing, recording or the artwork
+animals/pig-escape	before	fact	making	override (default background): about writing, recording or the artwork
+animals/pig-size	before	fact	making	override (default background): about writing, recording or the artwork
+animals/charts	after	fact	reception
+animals/reception	after	fact	reception
+animals/in-the-flesh-tour	after	fact	reception
+animals/montreal	after	fact	legacy	override (default reception): led to later work
+animals/remix-2022	after	fact	reception
+# animals/tracks/01-pigs-on-the-wing-part-one.yaml
+animals/pow1-intro	between	fact	making
+animals/pow1-love-song	during	artist_intent	meaning
+animals/pow1-more-general	during	artist_intent	meaning
+animals/pow1-scream-of-rage	during	artist_intent	meaning
+animals/pow1-eight-track	during	fact	making
+# animals/tracks/02-dogs.yaml
+animals/dogs-intro	between	fact	making
+animals/dogs-about	during	fact	meaning	override (default making): about what the record or song is saying
+animals/dogs-voices	during	fact	making
+animals/dogs-rewrite	during	fact	making
+animals/dogs-middle-section	during	fact	making
+animals/dogs-drums-wiped	during	fact	making
+animals/dogs-personal-line	during	artist_intent	meaning
+animals/dogs-not-howl	during	artist_intent	meaning
+# animals/tracks/03-pigs-three-different-ones.yaml
+animals/pigs-intro	between	fact	making
+animals/pigs-targets	during	artist_intent	meaning
+animals/pigs-not-white-house	during	artist_intent	meaning
+animals/pigs-players	during	fact	making
+animals/pigs-the-pigs	during	fact	meaning	override (default making): about what the record or song is saying
+animals/pigs-live-numbers	after	fact	reception
+animals/pigs-live-2017	after	fact	reception
+# animals/tracks/04-sheep.yaml
+animals/sheep-intro	between	fact	making
+animals/sheep-about	during	fact	meaning	override (default making): about what the record or song is saying
+animals/sheep-psalm	during	fact	making
+animals/sheep-opening	during	fact	making
+animals/sheep-first-take	during	fact	making
+animals/sheep-jimmy-young	during	trivia	making
+# animals/tracks/05-pigs-on-the-wing-part-two.yaml
+animals/pow2-intro	between	fact	making
+animals/pow2-reading	during	interpretation	meaning
+# animals/proposals/20261122-203037/proposal.yaml
+animals/proposed-001	before	fact	background
+animals/proposed-002	before	fact	background
+animals/proposed-003	after	fact	reception
+animals/proposed-004	after	fact	reception
+animals/proposed-005	after	fact	reception
+animals/proposed-006	before	fact	background
+animals/proposed-007	before	fact	background
+animals/proposed-008	before	fact	background
+animals/proposed-009	before	fact	background
+animals/proposed-010	before	trivia	background
+animals/proposed-011	during	interpretation	meaning
+animals/proposed-012	during	fact	making
+animals/proposed-013	before	fact	background
+animals/proposed-014	during	artist_intent	meaning
+animals/proposed-015	during	trivia	making
+animals/proposed-016	during	interpretation	meaning
+animals/proposed-017	during	fact	making
+animals/proposed-018	during	fact	making
+animals/proposed-019	during	fact	making
+animals/proposed-020	during	trivia	making
+animals/proposed-021	during	interpretation	meaning
+animals/proposed-022	before	trivia	background
+animals/proposed-023	before	fact	background
+animals/proposed-024	before	trivia	background
+animals/proposed-025	after	trivia	reception
+animals/proposed-026	before	fact	background
+animals/proposed-027	after	fact	reception
+animals/proposed-028	after	fact	reception
+animals/proposed-029	after	interpretation	reception
+animals/proposed-030	after	interpretation	reception
+animals/proposed-031	after	interpretation	reception
+animals/proposed-032	after	artist_intent	reception
+animals/proposed-033	after	artist_intent	reception
+animals/proposed-034	after	artist_intent	reception
+animals/proposed-035	after	artist_intent	reception
+animals/proposed-036	before	fact	background
+animals/proposed-037	during	fact	making
+animals/proposed-038	before	artist_intent	background
+animals/proposed-039	before	artist_intent	background
+animals/proposed-040	before	fact	background
+animals/proposed-041	before	trivia	background
+animals/proposed-042	after	interpretation	reception
+animals/proposed-043	after	interpretation	reception
+animals/proposed-044	before	fact	background
+animals/proposed-045	before	fact	background
+animals/proposed-046	during	fact	making
+animals/proposed-047	during	fact	making
+animals/proposed-048	during	trivia	making
+animals/proposed-049	during	trivia	making
+animals/proposed-050	during	interpretation	meaning
+animals/proposed-051	after	fact	reception
+animals/proposed-052	before	fact	background
+animals/proposed-053	before	fact	background
+animals/proposed-054	before	fact	background
+animals/proposed-055	after	fact	reception
+animals/proposed-056	after	fact	reception
+animals/proposed-057	after	fact	reception
+animals/proposed-058	before	fact	background
+animals/proposed-059	during	artist_intent	meaning
+animals/proposed-060	during	fact	making
+animals/proposed-061	after	trivia	reception
+animals/proposed-062	during	fact	making
+animals/proposed-063	during	fact	making
+animals/proposed-064	after	fact	reception
+animals/proposed-065	after	trivia	reception
+animals/proposed-066	after	fact	reception
+animals/proposed-067	after	trivia	reception
+animals/proposed-068	after	fact	reception
+animals/proposed-069	after	artist_intent	reception
+animals/proposed-070	after	trivia	reception
+animals/proposed-071	before	fact	background
+animals/proposed-072	before	fact	background
+animals/proposed-073	during	interpretation	meaning
+animals/proposed-074	before	fact	background
+animals/proposed-075	before	artist_intent	background
+animals/proposed-076	during	fact	making
+animals/proposed-077	before	fact	background
+animals/proposed-078	before	trivia	background
+animals/proposed-079	before	fact	background
+animals/proposed-080	before	fact	background
+animals/proposed-081	after	interpretation	reception
+animals/proposed-082	before	fact	background
+animals/proposed-083	before	fact	background
+animals/proposed-084	before	fact	background
+animals/proposed-085	after	fact	reception
+animals/proposed-086	after	fact	reception
+animals/proposed-087	after	trivia	reception
+animals/proposed-088	before	fact	background
+animals/proposed-089	before	fact	background
+animals/proposed-090	before	artist_intent	background
+animals/proposed-091	before	fact	background
+animals/proposed-092	before	fact	background
+animals/proposed-093	before	fact	background
+animals/proposed-094	before	fact	background
+animals/proposed-095	after	interpretation	reception
+animals/proposed-096	before	fact	background
+animals/proposed-097	before	fact	background
+animals/proposed-098	during	trivia	making
+animals/proposed-099	during	artist_intent	meaning
+animals/proposed-100	before	trivia	background
+animals/proposed-101	during	interpretation	meaning
+animals/proposed-102	during	fact	making
+animals/proposed-103	during	fact	making
+animals/proposed-104	before	trivia	background
+animals/proposed-105	after	artist_intent	reception
+animals/proposed-106	after	fact	reception
+animals/proposed-107	after	artist_intent	reception
+animals/proposed-108	after	fact	reception
+animals/proposed-109	after	interpretation	reception
+animals/proposed-110	after	interpretation	reception
+animals/proposed-111	after	interpretation	reception
+animals/proposed-112	after	interpretation	reception
+animals/proposed-113	after	trivia	reception
+animals/proposed-114	after	artist_intent	reception
+animals/proposed-115	after	artist_intent	reception
+animals/proposed-116	after	trivia	reception
+animals/proposed-117	after	artist_intent	reception
+animals/proposed-118	after	fact	reception
+animals/proposed-119	after	artist_intent	reception
+animals/proposed-120	before	fact	background
+animals/proposed-121	before	artist_intent	background
+animals/proposed-122	before	artist_intent	background
+animals/proposed-123	before	fact	background
+animals/proposed-124	before	trivia	background
+animals/proposed-125	before	trivia	background
+animals/proposed-126	before	artist_intent	background
+animals/proposed-127	before	artist_intent	background
+animals/proposed-128	before	fact	background
+animals/proposed-129	before	interpretation	background
+animals/proposed-130	before	fact	background
+animals/proposed-131	before	artist_intent	background
+animals/proposed-132	before	fact	background
+animals/proposed-133	before	trivia	background
+animals/proposed-134	after	fact	reception
+animals/proposed-135	during	interpretation	meaning
+animals/proposed-136	before	fact	background
+animals/proposed-137	before	artist_intent	background
+animals/proposed-138	before	fact	background
+animals/proposed-139	before	fact	background
+animals/proposed-140	during	artist_intent	meaning
+animals/proposed-141	during	trivia	making
+animals/proposed-142	after	artist_intent	reception
+animals/proposed-143	after	artist_intent	reception
+# ants-from-up-there/album.yaml
+ants-from-up-there/auto-001	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-002	after	fact	background	override (default reception): the singer leaving, around the release
+ants-from-up-there/auto-003	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-004	before	fact	background
+ants-from-up-there/auto-005	after	fact	reception
+ants-from-up-there/auto-006	after	fact	reception
+ants-from-up-there/auto-007	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-009	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-010	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-027	before	fact	meaning	override (default background): about themes, titles or references
+ants-from-up-there/auto-028	before	trivia	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-029	after	fact	background	override (default reception): the singer leaving, around the release
+ants-from-up-there/auto-030	after	fact	background	override (default reception): the singer leaving, around the release
+ants-from-up-there/auto-031	after	fact	reception
+ants-from-up-there/auto-032	after	fact	reception
+ants-from-up-there/auto-033	after	interpretation	reception
+ants-from-up-there/auto-034	after	interpretation	reception
+ants-from-up-there/auto-035	after	interpretation	reception
+ants-from-up-there/auto-036	after	interpretation	reception
+ants-from-up-there/auto-037	after	interpretation	reception
+ants-from-up-there/auto-038	after	interpretation	reception
+ants-from-up-there/auto-039	after	interpretation	reception
+ants-from-up-there/auto-042	after	interpretation	reception
+ants-from-up-there/auto-050	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-053	before	fact	background
+ants-from-up-there/auto-054	after	interpretation	reception
+ants-from-up-there/auto-059	after	interpretation	reception
+ants-from-up-there/auto-060	after	fact	background	override (default reception): the singer leaving, around the release
+ants-from-up-there/auto-061	after	interpretation	reception
+ants-from-up-there/auto-066	during	interpretation	meaning
+ants-from-up-there/auto-073	after	trivia	meaning	override (default reception): about themes, titles or references
+ants-from-up-there/auto-074	before	fact	background
+ants-from-up-there/auto-075	after	fact	reception
+ants-from-up-there/auto-077	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-078	during	fact	making
+ants-from-up-there/auto-079	during	fact	making
+ants-from-up-there/auto-083	during	trivia	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-084	after	fact	reception
+ants-from-up-there/auto-085	after	fact	background	override (default reception): the singer leaving, around the release
+ants-from-up-there/auto-086	after	interpretation	reception
+ants-from-up-there/auto-088	after	fact	background	override (default reception): the singer leaving, around the release
+ants-from-up-there/auto-092	during	fact	making
+ants-from-up-there/auto-097	after	fact	reception
+# ants-from-up-there/tracks/01-intro.yaml
+ants-from-up-there/auto-011	during	fact	making
+ants-from-up-there/auto-055	during	interpretation	meaning
+ants-from-up-there/auto-089	during	fact	making
+# ants-from-up-there/tracks/02-chaos-space-marine.yaml
+ants-from-up-there/auto-012	during	trivia	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-013	during	fact	making
+ants-from-up-there/auto-043	before	fact	background
+ants-from-up-there/auto-044	during	trivia	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-045	during	fact	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-046	during	fact	making
+ants-from-up-there/auto-047	during	fact	making
+ants-from-up-there/auto-048	after	interpretation	reception
+ants-from-up-there/auto-049	after	interpretation	reception
+ants-from-up-there/auto-062	during	interpretation	meaning
+ants-from-up-there/auto-080	during	fact	making
+ants-from-up-there/auto-090	before	trivia	background
+ants-from-up-there/auto-091	before	fact	background
+# ants-from-up-there/tracks/03-concorde.yaml
+ants-from-up-there/auto-008	during	fact	making
+ants-from-up-there/auto-014	during	fact	making
+ants-from-up-there/auto-015	during	interpretation	meaning
+ants-from-up-there/auto-051	before	fact	background
+ants-from-up-there/auto-063	during	interpretation	meaning
+ants-from-up-there/auto-068	during	fact	making
+# ants-from-up-there/tracks/04-bread-song.yaml
+ants-from-up-there/auto-016	during	fact	making
+ants-from-up-there/auto-017	during	fact	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-052	before	fact	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-069	during	fact	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-070	during	trivia	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-093	before	trivia	making	override (default background): about writing, recording or the artwork
+# ants-from-up-there/tracks/05-good-will-hunting.yaml
+ants-from-up-there/auto-018	during	fact	making
+ants-from-up-there/auto-057	during	interpretation	meaning
+ants-from-up-there/auto-065	during	interpretation	meaning
+# ants-from-up-there/tracks/06-haldern.yaml
+ants-from-up-there/auto-019	during	trivia	making
+ants-from-up-there/auto-058	during	interpretation	meaning
+ants-from-up-there/auto-076	during	fact	making
+ants-from-up-there/auto-081	during	fact	making
+ants-from-up-there/auto-094	before	trivia	making	override (default background): about writing, recording or the artwork
+# ants-from-up-there/tracks/07-mark-s-theme.yaml
+ants-from-up-there/auto-020	during	fact	making
+ants-from-up-there/auto-021	after	interpretation	reception
+ants-from-up-there/auto-072	during	fact	making
+# ants-from-up-there/tracks/08-the-place-where-he-inserted-the-blade.yaml
+ants-from-up-there/auto-022	during	fact	meaning	override (default making): about themes, titles or references
+ants-from-up-there/auto-056	during	interpretation	meaning
+ants-from-up-there/auto-064	during	interpretation	meaning
+# ants-from-up-there/tracks/09-snow-globes.yaml
+ants-from-up-there/auto-023	during	fact	making
+ants-from-up-there/auto-024	before	trivia	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-071	during	fact	making
+ants-from-up-there/auto-082	during	fact	making
+ants-from-up-there/auto-095	during	fact	making
+# ants-from-up-there/tracks/10-basketball-shoes.yaml
+ants-from-up-there/auto-025	during	fact	making
+ants-from-up-there/auto-026	before	trivia	making	override (default background): about writing, recording or the artwork
+ants-from-up-there/auto-040	after	interpretation	reception
+ants-from-up-there/auto-041	after	interpretation	reception
+ants-from-up-there/auto-067	during	fact	making
+ants-from-up-there/auto-087	before	trivia	background
+ants-from-up-there/auto-096	after	trivia	reception
+# ants-from-up-there/proposals/20261123-210611/proposal.yaml
+ants-from-up-there/proposed-001	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-002	after	fact	background	override (default reception): same claim as in the seed
+ants-from-up-there/proposed-003	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-004	before	fact	background
+ants-from-up-there/proposed-005	before	artist_intent	background
+ants-from-up-there/proposed-006	after	fact	reception
+ants-from-up-there/proposed-007	after	fact	reception
+ants-from-up-there/proposed-008	before	artist_intent	background
+ants-from-up-there/proposed-009	before	artist_intent	background
+ants-from-up-there/proposed-010	before	artist_intent	background
+ants-from-up-there/proposed-011	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-012	before	artist_intent	background
+ants-from-up-there/proposed-013	during	fact	making
+ants-from-up-there/proposed-014	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-015	before	artist_intent	background
+ants-from-up-there/proposed-016	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-017	during	fact	making
+ants-from-up-there/proposed-018	during	trivia	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-019	during	fact	making
+ants-from-up-there/proposed-020	during	fact	making
+ants-from-up-there/proposed-021	during	interpretation	meaning
+ants-from-up-there/proposed-022	during	fact	making
+ants-from-up-there/proposed-023	during	fact	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-024	during	fact	making
+ants-from-up-there/proposed-025	during	trivia	making
+ants-from-up-there/proposed-026	during	fact	making
+ants-from-up-there/proposed-027	during	fact	making
+ants-from-up-there/proposed-028	after	interpretation	reception
+ants-from-up-there/proposed-029	during	fact	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-030	during	fact	making
+ants-from-up-there/proposed-031	before	trivia	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-032	during	fact	making
+ants-from-up-there/proposed-033	before	trivia	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-034	before	artist_intent	background
+ants-from-up-there/proposed-035	before	fact	meaning	override (default background): same claim as in the seed
+ants-from-up-there/proposed-036	before	trivia	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-037	after	fact	background	override (default reception): same claim as in the seed
+ants-from-up-there/proposed-038	after	fact	background	override (default reception): same claim as in the seed
+ants-from-up-there/proposed-039	after	fact	reception
+ants-from-up-there/proposed-040	after	fact	reception
+ants-from-up-there/proposed-041	after	interpretation	reception
+ants-from-up-there/proposed-042	after	interpretation	reception
+ants-from-up-there/proposed-043	after	interpretation	reception
+ants-from-up-there/proposed-044	after	interpretation	reception
+ants-from-up-there/proposed-045	after	interpretation	reception
+ants-from-up-there/proposed-046	after	interpretation	reception
+ants-from-up-there/proposed-047	after	interpretation	reception
+ants-from-up-there/proposed-048	after	interpretation	reception
+ants-from-up-there/proposed-049	after	interpretation	reception
+ants-from-up-there/proposed-050	after	interpretation	reception
+ants-from-up-there/proposed-051	before	fact	background
+ants-from-up-there/proposed-052	before	artist_intent	background
+ants-from-up-there/proposed-053	before	artist_intent	background
+ants-from-up-there/proposed-054	during	trivia	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-055	during	fact	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-056	during	fact	making
+ants-from-up-there/proposed-057	during	interpretation	meaning
+ants-from-up-there/proposed-058	during	fact	making
+ants-from-up-there/proposed-059	after	interpretation	reception
+ants-from-up-there/proposed-060	after	interpretation	reception
+ants-from-up-there/proposed-061	after	interpretation	reception
+ants-from-up-there/proposed-062	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-063	before	fact	background
+ants-from-up-there/proposed-064	before	fact	background
+ants-from-up-there/proposed-065	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-066	before	artist_intent	background
+ants-from-up-there/proposed-067	before	fact	background
+ants-from-up-there/proposed-068	before	fact	background
+ants-from-up-there/proposed-069	after	interpretation	reception
+ants-from-up-there/proposed-070	during	interpretation	meaning
+ants-from-up-there/proposed-071	during	interpretation	meaning
+ants-from-up-there/proposed-072	during	interpretation	meaning
+ants-from-up-there/proposed-073	before	artist_intent	background
+ants-from-up-there/proposed-074	before	artist_intent	background
+ants-from-up-there/proposed-075	during	interpretation	meaning
+ants-from-up-there/proposed-076	after	interpretation	reception
+ants-from-up-there/proposed-077	after	fact	background	override (default reception): same claim as in the seed
+ants-from-up-there/proposed-078	after	interpretation	reception
+ants-from-up-there/proposed-079	during	interpretation	meaning
+ants-from-up-there/proposed-080	during	interpretation	meaning
+ants-from-up-there/proposed-081	during	interpretation	meaning
+ants-from-up-there/proposed-082	during	interpretation	meaning
+ants-from-up-there/proposed-083	during	interpretation	meaning
+ants-from-up-there/proposed-084	during	interpretation	meaning
+ants-from-up-there/proposed-085	during	interpretation	meaning
+ants-from-up-there/proposed-086	before	fact	background
+ants-from-up-there/proposed-087	after	fact	reception
+ants-from-up-there/proposed-088	during	fact	making
+ants-from-up-there/proposed-089	during	fact	making
+ants-from-up-there/proposed-090	during	fact	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-091	during	trivia	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-092	during	fact	making
+ants-from-up-there/proposed-093	during	fact	making
+ants-from-up-there/proposed-094	after	trivia	meaning	override (default reception): same claim as in the seed
+ants-from-up-there/proposed-095	before	fact	background
+ants-from-up-there/proposed-096	after	fact	reception
+ants-from-up-there/proposed-097	during	fact	making
+ants-from-up-there/proposed-098	before	fact	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-099	during	fact	making
+ants-from-up-there/proposed-100	during	fact	making
+ants-from-up-there/proposed-101	during	fact	making
+ants-from-up-there/proposed-102	during	fact	making
+ants-from-up-there/proposed-103	during	fact	making
+ants-from-up-there/proposed-104	during	fact	making
+ants-from-up-there/proposed-105	during	fact	making
+ants-from-up-there/proposed-106	during	fact	making
+ants-from-up-there/proposed-107	during	trivia	meaning	override (default making): same claim as in the seed
+ants-from-up-there/proposed-108	after	fact	reception
+ants-from-up-there/proposed-109	after	fact	background	override (default reception): same claim as in the seed
+ants-from-up-there/proposed-110	after	interpretation	reception
+ants-from-up-there/proposed-111	after	interpretation	reception
+ants-from-up-there/proposed-112	after	interpretation	reception
+ants-from-up-there/proposed-113	after	interpretation	reception
+ants-from-up-there/proposed-114	during	interpretation	meaning
+ants-from-up-there/proposed-115	before	trivia	background
+ants-from-up-there/proposed-116	after	fact	background	override (default reception): same claim as in the seed
+ants-from-up-there/proposed-117	during	interpretation	meaning
+ants-from-up-there/proposed-118	after	interpretation	reception
+ants-from-up-there/proposed-119	before	artist_intent	background
+ants-from-up-there/proposed-120	during	fact	making
+ants-from-up-there/proposed-121	before	trivia	background
+ants-from-up-there/proposed-122	before	fact	background
+ants-from-up-there/proposed-123	before	artist_intent	background
+ants-from-up-there/proposed-124	before	artist_intent	background
+ants-from-up-there/proposed-125	during	fact	making
+ants-from-up-there/proposed-126	before	trivia	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-127	before	trivia	making	override (default background): same claim as in the seed
+ants-from-up-there/proposed-128	during	fact	making
+ants-from-up-there/proposed-129	after	trivia	reception
+ants-from-up-there/proposed-130	after	fact	reception
+# it-goes-on-westside-cowboy/album.yaml
+it-goes-on-westside-cowboy/auto-001	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-002	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-003	before	fact	meaning	override (default background): about the lyrics' themes
+it-goes-on-westside-cowboy/auto-004	before	fact	background
+it-goes-on-westside-cowboy/auto-005	before	fact	background
+it-goes-on-westside-cowboy/auto-006	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-013	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-014	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-015	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-016	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-017	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-018	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-019	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-022	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-023	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-024	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-025	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-026	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-027	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-028	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-031	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-032	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-033	before	fact	background
+it-goes-on-westside-cowboy/auto-034	before	fact	background
+it-goes-on-westside-cowboy/auto-035	before	fact	background
+it-goes-on-westside-cowboy/auto-040	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-041	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-042	before	fact	background
+it-goes-on-westside-cowboy/auto-043	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-045	before	fact	background
+it-goes-on-westside-cowboy/auto-046	before	fact	background
+it-goes-on-westside-cowboy/auto-047	after	fact	reception
+it-goes-on-westside-cowboy/auto-054	before	fact	background
+it-goes-on-westside-cowboy/auto-055	before	fact	background
+it-goes-on-westside-cowboy/auto-056	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-057	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-058	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-061	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-062	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-066	before	trivia	background
+it-goes-on-westside-cowboy/auto-067	before	trivia	background
+it-goes-on-westside-cowboy/auto-068	before	fact	background
+it-goes-on-westside-cowboy/auto-069	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-070	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-071	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-074	before	fact	background
+it-goes-on-westside-cowboy/auto-075	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-076	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-077	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-086	before	fact	background
+it-goes-on-westside-cowboy/auto-087	before	fact	making	override (default background): about writing, recording or how the band plays
+# it-goes-on-westside-cowboy/tracks/01-kick-stones-the-boys.yaml
+it-goes-on-westside-cowboy/auto-007	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-008	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-020	during	fact	making
+it-goes-on-westside-cowboy/auto-044	during	fact	making
+it-goes-on-westside-cowboy/auto-048	during	fact	making
+it-goes-on-westside-cowboy/auto-060	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-065	before	fact	background
+it-goes-on-westside-cowboy/auto-079	during	interpretation	meaning
+# it-goes-on-westside-cowboy/tracks/02-paperchains.yaml
+it-goes-on-westside-cowboy/auto-029	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-073	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-081	during	fact	making
+# it-goes-on-westside-cowboy/tracks/03-dobro.yaml
+it-goes-on-westside-cowboy/auto-038	before	fact	background
+it-goes-on-westside-cowboy/auto-039	before	fact	background
+it-goes-on-westside-cowboy/auto-080	during	interpretation	meaning
+# it-goes-on-westside-cowboy/tracks/04-well-done-kid-you-did-it.yaml
+it-goes-on-westside-cowboy/auto-011	before	fact	making	override (default background): about writing, recording or how the band plays
+# it-goes-on-westside-cowboy/tracks/05-worried-age.yaml
+it-goes-on-westside-cowboy/auto-012	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-049	during	fact	making
+it-goes-on-westside-cowboy/auto-078	during	interpretation	meaning
+it-goes-on-westside-cowboy/auto-083	during	interpretation	meaning
+# it-goes-on-westside-cowboy/tracks/06-big-wheels.yaml
+it-goes-on-westside-cowboy/auto-030	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-050	during	fact	making
+# it-goes-on-westside-cowboy/tracks/07-pin-up-boys.yaml
+it-goes-on-westside-cowboy/auto-009	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-021	during	fact	making
+it-goes-on-westside-cowboy/auto-036	before	fact	background
+it-goes-on-westside-cowboy/auto-037	before	fact	background
+it-goes-on-westside-cowboy/auto-052	during	fact	making
+it-goes-on-westside-cowboy/auto-053	after	trivia	reception
+it-goes-on-westside-cowboy/auto-059	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-063	during	fact	making
+it-goes-on-westside-cowboy/auto-064	after	fact	background	override (default reception): the video, not the record's reception
+it-goes-on-westside-cowboy/auto-072	after	interpretation	reception
+it-goes-on-westside-cowboy/auto-082	during	interpretation	meaning
+# it-goes-on-westside-cowboy/tracks/09-patchwork.yaml
+it-goes-on-westside-cowboy/auto-085	during	interpretation	meaning
+# it-goes-on-westside-cowboy/tracks/10-take-my-leaving-as-i-love-you.yaml
+it-goes-on-westside-cowboy/auto-010	before	fact	making	override (default background): about writing, recording or how the band plays
+it-goes-on-westside-cowboy/auto-051	during	fact	making
+it-goes-on-westside-cowboy/auto-084	during	interpretation	meaning
+# it-goes-on-westside-cowboy/proposals/20261123-165506/proposal.yaml
+it-goes-on-westside-cowboy/proposed-001	before	fact	background
+it-goes-on-westside-cowboy/proposed-002	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-003	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-004	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-005	before	fact	meaning	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-006	before	fact	background
+it-goes-on-westside-cowboy/proposed-007	after	fact	reception
+it-goes-on-westside-cowboy/proposed-008	before	fact	background
+it-goes-on-westside-cowboy/proposed-009	before	trivia	background
+it-goes-on-westside-cowboy/proposed-010	before	trivia	background
+it-goes-on-westside-cowboy/proposed-011	before	fact	background
+it-goes-on-westside-cowboy/proposed-012	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-013	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-014	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-015	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-016	after	artist_intent	reception
+it-goes-on-westside-cowboy/proposed-017	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-018	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-019	before	fact	background
+it-goes-on-westside-cowboy/proposed-020	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-021	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-022	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-023	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-024	after	artist_intent	reception
+it-goes-on-westside-cowboy/proposed-025	during	artist_intent	meaning
+it-goes-on-westside-cowboy/proposed-026	during	artist_intent	meaning
+it-goes-on-westside-cowboy/proposed-027	during	artist_intent	meaning
+it-goes-on-westside-cowboy/proposed-028	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-029	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-030	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-031	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-032	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-033	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-034	during	artist_intent	meaning
+it-goes-on-westside-cowboy/proposed-035	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-036	during	fact	making
+it-goes-on-westside-cowboy/proposed-037	before	trivia	background
+it-goes-on-westside-cowboy/proposed-038	during	fact	making
+it-goes-on-westside-cowboy/proposed-039	during	fact	making
+it-goes-on-westside-cowboy/proposed-040	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-041	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-042	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-043	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-044	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-045	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-046	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-047	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-048	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-049	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-050	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-051	before	fact	background
+it-goes-on-westside-cowboy/proposed-052	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-053	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-054	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-055	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-056	before	fact	background
+it-goes-on-westside-cowboy/proposed-057	before	fact	background
+it-goes-on-westside-cowboy/proposed-058	before	fact	background
+it-goes-on-westside-cowboy/proposed-059	during	artist_intent	meaning
+it-goes-on-westside-cowboy/proposed-060	before	fact	background
+it-goes-on-westside-cowboy/proposed-061	before	trivia	background
+it-goes-on-westside-cowboy/proposed-062	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-063	before	fact	background
+it-goes-on-westside-cowboy/proposed-064	before	fact	background
+it-goes-on-westside-cowboy/proposed-065	before	fact	background
+it-goes-on-westside-cowboy/proposed-066	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-067	before	fact	background
+it-goes-on-westside-cowboy/proposed-068	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-069	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-070	before	fact	background
+it-goes-on-westside-cowboy/proposed-071	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-072	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-073	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-074	during	fact	making
+it-goes-on-westside-cowboy/proposed-075	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-076	during	trivia	making
+it-goes-on-westside-cowboy/proposed-077	before	fact	background
+it-goes-on-westside-cowboy/proposed-078	before	fact	background
+it-goes-on-westside-cowboy/proposed-079	after	fact	reception
+it-goes-on-westside-cowboy/proposed-080	during	fact	making
+it-goes-on-westside-cowboy/proposed-081	during	fact	making
+it-goes-on-westside-cowboy/proposed-082	during	fact	making
+it-goes-on-westside-cowboy/proposed-083	during	fact	making
+it-goes-on-westside-cowboy/proposed-084	during	fact	making
+it-goes-on-westside-cowboy/proposed-085	after	trivia	reception
+it-goes-on-westside-cowboy/proposed-086	during	artist_intent	meaning
+it-goes-on-westside-cowboy/proposed-087	before	fact	background
+it-goes-on-westside-cowboy/proposed-088	before	fact	background
+it-goes-on-westside-cowboy/proposed-089	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-090	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-091	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-092	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-093	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-094	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-095	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-096	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-097	before	fact	background
+it-goes-on-westside-cowboy/proposed-098	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-099	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-100	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-101	during	fact	making
+it-goes-on-westside-cowboy/proposed-102	after	fact	background	override (default reception): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-103	before	fact	background
+it-goes-on-westside-cowboy/proposed-104	before	artist_intent	background
+it-goes-on-westside-cowboy/proposed-105	before	trivia	background
+it-goes-on-westside-cowboy/proposed-106	before	trivia	background
+it-goes-on-westside-cowboy/proposed-107	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-108	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-109	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-110	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-111	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-112	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-113	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-114	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-115	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-116	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-117	before	fact	background
+it-goes-on-westside-cowboy/proposed-118	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-119	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-120	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-121	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-122	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-123	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-124	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-125	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-126	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-127	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-128	during	fact	making
+it-goes-on-westside-cowboy/proposed-129	before	fact	background
+it-goes-on-westside-cowboy/proposed-130	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-131	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-132	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-133	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-134	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-135	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-136	during	fact	making
+it-goes-on-westside-cowboy/proposed-137	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-138	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-139	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-140	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-141	during	trivia	making
+it-goes-on-westside-cowboy/proposed-142	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-143	before	fact	background
+it-goes-on-westside-cowboy/proposed-144	after	interpretation	reception
+it-goes-on-westside-cowboy/proposed-145	before	fact	making	override (default background): same claim as in the seed
+it-goes-on-westside-cowboy/proposed-146	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-147	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-148	during	trivia	making
+it-goes-on-westside-cowboy/proposed-149	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-150	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-151	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-152	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-153	during	interpretation	meaning
+it-goes-on-westside-cowboy/proposed-154	after	interpretation	reception
+# knock-knock-smog/album.yaml
+knock-knock-smog/auto-001	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-002	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-003	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-007	after	interpretation	reception
+knock-knock-smog/auto-008	after	interpretation	reception
+knock-knock-smog/auto-009	after	fact	reception
+knock-knock-smog/auto-010	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-011	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-012	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-013	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-014	during	fact	making
+knock-knock-smog/auto-018	after	interpretation	reception
+knock-knock-smog/auto-030	before	fact	background
+knock-knock-smog/auto-031	before	fact	background
+knock-knock-smog/auto-032	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-033	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-034	before	fact	background
+knock-knock-smog/auto-035	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-036	before	fact	meaning	override (default background): about themes or what a song depicts
+knock-knock-smog/auto-039	before	trivia	background
+knock-knock-smog/auto-040	before	fact	background
+knock-knock-smog/auto-043	after	fact	reception
+knock-knock-smog/auto-044	after	fact	reception
+knock-knock-smog/auto-048	after	fact	reception
+knock-knock-smog/auto-049	before	fact	making	override (default background): about writing, recording or who played
+knock-knock-smog/auto-050	after	fact	reception
+# knock-knock-smog/tracks/01-let-s-move-to-the-country.yaml
+knock-knock-smog/auto-019	during	interpretation	meaning
+# knock-knock-smog/tracks/02-held.yaml
+knock-knock-smog/auto-004	after	fact	reception
+knock-knock-smog/auto-005	after	trivia	legacy	override (default reception): a later artist covering the song
+knock-knock-smog/auto-023	during	interpretation	meaning
+knock-knock-smog/auto-042	after	trivia	reception
+# knock-knock-smog/tracks/03-river-guard.yaml
+knock-knock-smog/auto-022	during	interpretation	meaning
+knock-knock-smog/auto-025	after	trivia	reception
+knock-knock-smog/auto-026	after	trivia	reception
+knock-knock-smog/auto-027	after	trivia	reception
+knock-knock-smog/auto-028	after	trivia	reception
+knock-knock-smog/auto-029	during	interpretation	meaning
+knock-knock-smog/auto-037	during	fact	meaning	override (default making): about themes or what a song depicts
+knock-knock-smog/auto-045	during	fact	making
+# knock-knock-smog/tracks/05-teenage-spaceship.yaml
+knock-knock-smog/auto-017	before	fact	meaning	override (default background): about themes or what a song depicts
+knock-knock-smog/auto-038	during	fact	meaning	override (default making): about themes or what a song depicts
+# knock-knock-smog/tracks/06-cold-blooded-old-times.yaml
+knock-knock-smog/auto-006	after	fact	reception
+knock-knock-smog/auto-015	during	interpretation	meaning
+knock-knock-smog/auto-016	after	trivia	reception
+knock-knock-smog/auto-024	after	fact	reception
+knock-knock-smog/auto-046	after	fact	meaning	override (default reception): about themes or what a song depicts
+# knock-knock-smog/tracks/07-sweet-treat.yaml
+knock-knock-smog/auto-041	during	fact	making
+# knock-knock-smog/tracks/09-i-could-drive-forever.yaml
+knock-knock-smog/auto-020	during	interpretation	meaning
+knock-knock-smog/auto-047	during	fact	making
+# knock-knock-smog/tracks/10-left-only-with-love.yaml
+knock-knock-smog/auto-021	during	interpretation	meaning
+# knock-knock-smog/proposals/20261123-175143/proposal.yaml
+knock-knock-smog/proposed-001	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-002	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-003	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-004	before	artist_intent	background
+knock-knock-smog/proposed-005	after	fact	reception
+knock-knock-smog/proposed-006	after	trivia	legacy	override (default reception): same claim as in the seed
+knock-knock-smog/proposed-007	after	fact	reception
+knock-knock-smog/proposed-008	after	interpretation	reception
+knock-knock-smog/proposed-009	after	interpretation	reception
+knock-knock-smog/proposed-010	after	fact	reception
+knock-knock-smog/proposed-011	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-012	before	fact	background
+knock-knock-smog/proposed-013	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-014	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-015	before	artist_intent	background
+knock-knock-smog/proposed-016	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-017	during	fact	making
+knock-knock-smog/proposed-018	after	artist_intent	reception
+knock-knock-smog/proposed-019	before	artist_intent	background
+knock-knock-smog/proposed-020	during	interpretation	meaning
+knock-knock-smog/proposed-021	after	trivia	reception
+knock-knock-smog/proposed-022	before	fact	meaning	override (default background): same claim as in the seed
+knock-knock-smog/proposed-023	after	artist_intent	reception
+knock-knock-smog/proposed-024	after	interpretation	reception
+knock-knock-smog/proposed-025	during	interpretation	meaning
+knock-knock-smog/proposed-026	during	interpretation	meaning
+knock-knock-smog/proposed-027	during	interpretation	meaning
+knock-knock-smog/proposed-028	after	artist_intent	reception
+knock-knock-smog/proposed-029	after	artist_intent	reception
+knock-knock-smog/proposed-030	during	interpretation	meaning
+knock-knock-smog/proposed-031	during	interpretation	meaning
+knock-knock-smog/proposed-032	after	artist_intent	reception
+knock-knock-smog/proposed-033	before	fact	background
+knock-knock-smog/proposed-034	after	fact	reception
+knock-knock-smog/proposed-035	before	artist_intent	background
+knock-knock-smog/proposed-036	before	artist_intent	background
+knock-knock-smog/proposed-037	after	trivia	reception
+knock-knock-smog/proposed-038	during	artist_intent	meaning
+knock-knock-smog/proposed-039	after	trivia	reception
+knock-knock-smog/proposed-040	before	artist_intent	background
+knock-knock-smog/proposed-041	during	artist_intent	meaning
+knock-knock-smog/proposed-042	before	artist_intent	background
+knock-knock-smog/proposed-043	before	artist_intent	background
+knock-knock-smog/proposed-044	before	artist_intent	background
+knock-knock-smog/proposed-045	after	trivia	reception
+knock-knock-smog/proposed-046	after	trivia	reception
+knock-knock-smog/proposed-047	after	fact	reception
+knock-knock-smog/proposed-048	during	interpretation	meaning
+knock-knock-smog/proposed-049	before	fact	background
+knock-knock-smog/proposed-050	before	fact	background
+knock-knock-smog/proposed-051	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-052	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-053	before	fact	background
+knock-knock-smog/proposed-054	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-055	before	artist_intent	background
+knock-knock-smog/proposed-056	before	fact	background
+knock-knock-smog/proposed-057	before	fact	meaning	override (default background): same claim as in the seed
+knock-knock-smog/proposed-058	during	fact	meaning	override (default making): same claim as in the seed
+knock-knock-smog/proposed-059	during	fact	meaning	override (default making): same claim as in the seed
+knock-knock-smog/proposed-060	before	trivia	background
+knock-knock-smog/proposed-061	before	fact	background
+knock-knock-smog/proposed-062	during	fact	making
+knock-knock-smog/proposed-063	during	fact	making
+knock-knock-smog/proposed-064	after	trivia	reception
+knock-knock-smog/proposed-065	after	fact	reception
+knock-knock-smog/proposed-066	before	artist_intent	background
+knock-knock-smog/proposed-067	after	fact	reception
+knock-knock-smog/proposed-068	during	fact	making
+knock-knock-smog/proposed-069	after	fact	meaning	override (default reception): same claim as in the seed
+knock-knock-smog/proposed-070	before	artist_intent	background
+knock-knock-smog/proposed-071	during	fact	making
+knock-knock-smog/proposed-072	after	fact	reception
+knock-knock-smog/proposed-073	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-074	after	fact	reception
+# knock-knock-smog/proposals/20261123-175744/proposal.yaml
+knock-knock-smog/proposed-001	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-002	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-003	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-004	before	artist_intent	background
+knock-knock-smog/proposed-005	after	fact	reception
+knock-knock-smog/proposed-006	after	trivia	legacy	override (default reception): same claim as in the seed
+knock-knock-smog/proposed-007	after	fact	reception
+knock-knock-smog/proposed-008	after	interpretation	reception
+knock-knock-smog/proposed-009	after	interpretation	reception
+knock-knock-smog/proposed-010	after	fact	reception
+knock-knock-smog/proposed-011	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-012	before	fact	background
+knock-knock-smog/proposed-013	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-014	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-015	before	artist_intent	background
+knock-knock-smog/proposed-016	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-017	during	fact	making
+knock-knock-smog/proposed-018	after	artist_intent	reception
+knock-knock-smog/proposed-019	before	artist_intent	background
+knock-knock-smog/proposed-020	during	interpretation	meaning
+knock-knock-smog/proposed-021	after	trivia	reception
+knock-knock-smog/proposed-022	before	fact	meaning	override (default background): same claim as in the seed
+knock-knock-smog/proposed-023	after	artist_intent	reception
+knock-knock-smog/proposed-024	after	interpretation	reception
+knock-knock-smog/proposed-025	during	interpretation	meaning
+knock-knock-smog/proposed-026	during	interpretation	meaning
+knock-knock-smog/proposed-027	during	interpretation	meaning
+knock-knock-smog/proposed-028	after	artist_intent	reception
+knock-knock-smog/proposed-029	after	artist_intent	reception
+knock-knock-smog/proposed-030	during	interpretation	meaning
+knock-knock-smog/proposed-031	during	interpretation	meaning
+knock-knock-smog/proposed-032	after	artist_intent	reception
+knock-knock-smog/proposed-033	before	fact	background
+knock-knock-smog/proposed-034	after	fact	reception
+knock-knock-smog/proposed-035	before	artist_intent	background
+knock-knock-smog/proposed-036	before	artist_intent	background
+knock-knock-smog/proposed-037	after	trivia	reception
+knock-knock-smog/proposed-038	during	artist_intent	meaning
+knock-knock-smog/proposed-039	after	trivia	reception
+knock-knock-smog/proposed-040	before	artist_intent	background
+knock-knock-smog/proposed-041	during	artist_intent	meaning
+knock-knock-smog/proposed-042	before	artist_intent	background
+knock-knock-smog/proposed-043	before	artist_intent	background
+knock-knock-smog/proposed-044	before	artist_intent	background
+knock-knock-smog/proposed-045	after	trivia	reception
+knock-knock-smog/proposed-046	after	trivia	reception
+knock-knock-smog/proposed-047	after	fact	reception
+knock-knock-smog/proposed-048	during	interpretation	meaning
+knock-knock-smog/proposed-049	before	fact	background
+knock-knock-smog/proposed-050	before	fact	background
+knock-knock-smog/proposed-051	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-052	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-053	before	fact	background
+knock-knock-smog/proposed-054	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-055	before	artist_intent	background
+knock-knock-smog/proposed-056	before	fact	background
+knock-knock-smog/proposed-057	before	fact	meaning	override (default background): same claim as in the seed
+knock-knock-smog/proposed-058	during	fact	meaning	override (default making): same claim as in the seed
+knock-knock-smog/proposed-059	during	fact	meaning	override (default making): same claim as in the seed
+knock-knock-smog/proposed-060	before	trivia	background
+knock-knock-smog/proposed-061	before	fact	background
+knock-knock-smog/proposed-062	during	fact	making
+knock-knock-smog/proposed-063	during	fact	making
+knock-knock-smog/proposed-064	after	trivia	reception
+knock-knock-smog/proposed-065	after	fact	reception
+knock-knock-smog/proposed-066	before	artist_intent	background
+knock-knock-smog/proposed-067	after	fact	reception
+knock-knock-smog/proposed-068	during	fact	making
+knock-knock-smog/proposed-069	after	fact	meaning	override (default reception): same claim as in the seed
+knock-knock-smog/proposed-070	before	artist_intent	background
+knock-knock-smog/proposed-071	during	fact	making
+knock-knock-smog/proposed-072	after	fact	reception
+knock-knock-smog/proposed-073	before	fact	making	override (default background): same claim as in the seed
+knock-knock-smog/proposed-074	after	fact	reception
+# placeholder-album/album.yaml
+placeholder-album/how-it-was-made	before	fact	background
+placeholder-album/legacy	after	interpretation	reception
+placeholder-album/contested-date	before	fact	background
+# placeholder-album/tracks/01-opener.yaml
+placeholder-album/opener-intro	between	trivia	making
+placeholder-album/drum-sample	during	fact	making
+placeholder-album/verse-meaning	during	artist_intent	meaning
+# placeholder-album/tracks/02-closer.yaml
+placeholder-album/closer-intro	between	trivia	making
+placeholder-album/unsourced-fact	after	fact	reception
+# changed 49 file(s)

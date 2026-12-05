@@ -7,8 +7,8 @@ apple_music_id: '6767652037'
 claims:
 - id: auto-007
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Haycocks had come to dislike "Kick Stones (The Boys)" after many live performances and initially
     opposed putting it on the album.
   reviewed: true
@@ -19,8 +19,8 @@ claims:
       initially opposed including it.
 - id: auto-008
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The band and Humphrey scaled the song's bloated concert arrangement down to a more restrained
     build, using a Velvet Underground live performance of "What Goes On" as a reference point.
   reviewed: true
@@ -31,8 +31,8 @@ claims:
       build, using a live performance of the Velvet Underground's "What Goes On" as a reference.
 - id: auto-020
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"Kick Stones (The Boys)" was the lead single, with a video made in collaboration with the football
     club F.C. United of Manchester.'
   reviewed: true
@@ -50,8 +50,8 @@ claims:
       Westside Cowboy's creative mind
 - id: auto-044
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The single 'Kick Stones (The Boys)' was inspired by the Velvet Underground's song 'What Goes On,'
     though its looseness gives it a fresh feel.
   body_long: On the track, Haycocks sometimes sings as if racing against an hourglass and sometimes draws
@@ -64,8 +64,8 @@ claims:
       it fresh, with Haycock sometimes singing as if he’s racing against an hourglass
 - id: auto-048
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The opening track builds from looping, whirring guitars into a dense wall of noise.
   reviewed: true
   sources:
@@ -75,8 +75,8 @@ claims:
       into an all-enveloping wall of noise
 - id: auto-060
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The reviewer says 'Kick Stones (The Boys)' has intoxicating momentum that will put a smile on
     the listener's face.
   author: NME
@@ -87,8 +87,8 @@ claims:
     excerpt: the latter’s intoxicating momentum will put a smile on your face
 - id: auto-065
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '''Kick Stones (The Boys)'' was the lead single from the album and has been described as ''mad,
     ''70s rock''.'
   reviewed: true
@@ -98,8 +98,8 @@ claims:
     excerpt: following the "mad, '70s rock" lead single 'Kick Stones (The Boys)', which arrived last month
 - id: auto-079
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Carter notes the song nods to late '60s/early '70s rock in the vein of The Velvet Underground.
   author: Daisy Carter
   reviewed: true

@@ -11,7 +11,7 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from app.models.enums import ClaimType, Depth, Phase, SourceKind, Stance, Tier
+from app.models.enums import ClaimType, Depth, SourceKind, Stance, Tier, Topic
 
 
 class CandidateSource(BaseModel):
@@ -40,8 +40,8 @@ class Candidate(BaseModel):
     # Set when subject is "track".
     track_number: int | None = Field(default=None, ge=1)
     type: ClaimType
-    depth: Depth = Depth.listen
-    phase: Phase | None = None
+    topic: Topic
+    depth: Depth = Depth.summary
     body: str
     body_long: str | None = None
     author: str | None = None

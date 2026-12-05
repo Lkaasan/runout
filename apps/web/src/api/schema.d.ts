@@ -93,7 +93,7 @@ export interface paths {
         };
         /**
          * Get Album
-         * @description Album, tracklist, credits and the `before` and `after` claims (approved only).
+         * @description Album, tracklist, credits, links and claims about the album and artist (approved only).
          */
         get: operations["get_album_albums__slug__get"];
         put?: never;
@@ -113,7 +113,7 @@ export interface paths {
         };
         /**
          * Get Track
-         * @description Track with its `between` intro, `during` moments, annotations, credits and links.
+         * @description Track with its claims, credits and links.
          */
         get: operations["get_track_albums__slug__tracks__number__get"];
         put?: never;
@@ -201,26 +201,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/musickit/developer-token": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Developer Token
-         * @description Short-lived MusicKit developer token. 503 when Apple credentials aren't configured.
-         */
-        get: operations["developer_token_musickit_developer_token_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/search": {
         parameters: {
             query?: never;
@@ -262,7 +242,6 @@ export interface components {
             id: number;
             /** Key */
             key: string;
-            phase: components["schemas"]["Phase"];
             /** Problems */
             problems: string[];
             /** Sources */
@@ -271,12 +250,11 @@ export interface components {
             /** Subject Id */
             subject_id: number;
             subject_type: components["schemas"]["EntityType"];
+            topic: components["schemas"]["Topic"];
             type: components["schemas"]["ClaimType"];
         };
         /** AlbumDetail */
         AlbumDetail: {
-            /** After */
-            after: components["schemas"]["ClaimOut"][];
             /** Apple Music Id */
             apple_music_id: string | null;
             /** Artist */
@@ -285,10 +263,12 @@ export interface components {
             artist_slug: string;
             /** Artwork Url */
             artwork_url: string | null;
-            /** Before */
-            before: components["schemas"]["ClaimOut"][];
+            /** Claims */
+            claims: components["schemas"]["ClaimOut"][];
             /** Credits */
             credits: components["schemas"]["CreditOut"][];
+            /** Links */
+            links: components["schemas"]["LinkOut"][];
             /** Release Date */
             release_date: string | null;
             /** Slug */
@@ -312,14 +292,6 @@ export interface components {
             slug: string;
             /** Title */
             title: string;
-        };
-        /** AnnotationOut */
-        AnnotationOut: {
-            claim: components["schemas"]["ClaimOut"];
-            /** Line End */
-            line_end: number;
-            /** Line Start */
-            line_start: number;
         };
         /** ArtistDetail */
         ArtistDetail: {
@@ -356,12 +328,12 @@ export interface components {
             depth: components["schemas"]["Depth"];
             /** Id */
             id: number;
-            phase: components["schemas"]["Phase"];
             /** Sources */
             sources: components["schemas"]["ClaimSourceOut"][];
             /** Subject Id */
             subject_id: number;
             subject_type: components["schemas"]["EntityType"];
+            topic: components["schemas"]["Topic"];
             type: components["schemas"]["ClaimType"];
         };
         /** ClaimPatch */
@@ -400,14 +372,7 @@ export interface components {
          * Depth
          * @enum {string}
          */
-        Depth: "listen" | "study";
-        /** DeveloperTokenOut */
-        DeveloperTokenOut: {
-            /** Expires At */
-            expires_at: number;
-            /** Token */
-            token: string;
-        };
+        Depth: "summary" | "deep";
         /** EntityDetail */
         EntityDetail: {
             /** Claims */
@@ -465,19 +430,6 @@ export interface components {
             to_id: number | null;
             to_type: components["schemas"]["EntityType"];
         };
-        /** MomentOut */
-        MomentOut: {
-            claim: components["schemas"]["ClaimOut"];
-            /** End Ms */
-            end_ms: number | null;
-            /** Start Ms */
-            start_ms: number;
-        };
-        /**
-         * Phase
-         * @enum {string}
-         */
-        Phase: "before" | "during" | "between" | "after";
         /**
          * Relation
          * @enum {string}
@@ -527,15 +479,18 @@ export interface components {
          * @enum {string}
          */
         Tier: "primary" | "secondary" | "tertiary";
+        /**
+         * Topic
+         * @description What part of the record's story a claim belongs to.
+         * @enum {string}
+         */
+        Topic: "background" | "making" | "meaning" | "reception" | "legacy";
         /** TrackDetail */
         TrackDetail: {
             /** Album Slug */
             album_slug: string;
-            /** Annotations */
-            annotations: components["schemas"]["AnnotationOut"][];
             /** Apple Music Id */
             apple_music_id: string | null;
-            between: components["schemas"]["ClaimOut"] | null;
             /** Claims */
             claims: components["schemas"]["ClaimOut"][];
             /** Credits */
@@ -548,8 +503,6 @@ export interface components {
             isrc: string | null;
             /** Links */
             links: components["schemas"]["LinkOut"][];
-            /** Moments */
-            moments: components["schemas"]["MomentOut"][];
             /** Number */
             number: number;
             /** Title */
@@ -878,26 +831,6 @@ export interface operations {
                     "application/json": {
                         [key: string]: string;
                     };
-                };
-            };
-        };
-    };
-    developer_token_musickit_developer_token_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful Response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DeveloperTokenOut"];
                 };
             };
         };

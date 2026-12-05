@@ -1,9 +1,13 @@
 /** Which tab of the information panel is open. Pure helpers. */
 
-/** Use the remembered tab if it still exists, else the first available. */
-export function resolveTab(stored: string | null, available: string[]): string | null {
-  if (stored && available.includes(stored)) return stored;
-  return available[0] ?? null;
+/** The remembered tab if it is on offer, else the preferred one, else the first. */
+export function resolveTab<T extends string>(
+  stored: string | null,
+  available: T[],
+  preferred?: T,
+): T | null {
+  const wanted = available.find((t) => t === stored) ?? available.find((t) => t === preferred);
+  return wanted ?? available[0] ?? null;
 }
 
 /** Arrow-key navigation for the tab list (wraps around). */
@@ -17,13 +21,22 @@ export function nextTab(available: string[], current: string, key: string): stri
   return current;
 }
 
-export type TabId = "meaning" | "listen" | "album";
+export type TabId = "overview" | "meaning" | "making" | "connections" | "sources";
+
+export const TAB_ORDER: TabId[] = ["overview", "meaning", "making", "connections", "sources"];
+
+/** Overview is always there; the others only when they have something to show. */
+export function availableTabs(has: Record<Exclude<TabId, "overview">, boolean>): TabId[] {
+  return TAB_ORDER.filter((t) => t === "overview" || has[t]);
+}
 
 /**
- * Song tabs exist only when a song is selected; the Album tab is always there. "Listen for" lists
- * the moments worth noticing in a song, so it only appears when the song has some.
+ * On narrow screens the panel sits below the tracklist, so picking a song brings it into view.
+ * Smooth only for readers who have not asked for less motion.
  */
-export function availableTabs(hasSong: boolean, hasListenFor = false): TabId[] {
-  if (!hasSong) return ["album"];
-  return hasListenFor ? ["meaning", "listen", "album"] : ["meaning", "album"];
+export function revealPanel(el: HTMLElement | null) {
+  if (!el || typeof window.matchMedia !== "function") return;
+  if (!window.matchMedia("(max-width: 1023px)").matches) return;
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  el.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
 }

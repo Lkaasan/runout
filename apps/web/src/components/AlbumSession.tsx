@@ -3,10 +3,12 @@
 import Link from "next/link";
 import type { AlbumDetail, TrackDetail } from "@/api/client";
 import { formatMs } from "@/lib/format";
+import { appleMusicAlbumUrl, appleMusicTrackUrl } from "@/lib/listen";
+import { revealPanel } from "@/lib/panel";
 import { trackKey } from "@/lib/tracks";
 import { AlbumCover } from "./AlbumCover";
 import { PanelProvider, usePanel } from "./panel/PanelProvider";
-import { type PanelTrack, selectPanelTab, SidePanel } from "./panel/SidePanel";
+import { PANEL_ID, type PanelTrack, selectPanelTab, SidePanel } from "./panel/SidePanel";
 
 /** The album page: the tracklist on the left, everything we know on the right. */
 export function AlbumSession({
@@ -27,19 +29,21 @@ export function AlbumSession({
     detail: details[i] ?? null,
   }));
 
+  const albumUrl = appleMusicAlbumUrl(album.apple_music_id);
+
   return (
     <PanelProvider tracks={panelTracks} initialId={initialTrackId}>
-      <main className="mx-auto max-w-6xl px-6 pb-24 pt-12">
+      <main className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6">
         <nav className="text-sm text-neutral-400">
           <Link href="/" className="hover:text-neutral-100">
             ← Albums
           </Link>
         </nav>
 
-        <header className="mt-8 flex items-end gap-5">
-          <AlbumCover url={album.artwork_url} title={album.title} className="size-32" />
+        <header className="mt-8 flex items-end gap-4 sm:gap-5">
+          <AlbumCover url={album.artwork_url} title={album.title} className="size-24 sm:size-32" />
           <div className="min-w-0">
-            <h1 className="text-4xl font-semibold tracking-tight">
+            <h1 className="break-words text-3xl font-semibold tracking-tight sm:text-4xl">
               <AlbumTitle title={album.title} />
             </h1>
             <p className="mt-1 text-lg text-neutral-400">
@@ -48,10 +52,17 @@ export function AlbumSession({
               </Link>
               {album.release_date ? ` · ${album.release_date.slice(0, 4)}` : ""}
             </p>
+            {albumUrl && (
+              <p className="mt-2 text-sm">
+                <ListenLink href={albumUrl} className="text-neutral-400 hover:text-neutral-100">
+                  Listen on Apple Music <span aria-hidden="true">↗</span>
+                </ListenLink>
+              </p>
+            )}
           </div>
         </header>
 
-        <div className="mt-8 grid items-start gap-8 lg:grid-cols-[22rem_minmax(0,1fr)]">
+        <div className="mt-8 grid grid-cols-[minmax(0,1fr)] items-start gap-8 lg:grid-cols-[22rem_minmax(0,1fr)]">
           <section aria-label="Tracklist" className="lg:sticky lg:top-6">
             <h2 className="text-sm uppercase tracking-widest text-neutral-500">Tracks</h2>
             <ol className="mt-3 space-y-1">
@@ -63,6 +74,7 @@ export function AlbumSession({
                   title={t.title}
                   durationMs={album.tracks[i].duration_ms}
                   notes={t.detail?.claims.length ?? 0}
+                  listenUrl={appleMusicTrackUrl(album.apple_music_id, album.tracks[i].apple_music_id)}
                 />
               ))}
             </ol>
@@ -83,7 +95,7 @@ function AlbumTitle({ title }: { title: string }) {
       type="button"
       onClick={() => {
         select(null);
-        selectPanelTab("album");
+        selectPanelTab("overview");
       }}
       title="About the album"
       className="text-left hover:text-neutral-300"
@@ -99,6 +111,7 @@ function TrackRow({
   title,
   durationMs,
   notes,
+  listenUrl,
 }: {
   id: string;
   number: number;
@@ -106,21 +119,22 @@ function TrackRow({
   durationMs: number | null;
   /** How many approved claims we have about this song. */
   notes: number;
+  listenUrl: string | null;
 }) {
   const { selectedId, select } = usePanel();
   const selected = selectedId === id;
 
   return (
-    <li>
+    <li className="flex items-center gap-1">
       <button
         type="button"
         onClick={() => {
           select(id);
-          selectPanelTab("meaning");
+          revealPanel(document.getElementById(PANEL_ID));
         }}
         aria-current={selected ? "true" : undefined}
         title="Read about this song"
-        className={`flex w-full items-center gap-4 rounded-lg px-3 py-2 text-left hover:bg-neutral-900 ${
+        className={`flex min-w-0 flex-1 items-center gap-4 rounded-lg px-3 py-2 text-left hover:bg-neutral-900 ${
           selected ? "bg-neutral-900" : ""
         }`}
       >
@@ -144,6 +158,41 @@ function TrackRow({
           <span className="tabular-nums text-neutral-500">{formatMs(durationMs)}</span>
         )}
       </button>
+      {listenUrl && (
+        <ListenLink
+          href={listenUrl}
+          label={`Listen to ${title} on Apple Music`}
+          className="rounded-lg px-2 py-2 text-neutral-500 hover:bg-neutral-900 hover:text-neutral-100"
+        >
+          <span aria-hidden="true">↗</span>
+        </ListenLink>
+      )}
     </li>
+  );
+}
+
+/** Listening happens elsewhere: a plain outbound link, no embed. */
+function ListenLink({
+  href,
+  label,
+  className,
+  children,
+}: {
+  href: string;
+  label?: string;
+  className: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={label}
+      title={label}
+      className={className}
+    >
+      {children}
+    </a>
   );
 }

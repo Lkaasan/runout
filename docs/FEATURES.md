@@ -9,7 +9,7 @@ The current direction is set by [plans/reference-pivot/plan.md](../plans/referen
 - One feature per PR where possible. Features are grouped by area, not ordered: you decide what to build next and move it into **Next up**.
 - Anything with a ⚠️ has a legal, licensing or account decision to make before building.
 
-**Status (2026-12-04):** Runout is a sourced reference for albums, artists and the music industry. Search, the homepage, artist pages and the album page (tracklist beside an information panel; `?track=N` links straight to a song) are in. The [reference pivot](../plans/reference-pivot/plan.md) is under way: the panel still has the older Meaning, Listen for and Album tabs, and leftover code from the earlier direction is removed in its next slices.
+**Status (2026-12-05):** Runout is a sourced reference for albums, artists and the music industry. Search, the homepage, artist pages and the album page (tracklist beside an information panel; `?track=N` links straight to a song) are in. The [reference pivot](../plans/reference-pivot/plan.md) is under way: the player, MusicKit and lyrics code are gone, and albums and songs link out to Apple Music. Claims are filed by topic, and the panel has Overview, Meaning, Making, Connections and Sources tabs.
 
 ## The vision
 
@@ -35,21 +35,22 @@ The core product surface.
 
 - [x] **S1 Panel shell.** Tracklist on the left, information panel on the right on laptop and tablet; on small screens they stack (a true bottom sheet is still to do, see X3). Tab bar that remembers the last tab; picking a song opens it.
 - [x] **S2 Embedded depth.** Cards show the short body with a "Go deeper" disclosure for the long text and sources.
+- [x] **S8 Listen links.** "Listen on Apple Music" on the album and each song, from the stored Apple Music ID. Nothing shows without one.
 - [ ] **S5 Layers.** Artist, album and track layers one tap away.
-- [ ] **S6 Topics.** Claims are grouped by topic (background, making, meaning, reception, legacy). Reference pivot slice 3.
-- [ ] **S7 Tabs by topic.** The tabs below, hiding any with nothing to show (except Overview). Reference pivot slice 4.
+- [x] **S6 Topics.** Claims are filed by topic (background, making, meaning, reception, legacy).
+- [x] **S7 Tabs by topic.** The tabs below, for the album or the selected song, hiding any with nothing to show (except Overview).
 
 ### Tabs
 
 | Tab | What it shows | Depends on |
 |-----|---------------|------------|
-| **Overview** | Album-level background and summary claims | S6 |
+| **Overview** | Background, reception and legacy claims | S6 |
 | **Meaning** | Sourced explanation: artist's own words first, then documented background, then interpretations, each styled differently | Existing claims |
 | **Making** | How it was recorded, who played what, credits, studio | S6, credits data |
 | **Connections** | Samples, influences, covers | Links data |
 | **Sources** | Every source behind what you have read, with tier, stance and excerpts | Existing claims |
 
-Reception gets a tab later, once there is content for it.
+Reception gets a tab later, once there is content for it; until then it sits in Overview.
 
 ## Industry
 
@@ -139,12 +140,8 @@ Needs user accounts, which the foundations plan explicitly left out. Decide the 
 
 ## Next up
 
-The [reference pivot](../plans/reference-pivot/plan.md) slices, one PR each, in order:
+The remaining [reference pivot](../plans/reference-pivot/plan.md) slices, one PR each, in order (1 docs, 2 removing playback, 3 topics and 4 the album page are done):
 
-1. Docs and positioning.
-2. Remove the player, Apple Music server code and lyrics code; add "Listen on Apple Music" links.
-3. Topics replace phases; moments and annotations go (S6).
-4. Album page by topic (S7).
 5. Labels, studios and their pages (I1, I2).
 6. Content: a niche of 20 to 30 albums (K6, human-led).
 
@@ -163,6 +160,7 @@ The [reference pivot](../plans/reference-pivot/plan.md) slices, one PR each, in 
 
 Shipped items with PR links go here, newest first. Older entries describe the product as it was then.
 
+- Album page by topic (S7): reference pivot slice 4
 - Search, homepage and artist pages (X5, part): [#20](https://github.com/Lkaasan/runout/pull/20)
 - Browse-first album page: [#19](https://github.com/Lkaasan/runout/pull/19)
 - Layout: tracklist left, information right; Album tab (before, after, credits) and Meaning tab (all of a song's approved claims, grouped by who is speaking)
@@ -179,7 +177,7 @@ Shipped items with PR links go here, newest first. Older entries describe the pr
 
 The product was first built around reading along while a record played. Playback was parked on 2026-11-23 and the idea was dropped on 2026-12-04. IDs are kept so old PRs still make sense. Nothing here is planned.
 
-### Play the music (removed in reference pivot slice 2)
+### Play the music (code removed)
 
 - **P1 to P3, P5, P6** (shipped in [#4](https://github.com/Lkaasan/runout/pull/4)): player interface and fake player, playback state provider, player bar, non-subscriber handling, track highlighting and queue.
 - **P4 Apple Music playback** (built in #4, never tested with real credentials): `MusicKitPlayer` and `GET /musickit/developer-token`.
@@ -191,7 +189,7 @@ The product was first built around reading along while a record played. Playback
 - **G2 Play the original.** Pause the album to play a sampled track.
 - **Z2 Spotify support** and **Z4 Saved sessions and listening history.**
 
-### Lyrics (removed in reference pivot slices 2 and 3)
+### Lyrics (code and tables removed)
 
 - **L1 Lyrics provider**, **L2 Lyrics tab**, **L3 Annotation markers**, **L4 Lyrics page**, **L5 Dev lyrics stub.** None shipped beyond the interface. Lyric text is never stored.
 

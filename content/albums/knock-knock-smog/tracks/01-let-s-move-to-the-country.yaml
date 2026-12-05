@@ -7,8 +7,8 @@ apple_music_id: '81379241'
 claims:
 - id: auto-019
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"Let''s Move to the Country," the opening track, sets up the album''s narrative: a wandering
     man ready to settle down.'
   author: the Pitchfork reviewer
