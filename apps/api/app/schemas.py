@@ -101,14 +101,6 @@ class TrackSummary(BaseModel):
     apple_music_id: str | None
 
 
-class AlbumDetail(AlbumSummary):
-    apple_music_id: str | None
-    tracks: list[TrackSummary]
-    credits: list[CreditOut]
-    # Approved claims about the album and its artist.
-    claims: list[ClaimOut]
-
-
 class LinkOut(BaseModel):
     relation: Relation
     from_type: EntityType
@@ -118,6 +110,16 @@ class LinkOut(BaseModel):
     target_title: str | None
     target_apple_music_id: str | None
     claim: ClaimOut | None
+
+
+class AlbumDetail(AlbumSummary):
+    apple_music_id: str | None
+    tracks: list[TrackSummary]
+    credits: list[CreditOut]
+    # Approved claims about the album and its artist.
+    claims: list[ClaimOut]
+    # Samples, influences and the like that start at the album.
+    links: list[LinkOut]
 
 
 class TrackDetail(TrackSummary):

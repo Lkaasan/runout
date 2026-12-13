@@ -13,15 +13,15 @@ beforeEach(() => {
 });
 afterEach(cleanup);
 
-function claim(id: number, body: string, type: Claim["type"] = "fact"): Claim {
+function claim(id: number, body: string, topic: Claim["topic"]): Claim {
   return {
     id,
     subject_type: "track",
     subject_id: 1,
-    type,
+    type: "fact",
     body,
     body_long: null,
-    topic: "making",
+    topic,
     depth: "summary",
     author: null,
     confidence: null,
@@ -42,56 +42,86 @@ const album = {
     { number: 2, disc: 1, title: "River Guard", duration_ms: 382_000, apple_music_id: null },
   ],
   credits: [{ person: "Jim O'Rourke", role: "producer" }],
-  claims: [claim(100, "Recorded in ten days.")],
+  claims: [claim(100, "Announced in the autumn.", "background")],
+  links: [],
 } as unknown as AlbumDetail;
 
 const details = [
-  {
-    number: 1,
-    claims: [claim(1, "Held was the first single.")],
-    credits: [],
-    links: [],
-  },
+  { number: 1, claims: [claim(1, "Held was the first single.", "background")], credits: [], links: [] },
   {
     number: 2,
-    claims: [claim(2, "River Guard was written on a drive.")],
+    claims: [
+      claim(2, "River Guard is about a prison guard.", "meaning"),
+      claim(3, "Piano and slide guitar.", "making"),
+    ],
     credits: [],
     links: [],
   },
 ] as unknown as TrackDetail[];
 
+const tabNames = () => screen.getAllByRole("tab").map((t) => t.textContent);
+const pick = (name: RegExp) => fireEvent.click(screen.getByRole("button", { name }));
+const openTab = (name: string) => fireEvent.click(screen.getByRole("tab", { name }));
+const selected = (name: string) => screen.getByRole("tab", { name, selected: true });
+
 describe("AlbumSession", () => {
   it("opens on the album overview with the tracklist beside it", () => {
     render(<AlbumSession album={album} details={details} />);
-    expect(screen.getByText("Recorded in ten days.")).toBeTruthy();
-    expect(screen.queryByRole("tab", { name: "Meaning" })).toBeNull();
+    expect(screen.getByText("Announced in the autumn.")).toBeTruthy();
+    expect(selected("Overview")).toBeTruthy();
+    expect(tabNames()).toEqual(["Overview", "Making"]);
     expect(screen.getAllByRole("listitem")).toHaveLength(2);
   });
 
-  it("shows what we know about a song when it is picked", () => {
+  it("opens a song on its meaning, offering only tabs with something in them", () => {
     render(<AlbumSession album={album} details={details} />);
-    fireEvent.click(screen.getByRole("button", { name: /River Guard/ }));
-    expect(screen.getByText("River Guard was written on a drive.")).toBeTruthy();
-    expect(screen.getByRole("tab", { name: "Meaning", selected: true })).toBeTruthy();
+    pick(/River Guard/);
+    expect(selected("Meaning")).toBeTruthy();
+    expect(screen.getByText("River Guard is about a prison guard.")).toBeTruthy();
+    expect(tabNames()).toEqual(["Overview", "Meaning", "Making"]);
     expect(screen.getByRole("button", { name: /River Guard/ }).getAttribute("aria-current")).toBe(
       "true",
     );
   });
 
+  it("falls back to Overview for a song with no meaning notes", () => {
+    render(<AlbumSession album={album} details={details} />);
+    pick(/Held/);
+    expect(selected("Overview")).toBeTruthy();
+    expect(screen.getByText("Held was the first single.")).toBeTruthy();
+    expect(tabNames()).toEqual(["Overview"]);
+  });
+
+  it("keeps the chosen tab from one song to the next", () => {
+    render(<AlbumSession album={album} details={details} />);
+    pick(/River Guard/);
+    openTab("Making");
+    pick(/Held/);
+    pick(/River Guard/);
+    expect(selected("Making")).toBeTruthy();
+    expect(screen.getByText("Piano and slide guitar.")).toBeTruthy();
+  });
+
   it("returns to the whole album from the song, and from the album title", () => {
     render(<AlbumSession album={album} details={details} />);
-    fireEvent.click(screen.getByRole("button", { name: /Held/ }));
-    fireEvent.click(screen.getByRole("button", { name: "Whole album" }));
-    expect(screen.getByText("Recorded in ten days.")).toBeTruthy();
+    pick(/Held/);
+    pick(/^Whole album$/);
+    expect(screen.getByText("Announced in the autumn.")).toBeTruthy();
 
-    fireEvent.click(screen.getByRole("button", { name: /Held/ }));
-    fireEvent.click(screen.getByRole("button", { name: "Knock Knock" }));
-    expect(screen.getByText("Recorded in ten days.")).toBeTruthy();
+    pick(/River Guard/);
+    pick(/^Knock Knock$/);
+    expect(selected("Overview")).toBeTruthy();
+    expect(screen.getByText("Announced in the autumn.")).toBeTruthy();
   });
 
   it("opens on a song named in the address", () => {
     render(<AlbumSession album={album} details={details} initialTrackId="1-2" />);
-    expect(screen.getByText("River Guard was written on a drive.")).toBeTruthy();
+    expect(screen.getByText("River Guard is about a prison guard.")).toBeTruthy();
+  });
+
+  it("says when a song failed to load", () => {
+    render(<AlbumSession album={album} details={[null, details[1]]} initialTrackId="1-1" />);
+    expect(screen.getByText(/could not be loaded/)).toBeTruthy();
   });
 
   it("links the artist name to the artist page", () => {
@@ -101,8 +131,8 @@ describe("AlbumSession", () => {
 
   it("shows how many notes each song has", () => {
     render(<AlbumSession album={album} details={details} />);
-    const row = screen.getByRole("button", { name: /Held/ });
-    expect(within(row).getByTitle("1 notes about this song")).toBeTruthy();
+    const row = screen.getByRole("button", { name: /River Guard/ });
+    expect(within(row).getByTitle("2 notes about this song")).toBeTruthy();
   });
 
   it("links out to Apple Music for the album and each song that has an ID", () => {

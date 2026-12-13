@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from app.models import Claim, Link, Track
+from app.models import Album, Claim, Link, Track
 from app.models.enums import Status
 
 
@@ -28,6 +28,21 @@ def test_album_detail_has_only_approved_claims(seeded):
     assert by_topic["background"]["body"].startswith("Recorded")
     assert by_topic["reception"]["author"] == "Placeholder Critic"
     assert album["credits"] == [{"person": "Pat Producer", "role": "producer"}]
+
+
+def test_album_links_are_returned_only_when_their_claim_is_public(seeded, engine):
+    assert seeded.get("/albums/placeholder-album").json()["links"] == []
+    with Session(engine) as s:
+        link = s.query(Link).one()
+        album_id = s.query(Album).one().id
+        link.from_type, link.from_id = "album", album_id
+        s.commit()
+    (link,) = seeded.get("/albums/placeholder-album").json()["links"]
+    assert link["target_title"] == "Original Break"
+    with Session(engine) as s:
+        s.query(Claim).filter_by(key="placeholder-album/drum-sample").one().status = Status.draft
+        s.commit()
+    assert seeded.get("/albums/placeholder-album").json()["links"] == []
 
 
 def test_depth_filter(seeded):

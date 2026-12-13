@@ -93,7 +93,7 @@ export interface paths {
         };
         /**
          * Get Album
-         * @description Album, tracklist, credits and the claims about the album and its artist (approved only).
+         * @description Album, tracklist, credits, links and claims about the album and artist (approved only).
          */
         get: operations["get_album_albums__slug__get"];
         put?: never;
@@ -267,6 +267,8 @@ export interface components {
             claims: components["schemas"]["ClaimOut"][];
             /** Credits */
             credits: components["schemas"]["CreditOut"][];
+            /** Links */
+            links: components["schemas"]["LinkOut"][];
             /** Release Date */
             release_date: string | null;
             /** Slug */

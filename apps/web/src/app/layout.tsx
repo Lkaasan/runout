@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Album Deep-Dive",
-  description: "Sit-down album listening with sourced context.",
+  description: "A sourced reference for albums, artists and the music industry.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

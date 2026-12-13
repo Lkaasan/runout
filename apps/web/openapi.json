@@ -152,6 +152,13 @@
             "title": "Credits",
             "type": "array"
           },
+          "links": {
+            "items": {
+              "$ref": "#/components/schemas/LinkOut"
+            },
+            "title": "Links",
+            "type": "array"
+          },
           "release_date": {
             "anyOf": [
               {
@@ -190,7 +197,8 @@
           "apple_music_id",
           "tracks",
           "credits",
-          "claims"
+          "claims",
+          "links"
         ],
         "title": "AlbumDetail",
         "type": "object"
@@ -1247,7 +1255,7 @@
     },
     "/albums/{slug}": {
       "get": {
-        "description": "Album, tracklist, credits and the claims about the album and its artist (approved only).",
+        "description": "Album, tracklist, credits, links and claims about the album and artist (approved only).",
         "operationId": "get_album_albums__slug__get",
         "parameters": [
           {
