@@ -109,6 +109,7 @@ def intent(id_="c", author="David Gilmour", body="Gilmour said he loved the albu
     return Candidate(
         id=id_,
         type=ClaimType.artist_intent,
+        topic="meaning",
         author=author,
         body=body,
         sources=[
@@ -215,8 +216,10 @@ ARTICLE = (
 def test_targets_are_artist_intent_claims_without_a_proposed_primary():
     done = intent("a")
     done.sources[0].primary_proposed = True
-    other = Candidate(id="f", type=ClaimType.fact, body="A fact", sources=[])
-    no_speaker = Candidate(id="n", type=ClaimType.artist_intent, body="x", author=None)
+    other = Candidate(id="f", type=ClaimType.fact, topic="making", body="A fact", sources=[])
+    no_speaker = Candidate(
+        id="n", type=ClaimType.artist_intent, topic="meaning", body="x", author=None
+    )
     assert [c.id for c in targets([done, intent("b"), other, no_speaker])] == ["b"]
 
 

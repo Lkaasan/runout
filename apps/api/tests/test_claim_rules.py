@@ -99,8 +99,8 @@ def test_approved_only_filters_to_approved(session):
                 subject_id=1,
                 type=ClaimType.trivia,
                 body="b",
-                phase="before",
-                depth="listen",
+                topic="background",
+                depth="summary",
                 status=status,
             )
         )

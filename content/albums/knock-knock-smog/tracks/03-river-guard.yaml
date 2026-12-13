@@ -7,8 +7,8 @@ apple_music_id: '81379245'
 claims:
 - id: auto-022
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: The reviewer suggests "River Guard," about a prison guard watching swimming prisoners, may be
     a metaphor for the act of interpreting songs and deferring final judgment on their meaning.
   author: the Pitchfork reviewer
@@ -20,8 +20,8 @@ claims:
       his songs.
 - id: auto-025
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan recalled a Belgian interviewer who insisted on calling him "Mr. Callahan" after hearing
     the song.
   reviewed: true
@@ -32,8 +32,8 @@ claims:
       after hearing that song.
 - id: auto-026
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan mentioned a four-year-old fan who loved the album and would dictate letters to her parents
     asking him about the "tall grass" line.
   reviewed: true
@@ -46,8 +46,8 @@ claims:
     excerpt: There was a little girl who used to write me, she must’ve been about four-years-old.
 - id: auto-027
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan noted that actress Milla Jovovich had said in interviews she would watch the ending of
     the movie Contact with the sound off while listening to "River Guard."
   reviewed: true
@@ -58,8 +58,8 @@ claims:
       Contact movie with the sound off and “River Guard” on.
 - id: auto-028
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Callahan said he wished someone would create a slow-motion edit pairing "River Guard" with the
     prison-escape scene from season two of Orange Is the New Black.
   reviewed: true
@@ -70,8 +70,8 @@ claims:
       still waiting.
 - id: auto-029
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Callahan opens the song with a line about taking prisoners swimming, and sings they "have the
     time of their lives," setting up a sparse arrangement over which the song explores a prison guard's
     existential struggle.
@@ -84,8 +84,8 @@ claims:
       own existential battle as he watches over prisoners swimming in a river.
 - id: auto-037
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"River Guard" is narrated by a prison guard who watches inmates swim and reflects on that image
     as a metaphor for his own life.'
   reviewed: true
@@ -96,8 +96,8 @@ claims:
       the context of his own life
 - id: auto-045
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"River Guard"''s arrangement of mournful piano and slide guitar moves slowly like light rain
     but builds toward something life-affirming.'
   reviewed: true

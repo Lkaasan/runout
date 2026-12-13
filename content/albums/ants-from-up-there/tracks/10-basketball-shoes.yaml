@@ -7,8 +7,8 @@ apple_music_id: '1586070269'
 claims:
 - id: auto-025
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Basketball Shoes'' is a twelve-minute closing track structured like a surrealist three-act
     play, containing leitmotifs from ''Concorde'', ''Snow Globes'' and ''Intro'' and climaxing with saxophone,
     violin, and vocals.'
@@ -24,8 +24,8 @@ claims:
       emo, resulting in an ultimate climax of saxophone, violin, and vocals
 - id: auto-026
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '''Basketball Shoes'' was one of the band''s earliest songs, predating their debut album, and
     originally described an unhealthy obsession with Charli XCX before its lyrics were changed for the
     final version.'
@@ -38,8 +38,8 @@ claims:
       lyrical changes for the final version
 - id: auto-040
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Sam Richards of Uncut compared 'Basketball Shoes' favourably to 'Marquee Moon' and Godspeed You!
     Black Emperor, calling it a gut-wrenching epic of Dostoevskian proportions.
   author: Sam Richards
@@ -52,8 +52,8 @@ claims:
       "a gut-wrenching epic of Dostoevskian proportions"
 - id: auto-041
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Kyle Kohner characterized 'Basketball Shoes' emotional impact as devastating yet cleansing.
   author: Kyle Kohner
   reviewed: true
@@ -63,8 +63,8 @@ claims:
     excerpt: Kohner characterised it as "devastating, yet cleansing" emotional impact
 - id: auto-067
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '"Basketball Shoes" is a three-part epic that makes up the final twelve minutes of the record
     and had long been a fan favorite before the album''s release.'
   reviewed: true
@@ -75,8 +75,8 @@ claims:
       fan favorite
 - id: auto-087
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Basketball Shoes had been long-awaited by the band's live audiences before appearing on this album.
   reviewed: true
   sources:
@@ -86,8 +86,8 @@ claims:
       at their gigs
 - id: auto-096
   type: trivia
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The closing track "Basketball Shoes" has been spoken of with hushed reverence by fans since the
     band's early days and went through numerous versions and rewrites since 2019.
   body_long: The reviewer likens its legendary status among fans to Radiohead's long-bootlegged "True

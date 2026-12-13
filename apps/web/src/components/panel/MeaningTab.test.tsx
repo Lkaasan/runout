@@ -7,7 +7,7 @@ import { MeaningTab } from "./MeaningTab";
 
 afterEach(cleanup);
 
-function claim(id: number, type: Claim["type"], body: string, depth: Claim["depth"] = "listen"): Claim {
+function claim(id: number, type: Claim["type"], body: string, depth: Claim["depth"] = "summary"): Claim {
   return {
     id,
     subject_type: "track",
@@ -15,7 +15,7 @@ function claim(id: number, type: Claim["type"], body: string, depth: Claim["dept
     type,
     body,
     body_long: null,
-    phase: "during",
+    topic: "making",
     depth,
     author: type === "interpretation" ? "A Critic" : null,
     confidence: null,
@@ -32,7 +32,7 @@ describe("MeaningTab", () => {
         detail={detail([
           claim(1, "fact", "A documented fact."),
           claim(2, "artist_intent", "In the band's words."),
-          claim(3, "fact", "A deep detail.", "study"),
+          claim(3, "fact", "A deep detail.", "deep"),
         ])}
       />,
     );
@@ -55,20 +55,25 @@ describe("MeaningTab", () => {
 
 describe("AlbumTab", () => {
   const album = (over: Partial<AlbumDetail>) =>
-    ({ title: "Animals", before: [], after: [], credits: [], ...over }) as AlbumDetail;
+    ({ title: "Animals", claims: [], credits: [], ...over }) as AlbumDetail;
 
-  it("shows before, after and credits", () => {
+  it("groups claims by topic, in order, and shows credits", () => {
     render(
       <AlbumTab
         album={album({
-          before: [claim(1, "fact", "Recorded in 1976.")],
-          after: [claim(2, "fact", "Reached number 2.")],
+          claims: [
+            { ...claim(2, "fact", "Reached number 2."), topic: "reception" },
+            { ...claim(1, "fact", "Recorded in 1976."), topic: "making" },
+          ],
           credits: [{ person: "Brian Humphries", role: "engineer" }],
         })}
       />,
     );
-    expect(screen.getByText("Before you listen")).toBeTruthy();
-    expect(screen.getByText("After")).toBeTruthy();
+    expect(screen.getAllByRole("heading").map((h) => h.textContent)).toEqual([
+      "Making",
+      "Reception",
+      "Credits",
+    ]);
     expect(screen.getByText("Brian Humphries")).toBeTruthy();
   });
 

@@ -7,8 +7,8 @@ apple_music_id: '1586070260'
 claims:
 - id: auto-011
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Intro'' is a 54-second instrumental incorporating klezmer elements and was one of the first
     songs the band wrote, predating their debut album.'
   reviewed: true
@@ -22,8 +22,8 @@ claims:
     excerpt: was one of the first songs the band wrote, predating their debut
 - id: auto-055
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The Intro is a more succinct version of the klezmer-centred intro from the debut, segueing fluidly
     into 'Chaos Space Marine'.
   author: James Kilkenny
@@ -37,8 +37,8 @@ claims:
     excerpt: This time it segues fluidly into 'Chaos Space Marine'
 - id: auto-089
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The "Intro" lasts only 54 seconds before leading directly into "Chaos Space Marine."
   reviewed: true
   sources:

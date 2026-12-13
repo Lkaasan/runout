@@ -77,10 +77,8 @@ def to_seed_documents(proposal: Proposal) -> tuple[list[dict], list[dict]]:
                 "track": c.track_number if c.subject == "track" else "album",
                 "id": c.id,
                 "type": c.type.value,
+                "topic": c.topic.value,
                 "depth": c.depth.value,
-                "phase": (
-                    c.phase.value if c.phase else ("during" if c.subject == "track" else "before")
-                ),
                 "body": c.body,
                 **({"body_long": c.body_long} if c.body_long else {}),
                 **({"author": c.author} if c.author else {}),
@@ -139,7 +137,7 @@ def render_report(result: RunResult, run_id: str) -> str:
     lines += ["", "## Proposals", ""]
     for c in cands:
         where = f"track {c.track_number}" if c.subject == "track" else "album"
-        lines.append(f"### {c.id} ({c.type.value}, {where}, {c.depth.value})")
+        lines.append(f"### {c.id} ({c.type.value}, {where}, {c.topic.value}, {c.depth.value})")
         lines.append(c.body)
         for s in c.sources:
             tier = " PRIMARY" if s.tier == Tier.primary else ""

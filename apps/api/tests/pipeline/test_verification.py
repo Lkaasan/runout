@@ -38,6 +38,7 @@ def cand(id_, body, type_=ClaimType.fact, author=None, page=WIKI, excerpt=None) 
     return Candidate(
         id=id_,
         type=type_,
+        topic="making",
         body=body,
         author=author,
         sources=[

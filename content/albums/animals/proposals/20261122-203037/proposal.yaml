@@ -57,8 +57,8 @@ claims:
 - track: album
   id: proposed-001
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Animals was produced by Pink Floyd at their new Britannia Row Studios in London and recorded between
     April and December 1976.
   reviewed: false
@@ -73,8 +73,8 @@ claims:
 - track: album
   id: proposed-002
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Animals is a concept album focused on the sociopolitical conditions of mid-1970s Britain, with
     its cover conceived by Roger Waters and designed by Storm Thorgerson.
   reviewed: false
@@ -89,8 +89,8 @@ claims:
 - track: album
   id: proposed-003
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Pink Floyd released no singles from Animals, instead promoting it through the In the Flesh tour.
   reviewed: false
   sources:
@@ -100,8 +100,8 @@ claims:
 - track: album
   id: proposed-004
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Waters' frustration with audiences on the In the Flesh tour inspired Pink Floyd's next album,
     The Wall.
   reviewed: false
@@ -112,8 +112,8 @@ claims:
 - track: album
   id: proposed-005
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Animals reached number 2 in the UK and number 3 in the US, initially getting mixed reviews before
     being seen more favourably over time.
   reviewed: false
@@ -127,8 +127,8 @@ claims:
 - track: album
   id: proposed-006
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: With the exception of 'Dogs', co-written by David Gilmour, all tracks were written by Roger Waters,
     and keyboardist Richard Wright received no writing credit on the album.
   reviewed: false
@@ -143,8 +143,8 @@ claims:
 - track: 2
   id: proposed-007
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '''Dogs'' began life as ''You''ve Got to Be Crazy'', a song previously performed live and considered
     for Wish You Were Here before being reworked for Animals.'
   reviewed: false
@@ -156,8 +156,8 @@ claims:
 - track: 4
   id: proposed-008
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '''Sheep'' began life as ''Raving and Drooling'', a song previously performed live and considered
     for Wish You Were Here before being reworked for Animals.'
   reviewed: false
@@ -169,8 +169,8 @@ claims:
 - track: 1
   id: proposed-009
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '''Pigs on the Wing'' was the only wholly new song on the album, split into two parts to open
     and close it, and it references Waters'' relationship with his new romantic interest Carolyne Anne
     Christie.'
@@ -184,8 +184,8 @@ claims:
 - track: 1
   id: proposed-010
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: When Waters and Mason accidentally erased one of Gilmour's guitar solos, guitarist Snowy White
     was brought in to record a solo for 'Pigs on the Wing', which appeared only on the 8-track cartridge
     release.
@@ -205,8 +205,8 @@ claims:
 - track: album
   id: proposed-011
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: The album's concept describes the apparent social and moral decay of society by likening the human
     condition to that of animals.
   author: Glenn Povey
@@ -219,8 +219,8 @@ claims:
 - track: album
   id: proposed-012
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Loosely based on George Orwell's Animal Farm, the album uses dogs, pigs, and sheep to represent
     different classes of society as a critique of capitalism, with the sheep eventually overpowering the
     dogs.
@@ -238,8 +238,8 @@ claims:
 - track: album
   id: proposed-013
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Animals was partly a response to the punk rock movement, with the band becoming a target for punk
     musicians, notably John Lydon of the Sex Pistols.
   reviewed: false
@@ -255,8 +255,8 @@ claims:
 - track: album
   id: proposed-014
   type: artist_intent
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Mason later said he welcomed the punk rock movement as a return to the underground scene from
     which Pink Floyd originated.
   author: Nick Mason
@@ -269,8 +269,8 @@ claims:
 - track: album
   id: proposed-015
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: In 1977, Mason produced the Damned's second album, Music for Pleasure, at Britannia Row, after
     they failed to recruit retired Syd Barrett for the role.
   reviewed: false
@@ -282,8 +282,8 @@ claims:
 - track: 2
   id: proposed-016
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: Mark Blake argued that 'Dogs' contains some of Gilmour's finest work, with an 'explosive' lead
     vocal performance despite singing only one lead vocal on the album.
   author: Mark Blake
@@ -296,8 +296,8 @@ claims:
 - track: 2
   id: proposed-017
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Dogs'' features notable contributions from Richard Wright that echo the synthesiser sounds
     used on Wish You Were Here.'
   reviewed: false
@@ -309,8 +309,8 @@ claims:
 - track: 3
   id: proposed-018
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Pigs (Three Different Ones)'' is similar to ''Have a Cigar'', with bluesy guitar fills and
     elaborate bass lines, and names morality campaigner Mary Whitehouse as one of its three pigs.'
   reviewed: false
@@ -326,8 +326,8 @@ claims:
 - track: 4
   id: proposed-019
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Sheep'' contains a modified version of Psalm 23, and ends with the sheep rising up, killing
     the dogs and retiring to their homes.'
   reviewed: false
@@ -342,8 +342,8 @@ claims:
 - track: 4
   id: proposed-020
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Richard Wright played the unaccompanied electric piano introduction on 'Sheep' but did not receive
     a writing credit for it.
   reviewed: false
@@ -355,8 +355,8 @@ claims:
 - track: 1
   id: proposed-021
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: Andy Mabbett described the two parts of 'Pigs on the Wing' as being in stark contrast to the heavyweight
     material between them, offering a glimmer of hope influenced by Waters' relationship with his then
     wife.
@@ -377,8 +377,8 @@ claims:
 - track: album
   id: proposed-022
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Before the Battersea Power Station concept, Hipgnosis pitched a cover idea of a small child catching
     his parents having sex, 'copulating, like animals!'
   reviewed: false
@@ -390,8 +390,8 @@ claims:
 - track: album
   id: proposed-023
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Waters designed the final cover concept himself, choosing Battersea Power Station, which he regularly
     drove past, and commissioned a 12-metre inflatable pig balloon built by Ballon Fabrik and artist Jeffrey
     Shaw.
@@ -411,8 +411,8 @@ claims:
 - track: album
   id: proposed-024
   type: trivia
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: During the cover shoot, the pig balloon broke free of its moorings after the marksman wasn't booked,
     floated over Heathrow causing cancelled flights, and eventually landed in Kent on a farmer's land.
   reviewed: false
@@ -432,8 +432,8 @@ claims:
 - track: album
   id: proposed-025
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: A pig balloon appears floating above Battersea Power Station during the Isles of Wonder short
     film shown at the Opening Ceremony of the 2012 London Olympics.
   reviewed: false
@@ -444,8 +444,8 @@ claims:
 - track: album
   id: proposed-026
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: John Peel played all of side one of Animals on air a day before its official release, after receiving
     a copy originally meant to be exclusive to DJ Nicky Horne.
   reviewed: false
@@ -456,8 +456,8 @@ claims:
 - track: album
   id: proposed-027
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Pink Floyd overtook ABBA for the most weeks spent on the UK Albums Chart in 1977, logging 108
     weeks, and Animals was certified quadruple platinum in the US in 1995.
   reviewed: false
@@ -471,8 +471,8 @@ claims:
 - track: album
   id: proposed-028
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: At the final 1977 tour date in Montreal, Waters, irritated by noisy fans, spat at one of them,
     an act he later said he immediately regretted; the incident of alienation contributed to the concept
     for The Wall.
@@ -488,8 +488,8 @@ claims:
 - track: album
   id: proposed-029
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Rolling Stone critic Frank Rose was unimpressed by Animals, writing that the band's message had
     become pointless and tedious.
   author: Frank Rose
@@ -501,8 +501,8 @@ claims:
 - track: album
   id: proposed-030
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Robert Christgau gave the album a 'B+' and felt the negative reaction was overly cynical, describing
     it as well-constructed political program music.
   author: Robert Christgau
@@ -519,8 +519,8 @@ claims:
 - track: album
   id: proposed-031
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Critic Mike Cormack called Animals Pink Floyd's punk album, stripped-down and forbidding, and
     considers it the lost great album of the band's catalogue.
   author: Mike Cormack
@@ -536,8 +536,8 @@ claims:
 - track: album
   id: proposed-032
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Mason wrote that the album's perceived harshness may have come from a workman-like mood in the
     studio and an unconscious reaction to punk accusations that Pink Floyd represented dinosaur rock.
   author: Nick Mason
@@ -554,8 +554,8 @@ claims:
 - track: album
   id: proposed-033
   type: artist_intent
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Gilmour said Animals wasn't one of the band's more productive or creative periods, though he still
     loves the album and found it exciting, noisy and fun.
   author: David Gilmour
@@ -570,8 +570,8 @@ claims:
 - track: album
   id: proposed-034
   type: artist_intent
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Wright said he didn't like much of the music on Animals and didn't fight to include his own material,
     adding that Waters was not letting him write, which started ego problems in the band.
   author: Richard Wright
@@ -587,8 +587,8 @@ claims:
 - track: album
   id: proposed-035
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Waters said in April 2020 that he had pushed for a remixed and remastered vinyl of Animals by
     James Guthrie, but it was rejected by Gilmour and Mason.
   author: Roger Waters
@@ -601,8 +601,8 @@ claims:
 - track: 1
   id: proposed-036
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '"Pigs on the Wing" is a two-part song that opens and closes Animals, written by Roger Waters.'
   body_long: According to various interviews, the song was written by Roger Waters as a declaration of
     love to his new wife Carolyne Christie.
@@ -614,8 +614,8 @@ claims:
 - track: 1
   id: proposed-037
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The song is much lighter and shorter than the album's other tracks, with each part under a minute
     and a half.
   reviewed: false
@@ -627,8 +627,8 @@ claims:
 - track: 1
   id: proposed-038
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Roger Waters said that without this song, Animals would have been purely an angry record.
   author: Roger Waters
   reviewed: false
@@ -640,8 +640,8 @@ claims:
 - track: 1
   id: proposed-039
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Nick Mason said the song is a love song directed at Waters' new wife Carolyne, who was the only
     friend who could hold her own in an argument with Waters.
   body_long: Mason said someone had to be very good with semantics to win an argument against Waters,
@@ -661,8 +661,8 @@ claims:
 - track: 1
   id: proposed-040
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The song features no instrumentation besides a strummed acoustic guitar played by Waters.
   reviewed: false
   sources:
@@ -673,8 +673,8 @@ claims:
 - track: 1
   id: proposed-041
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: A special 8-track cartridge version linked both parts of the song with a guitar solo by Snowy
     White, who later played that solo live on the 1977 In the Flesh Tour.
   reviewed: false
@@ -686,8 +686,8 @@ claims:
 - track: 1
   id: proposed-042
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Critic Brice Ezell described Part One as a brief acoustic framing device whose major key contrasts
     with the sinister riffs of the album's other songs.
   author: Brice Ezell
@@ -700,8 +700,8 @@ claims:
 - track: 5
   id: proposed-043
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Critic Brice Ezell described Part Two as a reminder that people find ways to stick together even
     amid a harshly capitalist world.
   author: Brice Ezell
@@ -714,8 +714,8 @@ claims:
 - track: 2
   id: proposed-044
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '"Dogs" was originally titled "You''ve Got to Be Crazy" and was written in 1974, before being
     reworked and renamed for Animals in 1977.'
   reviewed: false
@@ -727,8 +727,8 @@ claims:
 - track: 2
   id: proposed-045
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The song was part of the Wish You Were Here tour setlist before Waters modified the lyrics and
     key and retitled it "Dogs".
   reviewed: false
@@ -740,8 +740,8 @@ claims:
 - track: 2
   id: proposed-046
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: The album version of "Dogs" runs 17 minutes and is the only song on Animals where Gilmour sings
     lead or gets a co-writing credit.
   reviewed: false
@@ -756,8 +756,8 @@ claims:
 - track: 2
   id: proposed-047
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Gilmour's guitar solos on the song were played on a Fender Telecaster rather than his usual Fender
     Stratocaster.
   reviewed: false
@@ -769,8 +769,8 @@ claims:
 - track: 2
   id: proposed-048
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: One of the barking dog sounds heard in the song's vocoder-processed middle section was taken from
     the band's earlier recording "Seamus".
   reviewed: false
@@ -781,8 +781,8 @@ claims:
 - track: 2
   id: proposed-049
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The echoing word "stone" that fades out at the end of the middle section reappears later during
     the instrumental section of "Sheep".
   reviewed: false
@@ -794,8 +794,8 @@ claims:
 - track: 2
   id: proposed-050
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The song fits Animals' Orwellian concept by portraying a ruthless, predatory businessman whose
     charming exterior hides a willingness to betray those who trust him.
   reviewed: false
@@ -807,8 +807,8 @@ claims:
 - track: 2
   id: proposed-051
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The repeated "Who was" structure of the final verse drew comparisons to Allen Ginsberg's poem
     "Howl", though Waters has denied the poem influenced his lyrics.
   reviewed: false
@@ -823,8 +823,8 @@ claims:
 - track: 2
   id: proposed-052
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Early 1974 live versions of the song were performed faster and in the original key of E minor,
     before the band adopted D tuning for a concert pitch of D minor.
   reviewed: false
@@ -836,8 +836,8 @@ claims:
 - track: 2
   id: proposed-053
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The song's key was lowered partly because neither Gilmour nor Waters could reliably reach and
     sustain the high note on "dragged down by the stone" in the original key.
   reviewed: false
@@ -849,8 +849,8 @@ claims:
 - track: 2
   id: proposed-054
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: A 2014 bootleg release included a work-in-progress studio version of the song, sung almost entirely
     by Waters and lacking the mesmeric synthesizer solo with barking effects, running just under 14 minutes.
   reviewed: false
@@ -866,8 +866,8 @@ claims:
 - track: 2
   id: proposed-055
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The song was performed nightly on Pink Floyd's 1977 tour, with vocal and solo arrangements that
     differed somewhat from the studio recording.
   reviewed: false
@@ -882,8 +882,8 @@ claims:
 - track: 2
   id: proposed-056
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Waters continued performing the song on his solo tours, including the In the Flesh Tour and the
     Us + Them Tour, with other musicians replacing Gilmour's vocal and guitar roles.
   reviewed: false
@@ -895,8 +895,8 @@ claims:
 - track: 2
   id: proposed-057
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Les Claypool's Frog Brigade released a live cover of "Dogs" on their 2001 album Live Frogs Set
     2, a full live performance of the Animals album.
   reviewed: false
@@ -908,8 +908,8 @@ claims:
 - track: 3
   id: proposed-058
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Pigs represent powerful, wealthy people who manipulate society and encourage cut-throat competitiveness
     to keep themselves in power.
   reviewed: false
@@ -921,8 +921,8 @@ claims:
 - track: 3
   id: proposed-059
   type: artist_intent
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Waters said the first verse's pig man refers to businessmen generally, while the second verse
     targets Margaret Thatcher.
   author: Roger Waters
@@ -935,8 +935,8 @@ claims:
 - track: 3
   id: proposed-060
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The third verse clearly identifies its subject as morality campaigner Mary Whitehouse.
   reviewed: false
   sources:
@@ -946,8 +946,8 @@ claims:
 - track: 3
   id: proposed-061
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: In 1992 Waters told radio host Jim Ladd that the 'Whitehouse' in the lyric had nothing to do with
     the US president's White House, after Ladd assumed it referenced Gerald Ford.
   reviewed: false
@@ -959,8 +959,8 @@ claims:
 - track: 3
   id: proposed-062
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: David Gilmour uses a Heil talk box on the guitar solo to mimic the sound of pigs, the first time
     Pink Floyd used a talk box.
   reviewed: false
@@ -972,8 +972,8 @@ claims:
 - track: 3
   id: proposed-063
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Gilmour also plays bass guitar with a pick, performing two short syncopated bass solos, while
     Waters played rhythm guitar instead of his usual bass.
   reviewed: false
@@ -988,8 +988,8 @@ claims:
 - track: 3
   id: proposed-064
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The song was released as a promotional single in Brazil in an edited four-minute-five-second version.
   reviewed: false
   sources:
@@ -1003,8 +1003,8 @@ claims:
 - track: 3
   id: proposed-065
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: On some cassette versions of Animals, the song was split across both sides to minimize total tape
     length.
   reviewed: false
@@ -1016,8 +1016,8 @@ claims:
 - track: 3
   id: proposed-066
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Live performances typically ran about 17 minutes, sometimes up to 20, versus the 11:28 album length,
     with an extra guitar solo and a Minimoog solo replacing the talk-box part.
   reviewed: false
@@ -1029,8 +1029,8 @@ claims:
 - track: 3
   id: proposed-067
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: During the 1977 tour Waters shouted a different number each concert, reportedly to help identify
     bootleg recordings.
   reviewed: false
@@ -1042,8 +1042,8 @@ claims:
 - track: 3
   id: proposed-068
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Waters revived the song live in 2016 and on his 2017 Us + Them Tour with anti-Donald Trump imagery,
     including slogans like 'Trump Is a Pig'.
   reviewed: false
@@ -1056,8 +1056,8 @@ claims:
 - track: 3
   id: proposed-069
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Waters responded to fans who booed his anti-Trump imagery by saying he was surprised anyone could
     have listened to his songs for 50 years without understanding them, and suggested critics watch Katy
     Perry or the Kardashians instead.
@@ -1079,8 +1079,8 @@ claims:
 - track: 3
   id: proposed-070
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Waters said he lost sponsors such as American Express, who did not want their company associated
     with the anti-Trump images in his shows.
   author: Roger Waters
@@ -1093,8 +1093,8 @@ claims:
 - track: 3
   id: proposed-071
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The song was recorded in April and May 1976 at Britannia Row Studios, Islington, London.
   reviewed: false
   sources:
@@ -1104,8 +1104,8 @@ claims:
 - track: 4
   id: proposed-072
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '"Sheep" was originally titled "Raving and Drooling" and was written and sung by Roger Waters.'
   reviewed: false
   sources:
@@ -1119,8 +1119,8 @@ claims:
 - track: 4
   id: proposed-073
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: Loosely inspired by Orwell's Animal Farm, the song's sheep represent the working class who follow
     dogs and pigs blindly until they finally rebel.
   reviewed: false
@@ -1132,8 +1132,8 @@ claims:
 - track: 4
   id: proposed-074
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The song was influenced by political and economic turmoil of the era, including the 1976 Notting
     Hill Carnival riots and the Troubles in Northern Ireland.
   reviewed: false
@@ -1145,8 +1145,8 @@ claims:
 - track: 4
   id: proposed-075
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Waters said he felt similar unrest would happen again, citing places such as Brixton and Toxteth.
   author: Roger Waters
   reviewed: false
@@ -1157,8 +1157,8 @@ claims:
 - track: 4
   id: proposed-076
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: The song's middle section is a parody of Psalm 23, processed through a vocoder.
   reviewed: false
   sources:
@@ -1171,8 +1171,8 @@ claims:
 - track: 4
   id: proposed-077
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: During the 1974 Dark Side of the Moon tours, Pink Floyd previewed three new songs, including an
     early version of Sheep called "Raving and Drooling" alongside what became "Dogs" and "Shine On".
   reviewed: false
@@ -1184,8 +1184,8 @@ claims:
 - track: 4
   id: proposed-078
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Early live performances of "Raving and Drooling" featured a randomly cut-up recording of BBC Radio
     DJ Jimmy Young to represent a man "raving and drooling".
   reviewed: false
@@ -1200,8 +1200,8 @@ claims:
 - track: 4
   id: proposed-079
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '"Raving and Drooling" started as a jam-based song, with Waters'' held vocal note crossfaded into
     a synthesizer note using inhuman effects, while some sections remained purely instrumental since Waters
     hadn''t yet written lyrics for them.'
@@ -1216,8 +1216,8 @@ claims:
 - track: 4
   id: proposed-080
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '"You''ve Got to Be Crazy" and "Raving and Drooling" were originally intended for Wish You Were
     Here but were set aside because Waters felt they clashed with that album''s theme.'
   reviewed: false
@@ -1233,8 +1233,8 @@ claims:
 - track: 4
   id: proposed-081
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Guardian music columnist Ian Peel noted that the song's bassline and sound effects resemble the
     Doctor Who theme.
   author: Ian Peel
@@ -1247,8 +1247,8 @@ claims:
 - track: 4
   id: proposed-082
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The song was recorded in April, May and July 1976 at Pink Floyd's own Britannia Row Studios in
     Islington, London.
   reviewed: false
@@ -1260,8 +1260,8 @@ claims:
 - track: 4
   id: proposed-083
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Waters played bass on the 1974-75 tour version but switched to rhythm guitar during recording,
     with David Gilmour overdubbing the bass in a style similar to Waters.
   reviewed: false
@@ -1273,8 +1273,8 @@ claims:
 - track: 4
   id: proposed-084
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Richard Wright played the introduction on a Rhodes Piano, which was overdubbed with sheep noises
     in the background.
   reviewed: false
@@ -1286,8 +1286,8 @@ claims:
 - track: 4
   id: proposed-085
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: '"Sheep" was included on the 2001 compilation Echoes: The Best of Pink Floyd with an early fade-out
     leading into "Sorrow".'
   reviewed: false
@@ -1302,8 +1302,8 @@ claims:
 - track: 4
   id: proposed-086
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: In 1977 live performances, backing guitarist Snowy White played bass while Waters and Gilmour
     shared electric guitar duties, and the ending featured a slower organ solo by Richard Wright.
   reviewed: false
@@ -1318,8 +1318,8 @@ claims:
 - track: 4
   id: proposed-087
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: In November 2011, live 1974 Wembley recordings of "Raving and Drooling" and "You've Got To Be
     Crazy" were officially released as part of expanded Wish You Were Here reissues.
   reviewed: false
@@ -1332,8 +1332,8 @@ claims:
 - track: album
   id: proposed-088
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Pink Floyd recorded Animals in 1976 at their newly built Britannia Row studio in Islington during
     a summer of industrial unrest in Britain.
   reviewed: false
@@ -1345,8 +1345,8 @@ claims:
 - track: album
   id: proposed-089
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The roots of Animals lay in songs debuted on Pink Floyd's 1974 British Winter Tour, originally
     titled You Gotta Be Crazy and Raving And Drooling.
   reviewed: false
@@ -1361,8 +1361,8 @@ claims:
 - track: album
   id: proposed-090
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Roger Waters complained during the 1974 tour about playing in a rundown Stoke-on-Trent venue,
     saying the band should stick to fewer, bigger venues.
   author: Roger Waters
@@ -1378,8 +1378,8 @@ claims:
 - track: album
   id: proposed-091
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Waters and Nick Mason had bought a property in Britannia Row and brought in architect Jon Corpe,
     an old friend, to help build their own studio.
   reviewed: false
@@ -1394,8 +1394,8 @@ claims:
 - track: album
   id: proposed-092
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Brian Humphries, who had worked with the band since the album More and engineered Wish You Were
     Here, was hired as full-time engineer at Britannia Row.
   reviewed: false
@@ -1410,8 +1410,8 @@ claims:
 - track: album
   id: proposed-093
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Recording of Animals began in April 1976 and the band worked on it through December.
   reviewed: false
   sources:
@@ -1424,8 +1424,8 @@ claims:
 - track: album
   id: proposed-094
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Roger Waters loosely based the concept of Animals on George Orwell's Animal Farm, with pigs, dogs
     and sheep representing different social classes.
   reviewed: false
@@ -1437,8 +1437,8 @@ claims:
 - track: album
   id: proposed-095
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Writers Erwin Montgomery and Rob Horning read the album's animals as representing capitalist class
     divisions, with pigs as elites, dogs as managers, and sheep as the working masses.
   author: Erwin Montgomery and Rob Horning
@@ -1451,8 +1451,8 @@ claims:
 - track: 2
   id: proposed-096
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: You Gotta Be Crazy was renamed Dogs with improved lyrics, and Raving And Drooling became Sheep.
   reviewed: false
   sources:
@@ -1462,8 +1462,8 @@ claims:
 - track: 2
   id: proposed-097
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Dogs is the only song on the album co-written by David Gilmour, and features some of his most
     varied, standout guitar playing.
   reviewed: false
@@ -1475,8 +1475,8 @@ claims:
 - track: 2
   id: proposed-098
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Engineer Brian Humphries provided dog-whistling sounds in Dogs' instrumental section, bringing
     his Golden Retriever Tina into the studio for overdubbing.
   author: Brian Humphries
@@ -1492,8 +1492,8 @@ claims:
 - track: 2
   id: proposed-099
   type: artist_intent
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Brian Humphries said the barking-dog-into-vocoder effect in Dogs was created by Roger Waters working
     the mixing console.
   author: Brian Humphries
@@ -1506,8 +1506,8 @@ claims:
 - track: 2
   id: proposed-100
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Brian Humphries recalled that David Gilmour's drum overdubs in the middle of Dogs were accidentally
     wiped, forcing him to redo them.
   author: Brian Humphries
@@ -1529,8 +1529,8 @@ claims:
 - track: 3
   id: proposed-101
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: 'The song is described as targeting three establishment figures: a businessman from Dogs, a possible
     reference to Margaret Thatcher, and moral campaigner Mary Whitehouse.'
   author: Daryl Easlea
@@ -1547,8 +1547,8 @@ claims:
 - track: 3
   id: proposed-102
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Pigs (Three Different Ones) uses a vocoder voice box device on David Gilmour's vocals, similar
     to one used by Peter Frampton the year before.
   reviewed: false
@@ -1564,8 +1564,8 @@ claims:
 - track: 4
   id: proposed-103
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Sheep features a rewritten version of Psalm 23, run through a vocoder and intoned by drummer Nick
     Mason.
   reviewed: false
@@ -1577,8 +1577,8 @@ claims:
 - track: 4
   id: proposed-104
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The Fender Rhodes solo at the start of Sheep was recorded with just Rick Wright and engineer Brian
     Humphries alone in the studio, used on the first take.
   author: Brian Humphries
@@ -1594,8 +1594,8 @@ claims:
 - track: album
   id: proposed-105
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Roger Waters told Chris Salewicz in 1987 that he felt the humour in his work was often overshadowed
     by its dour political subject matter, despite not being a melancholy person himself.
   author: Roger Waters
@@ -1610,8 +1610,8 @@ claims:
 - track: album
   id: proposed-106
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Animals is often cited as the beginning of the schism between Rick Wright and Roger Waters within
     the band.
   reviewed: false
@@ -1622,8 +1622,8 @@ claims:
 - track: album
   id: proposed-107
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Rick Wright told Karl Dallas in 1978 that Animals was mostly Roger's ideas and that he himself
     hadn't contributed much, partly from a lack of creative drive at the time.
   author: Rick Wright
@@ -1639,8 +1639,8 @@ claims:
 - track: album
   id: proposed-108
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Animals was launched at Battersea Power Station's social club on January 19, with the UK release
     following two days later.
   reviewed: false
@@ -1652,8 +1652,8 @@ claims:
 - track: album
   id: proposed-109
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Photographer Howard Bartrop said Animals was one of his least favourite Pink Floyd records, having
     expected something closer to The Dark Side Of The Moon.
   author: Howard Bartrop
@@ -1669,8 +1669,8 @@ claims:
 - track: album
   id: proposed-110
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Bart Mills wrote in the Daily Mail that the nihilism of Animals was overpowering, portraying everyone
     as merely dogs, pigs or sheep.
   author: Bart Mills
@@ -1683,8 +1683,8 @@ claims:
 - track: album
   id: proposed-111
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Karl Dallas's Melody Maker review called Animals an uncomfortable taste of reality in an increasingly
     soporific medium, under the headline 'Punk Floyd'.
   author: Karl Dallas
@@ -1700,8 +1700,8 @@ claims:
 - track: album
   id: proposed-112
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: NME's Mick Farren felt the album's depressing themes about dogs eating sheep were an unnecessary
     reminder of things already depressing enough.
   author: Mick Farren
@@ -1714,8 +1714,8 @@ claims:
 - track: album
   id: proposed-113
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Journalist Jon Savage admitted he never even listened to Animals when he received a copy on its
     release, and still hadn't years later.
   author: Jon Savage
@@ -1730,8 +1730,8 @@ claims:
 - track: album
   id: proposed-114
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Nick Mason said in 2019 that he had always seen Animals as more of a punk album.
   author: Nick Mason
   reviewed: false
@@ -1742,8 +1742,8 @@ claims:
 - track: album
   id: proposed-115
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Roger Waters said in 2020 that people don't rebel against figures like Donald Trump, they elect
     them, linking it to the album's sheep theme.
   author: Roger Waters
@@ -1755,8 +1755,8 @@ claims:
 - track: album
   id: proposed-116
   type: trivia
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: In 2017 architect Jeffrey Roberts proposed four golden flying pigs in front of Trump Tower in
     Chicago, directly inspired by Animals.
   reviewed: false
@@ -1768,8 +1768,8 @@ claims:
 - track: album
   id: proposed-117
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Roger Waters said in 2018 that he can't write a song unconnected to how he feels, believing his
     songs' enduring quality comes from being truthful and heartfelt.
   author: Roger Waters
@@ -1785,8 +1785,8 @@ claims:
 - track: album
   id: proposed-118
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Animals was the first Pink Floyd album the band toured explicitly to promote, with the tour featuring
     Snowy White on guitar and Dick Parry on saxophone.
   reviewed: false
@@ -1801,8 +1801,8 @@ claims:
 - track: album
   id: proposed-119
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Roger Waters later told Q Magazine that performing rock'n'roll in stadiums was genuinely awful,
     comparing it to Tupperware parties focused on merchandise rather than music.
   author: Roger Waters
@@ -1818,8 +1818,8 @@ claims:
 - track: album
   id: proposed-120
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Pink Floyd rejected several cover ideas from design firm Hipgnosis, including one depicting a
     child walking in on their parents having sex, before Roger Waters proposed the flying pig concept.
   reviewed: false
@@ -1831,8 +1831,8 @@ claims:
 - track: album
   id: proposed-121
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Roger Waters said Battersea Power Station drew him in with its 'doomy, inhuman' vibe, leading
     to the idea of a giant inflatable pig flying between its towers.
   author: Roger Waters
@@ -1844,8 +1844,8 @@ claims:
 - track: album
   id: proposed-122
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Waters explained that the giant inflatable pig flying through the power station's towers was meant
     as 'a symbol of hope.'
   author: Roger Waters
@@ -1857,8 +1857,8 @@ claims:
 - track: album
   id: proposed-123
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: A 30-foot inflatable pig was transported to Battersea Power Station in south London and filled
     with helium, then floated between the towers using mooring ropes.
   reviewed: false
@@ -1870,8 +1870,8 @@ claims:
 - track: album
   id: proposed-124
   type: trivia
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Manager Steve O'Rourke hired a marksman to shoot down the inflatable pig if it broke free, but
     only for the first day of the shoot, which was before the pig was even inflated.
   reviewed: false
@@ -1886,8 +1886,8 @@ claims:
 - track: album
   id: proposed-125
   type: trivia
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: On the second day of the photoshoot, a gust of wind tore the pig, nicknamed 'Algie,' loose, and
     it flew free reaching elevations of up to 18,000 feet before landing in a farmer's field.
   reviewed: false
@@ -1903,8 +1903,8 @@ claims:
 - track: album
   id: proposed-126
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Hipgnosis co-founder Aubrey Powell recalled that the RAF and Heathrow air traffic control reported
     the loose flying pig, and it was even mentioned on the evening news.
   author: Aubrey Powell
@@ -1917,8 +1917,8 @@ claims:
 - track: album
   id: proposed-127
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Powell remembered that the farmer whose field the pig landed in, in Godmersham, Kent, was furious
     because the pig had scared his cows.
   author: Aubrey Powell
@@ -1930,8 +1930,8 @@ claims:
 - track: album
   id: proposed-128
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The pig did not seriously affect air traffic and landed intact, after which the crew retrieved
     it and drove it back to south London for a third day of shooting with two marksmen on standby.
   reviewed: false
@@ -1946,8 +1946,8 @@ claims:
 - track: album
   id: proposed-129
   type: interpretation
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Animals channeled Waters' anger at the music industry, unruly fans, and social decay, paralleling
     punk's rebellious energy despite Pink Floyd being a target of punk disdain.
   body_long: The article argues that although punk positioned itself against prog rock bands like Pink
@@ -1966,8 +1966,8 @@ claims:
 - track: album
   id: proposed-130
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: The album uses the dogs, pigs, and sheep as a fable-like framework to attack capitalist society,
     bookended by two acoustic 'Pigs on the Wing' songs.
   reviewed: false
@@ -1983,8 +1983,8 @@ claims:
 - track: album
   id: proposed-131
   type: artist_intent
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Roger Waters said including the acoustic 'Pigs on the Wing' tracks was 'very necessary' to keep
     Animals from being purely an album of rage.
   body_long: Waters explained that without the softer bookend tracks, the record would have come across
@@ -2002,8 +2002,8 @@ claims:
 - track: 1
   id: proposed-132
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '''Pigs on the Wing'' was written by Waters in dedication to his then fiancée Caroline Christie.'
   reviewed: false
   sources:
@@ -2017,8 +2017,8 @@ claims:
 - track: 1
   id: proposed-133
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Caroline Christie was a minor aristocrat previously married to Grateful Dead manager Rock Scully
     before her engagement to Waters.
   reviewed: false
@@ -2030,8 +2030,8 @@ claims:
 - track: 1
   id: proposed-134
   type: fact
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Waters and Caroline Christie eventually divorced in 1992.
   reviewed: false
   sources:
@@ -2042,8 +2042,8 @@ claims:
 - track: 2
   id: proposed-135
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The Dogs represent businessmen who use their power to enrich and empower themselves at others'
     expense, ultimately dying of cancer by the song's end.
   reviewed: false
@@ -2058,8 +2058,8 @@ claims:
 - track: 2
   id: proposed-136
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Pink Floyd performed in Montreal and Roger Waters spat in the face of a fan who tried to climb
     onto the stage.
   body_long: Though the lyric about not spitting in a fan is probably coincidental, this real incident
@@ -2073,8 +2073,8 @@ claims:
 - track: 2
   id: proposed-137
   type: artist_intent
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Roger Waters said the spitting incident created a barrier, or a "wall," between the band and their
     fans, giving him the idea for The Wall.
   author: Roger Waters
@@ -2087,8 +2087,8 @@ claims:
 - track: 2
   id: proposed-138
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '"Dogs" was the only song on the album not written solely by Roger Waters, as David Gilmour wrote
     the main chords.'
   body_long: David Gilmour wrote the main music, and he and Waters together wrote additional sections
@@ -2104,8 +2104,8 @@ claims:
 - track: 2
   id: proposed-139
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The song was originally titled "You Gotta Be Crazy" before the lyrics were altered to fit the
     Animals concept.
   reviewed: false
@@ -2119,8 +2119,8 @@ claims:
 - track: 2
   id: proposed-140
   type: artist_intent
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: David Gilmour described the song's harmony leads as three-part in places and noted that Roger
     Waters accidentally erased part of his guitar work, forcing him to re-record it.
   body_long: Gilmour said the last line of the first solo was a three-part descending augmented chord
@@ -2140,8 +2140,8 @@ claims:
 - track: 2
   id: proposed-141
   type: trivia
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: Gilmour played a custom Telecaster through Hiwatt amps and Tamaha rotating speaker cabinets on
     the track.
   reviewed: false
@@ -2153,8 +2153,8 @@ claims:
 - track: album
   id: proposed-142
   type: artist_intent
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Roger Waters said Animals was a cartoon-like sketch of how he saw society organized, drawing heavily
     on Orwell's Animal Farm to represent human behavior through animals.
   body_long: Waters called the closing round of "Dogs" very powerful and chilling, describing the album
@@ -2172,8 +2172,8 @@ claims:
 - track: 2
   id: proposed-143
   type: artist_intent
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Roger Waters said the closing round in "Dogs," ending with the line about being dragged down by
     the stone, is very powerful and quite chilling.
   author: Roger Waters

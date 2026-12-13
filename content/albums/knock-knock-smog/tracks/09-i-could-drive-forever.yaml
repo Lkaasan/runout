@@ -7,8 +7,8 @@ apple_music_id: '81379259'
 claims:
 - id: auto-020
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: '"I Could Drive Forever" serves as the subdued counterpart to the energetic "Hit the Ground Running,"
     offering a measured meditation on regret.'
   author: the Pitchfork reviewer
@@ -20,8 +20,8 @@ claims:
       a measured rumination on regret, a fuzzy dream of an infinitely receding horizon.'
 - id: auto-047
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '"I Could Drive Forever" serves as the album''s dreary penultimate track before its closing farewell.'
   reviewed: true
   sources:

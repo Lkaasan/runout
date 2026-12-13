@@ -32,8 +32,42 @@ def test_downgrade_to_base():
     engine = create_engine("sqlite://", poolclass=StaticPool)
     with engine.begin() as conn:
         cfg = alembic_config(conn)
-        command.upgrade(cfg, "head")
+        # 0003 is one-way (see below); everything before it can be undone.
+        command.upgrade(cfg, "0002")
         command.downgrade(cfg, "base")
+
+
+def test_topics_are_filled_in_from_phase_and_type():
+    import pytest
+    import sqlalchemy as sa
+
+    cases = [
+        ("before", "fact", "listen", "background", "summary"),
+        ("during", "artist_intent", "study", "meaning", "deep"),
+        ("between", "interpretation", "listen", "meaning", "summary"),
+        ("during", "trivia", "listen", "making", "summary"),
+        ("between", "fact", "study", "making", "deep"),
+        ("after", "fact", "listen", "reception", "summary"),
+    ]
+    engine = create_engine("sqlite://", poolclass=StaticPool)
+    with engine.begin() as conn:
+        cfg = alembic_config(conn)
+        command.upgrade(cfg, "0002")
+        for i, (phase, kind, depth, _, _) in enumerate(cases):
+            conn.execute(
+                sa.text(
+                    "INSERT INTO claim (key, subject_type, subject_id, type, body, phase, depth,"
+                    " status, flagged) VALUES (:k, 'album', 1, :t, 'b', :p, :d, 'approved', 0)"
+                ),
+                {"k": str(i), "t": kind, "p": phase, "d": depth},
+            )
+        command.upgrade(cfg, "head")
+        rows = conn.execute(sa.text("SELECT topic, depth, status FROM claim ORDER BY id"))
+        assert [tuple(r) for r in rows] == [(t, d, "approved") for *_, t, d in cases]
+        checks = {c["name"] for c in sa.inspect(conn).get_check_constraints("claim")}
+        assert {"ck_claim_topic", "ck_claim_depth", "ck_claim_status"} <= checks
+        with pytest.raises(NotImplementedError):
+            command.downgrade(cfg, "0002")
 
 
 def test_constraint_names_are_unique_per_table_on_postgres():

@@ -28,7 +28,7 @@ def cand(
         author=author,
         subject="track" if track else "album",
         track_number=track,
-        phase="after" if not track else "during",
+        topic="reception" if not track else "making",
         notes=list(notes),
         sources=[
             CandidateSource(

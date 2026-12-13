@@ -7,8 +7,8 @@ apple_music_id: '1586070268'
 claims:
 - id: auto-023
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '''Snow Globes'' is a nearly 10-minute post-rock epic beginning with a repetitive guitar pattern
     that builds tension through harmonising guitar and polyrhythmic drumming, and was inspired by Frank
     Ocean''s ''White Ferrari''.'
@@ -23,8 +23,8 @@ claims:
     excerpt: The song takes inspiration from Frank Ocean's song "White Ferrari"
 - id: auto-024
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: '''Snow Globes'' was performed as early as January 2020 and featured on a 2020 Christmas livestream
     concert with Black Midi, evolving with new elements at each live performance before its first studio
     take was used on the album.'
@@ -37,8 +37,8 @@ claims:
       its first take was used on the album
 - id: auto-071
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"Snow Globes" is marked by a frantic percussive breakdown.'
   reviewed: true
   sources:
@@ -48,8 +48,8 @@ claims:
       subminity of “Mark’s Theme.”
 - id: auto-082
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: Snow Globes is marked by cacophonous brass.
   reviewed: true
   sources:
@@ -58,8 +58,8 @@ claims:
     excerpt: cacophonous brass (Snow Globes)
 - id: auto-095
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '"Snow Globes" grows from what could have been a one-minute interlude into a full nine-minute
     piece.'
   reviewed: true

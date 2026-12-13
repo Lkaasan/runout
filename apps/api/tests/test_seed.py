@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 from sqlalchemy import func, select
 
-from app.models import Album, Annotation, Claim, Credit, Link, Moment, Source, Track
+from app.models import Album, Claim, Credit, Link, Source, Track
 from app.models.enums import Status
 from app.services.importer import import_album
 from app.services.seed_loader import SeedValidationError, load_album
@@ -35,8 +35,6 @@ def test_imports_placeholder_album(session):
     assert (report.tracks, report.sources, report.claims) == (2, 2, 8)
     assert count(session, Album) == 1
     assert count(session, Track) == 2
-    assert count(session, Moment) == 1
-    assert count(session, Annotation) == 1
     assert count(session, Link) == 1
     assert count(session, Credit) == 2
 
@@ -47,12 +45,10 @@ def test_imports_placeholder_album(session):
     assert claims[f"{SLUG}/contested-date"].flagged
     assert claims[f"{SLUG}/contested-date"].status == Status.draft
     assert any("contested-date" in w for w in report.warnings)
-    # Phases are derived from how a claim is used.
-    assert claims[f"{SLUG}/drum-sample"].phase == "during"
-    assert claims[f"{SLUG}/closer-intro"].phase == "between"
+    assert claims[f"{SLUG}/drum-sample"].topic == "making"
+    assert claims[f"{SLUG}/verse-meaning"].topic == "meaning"
+    assert claims[f"{SLUG}/verse-meaning"].depth == "deep"
 
-    moment = session.scalar(select(Moment))
-    assert (moment.start_ms, moment.end_ms) == (45_000, 60_000)
     assert session.scalar(select(Track).filter_by(number=1)).duration_ms == 190_000
 
 
@@ -64,7 +60,7 @@ def test_reimport_is_idempotent_and_keeps_review_decisions(session):
     intro.status = Status.approved
     session.commit()
 
-    models = (Album, Track, Claim, Source, Moment, Link, Credit)
+    models = (Album, Track, Claim, Source, Link, Credit)
     before = {m: count(session, m) for m in models}
     import_album(session, bundle)
     session.commit()
@@ -119,24 +115,40 @@ def test_invalid_yaml_reports_file_and_line(content):
 
 
 def test_schema_errors_report_file_path_and_reason(content):
-    edit(content, "tracks/01-opener.yaml", ('at: "0:45"', "at: 45"), ("number: 1", "number: 0"))
+    edit(
+        content,
+        "tracks/01-opener.yaml",
+        ('duration: "3:10"', "duration: 190"),
+        ("number: 1", "number: 0"),
+    )
     errs = errors_for(content)
-    assert any("01-opener.yaml: moments[0].at:" in e and "quoted" in e for e in errs)
+    assert any("01-opener.yaml: duration:" in e and "quoted" in e for e in errs)
     assert any("01-opener.yaml: number:" in e for e in errs)
 
 
-def test_unknown_references_and_missing_phase(content):
+def test_unknown_references(content):
     edit(
         content,
         "tracks/01-opener.yaml",
         ("ref: interview-1", "ref: nope"),
-        ("claim: verse-meaning", "claim: ghost"),
+        ("    claim: drum-sample", "    claim: ghost"),
     )
     errs = errors_for(content)
     assert any("unknown source 'nope'" in e for e in errs)
-    assert any("annotations[0].claim: unknown claim 'ghost'" in e for e in errs)
-    # verse-meaning is now unused and has no explicit phase.
-    assert any("phase is required" in e for e in errs)
+    assert any("links[0].claim: unknown claim 'ghost'" in e for e in errs)
+
+
+def test_a_claim_without_a_topic_says_what_to_write(content):
+    edit(content, "tracks/02-closer.yaml", ("    topic: making\n", ""))
+    (error,) = errors_for(content)
+    assert "02-closer.yaml: claims[0].topic:" in error
+    assert "a claim needs a topic: background, making, meaning, reception, legacy" in error
+
+
+def test_the_old_listening_fields_are_rejected(content):
+    path = content / SLUG / "tracks" / "02-closer.yaml"
+    path.write_text(path.read_text(encoding="utf-8") + "moments: []\n", encoding="utf-8")
+    assert any("02-closer.yaml: moments:" in e for e in errors_for(content))
 
 
 def test_unknown_field_is_rejected(content):

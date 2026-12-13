@@ -10,8 +10,8 @@ credits:
 claims:
   - id: how-it-was-made
     type: fact
-    phase: before
-    depth: listen
+    topic: background
+    depth: summary
     body: "Recorded in a single week in a rented farmhouse."
     sources:
       - ref: interview-1
@@ -21,15 +21,15 @@ claims:
     reviewed: true
   - id: legacy
     type: interpretation
-    phase: after
-    depth: study
+    topic: reception
+    depth: deep
     author: Placeholder Critic
     body: "The record reads as a quiet argument against polish."
     reviewed: true
   - id: contested-date
     type: fact
-    phase: before
-    depth: study
+    topic: background
+    depth: deep
     body: "The album was finished in March."
     sources:
       - ref: interview-1

@@ -4,7 +4,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session, selectinload
 
 from app.models import Claim, ClaimSource, Link
-from app.models.enums import Depth, EntityType, Phase, Status
+from app.models.enums import Depth, EntityType, Status
 from app.schemas import (
     AdminClaimOut,
     ClaimOut,
@@ -25,7 +25,7 @@ def claim_out(c: Claim) -> ClaimOut:
         type=c.type,
         body=c.body,
         body_long=c.body_long,
-        phase=c.phase,
+        topic=c.topic,
         depth=c.depth,
         author=c.author,
         confidence=c.confidence,
@@ -55,7 +55,6 @@ def public_claims(
     session: Session,
     subjects: list[tuple[EntityType, int]],
     *,
-    phase: Phase | None = None,
     depth: Depth | None = None,
 ) -> list[Claim]:
     """Approved claims on the given subjects. Rule 5: every public read goes through here."""
@@ -67,8 +66,6 @@ def public_claims(
             .options(CLAIM_LOAD)
             .order_by(Claim.id)
         )
-        if phase:
-            stmt = stmt.where(Claim.phase == phase)
         if depth:
             stmt = stmt.where(Claim.depth == depth)
         claims += session.scalars(claim_rules.approved_only(stmt)).all()

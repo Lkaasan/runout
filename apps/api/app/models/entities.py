@@ -21,12 +21,12 @@ from app.models.enums import (
     ClaimType,
     Depth,
     EntityType,
-    Phase,
     Relation,
     SourceKind,
     Stance,
     Status,
     Tier,
+    Topic,
 )
 
 
@@ -119,7 +119,7 @@ class Source(Base):
 
 
 class Claim(Base):
-    """Everything a user reads is a claim on a subject, backed by sources, placed in a phase."""
+    """Everything a user reads is a claim on a subject, backed by sources, filed under a topic."""
 
     __tablename__ = "claim"
 
@@ -132,8 +132,8 @@ class Claim(Base):
     type: Mapped[ClaimType] = mapped_column(str_enum(ClaimType))
     body: Mapped[str] = mapped_column(Text)
     body_long: Mapped[str | None] = mapped_column(Text)
-    phase: Mapped[Phase] = mapped_column(str_enum(Phase))
-    depth: Mapped[Depth] = mapped_column(str_enum(Depth), default=Depth.listen)
+    topic: Mapped[Topic] = mapped_column(str_enum(Topic))
+    depth: Mapped[Depth] = mapped_column(str_enum(Depth), default=Depth.summary)
     status: Mapped[Status] = mapped_column(str_enum(Status), default=Status.draft)
     confidence: Mapped[float | None] = mapped_column(Float)
     # Who is speaking; interpretations are always credited to their author.
@@ -160,34 +160,6 @@ class ClaimSource(Base):
 
     claim: Mapped[Claim] = relationship(back_populates="sources")
     source: Mapped[Source] = relationship()
-
-
-class Moment(Base):
-    """A "listen for this" card shown at a timestamp."""
-
-    __tablename__ = "moment"
-
-    id: Mapped[int] = mapped_column(primary_key=True)
-    track_id: Mapped[int] = mapped_column(ForeignKey("track.id"))
-    start_ms: Mapped[int] = mapped_column(Integer)
-    end_ms: Mapped[int | None] = mapped_column(Integer)
-    claim_id: Mapped[int] = mapped_column(ForeignKey("claim.id"))
-
-    claim: Mapped[Claim] = relationship()
-
-
-class Annotation(Base):
-    """Anchors a claim to lyric line indexes. Lyric text itself is never stored."""
-
-    __tablename__ = "annotation"
-
-    id: Mapped[int] = mapped_column(primary_key=True)
-    track_id: Mapped[int] = mapped_column(ForeignKey("track.id"))
-    line_start: Mapped[int] = mapped_column(Integer)
-    line_end: Mapped[int] = mapped_column(Integer)
-    claim_id: Mapped[int] = mapped_column(ForeignKey("claim.id"))
-
-    claim: Mapped[Claim] = relationship()
 
 
 class Link(Base):

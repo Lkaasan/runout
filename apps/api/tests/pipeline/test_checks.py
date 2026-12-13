@@ -31,8 +31,8 @@ def raw(**kw) -> dict:
     base = {
         "subject": "album",
         "type": "fact",
-        "depth": "listen",
-        "phase": "before",
+        "depth": "summary",
+        "topic": "background",
         "body": "Animals is Pink Floyd's tenth studio album.",
         "evidence": [
             {
@@ -170,6 +170,7 @@ def cand(body, n=None, url="https://x.test/a") -> Candidate:
     return Candidate(
         id="c",
         type=ClaimType.fact,
+        topic="making",
         body=body,
         subject="track" if n else "album",
         track_number=n,

@@ -24,16 +24,19 @@ class ClaimType(enum.StrEnum):
     trivia = "trivia"
 
 
-class Phase(enum.StrEnum):
-    before = "before"
-    during = "during"
-    between = "between"
-    after = "after"
+class Topic(enum.StrEnum):
+    """What part of the record's story a claim belongs to."""
+
+    background = "background"
+    making = "making"
+    meaning = "meaning"
+    reception = "reception"
+    legacy = "legacy"
 
 
 class Depth(enum.StrEnum):
-    listen = "listen"
-    study = "study"
+    summary = "summary"
+    deep = "deep"
 
 
 class Status(enum.StrEnum):

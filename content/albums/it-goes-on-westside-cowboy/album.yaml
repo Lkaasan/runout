@@ -13,8 +13,8 @@ artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/b9/74/a4b97
 claims:
 - id: auto-001
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Most of the album was recorded at Greenmount Studios in Leeds with producer Loren Humphrey, while
     two songs retain pre-production recordings made at Humphrey's home in Upstate New York.
   reviewed: true
@@ -26,8 +26,8 @@ claims:
       York.
 - id: auto-002
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The band wanted the album to sound youthful and immediate, keeping the two-guitar, bass-and-drums
     setup and shared lead vocals of their live shows.
   reviewed: true
@@ -38,8 +38,8 @@ claims:
       foundation and shared lead vocals of their concerts.
 - id: auto-003
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: meaning
   body: The lyrics deal with the passage of time, repetition, uncertainty and young adulthood, and recurring
     images of motion led the band to choose the title after the songs were finished.
   reviewed: true
@@ -50,8 +50,8 @@ claims:
       recurring idea of motion led the band to choose the title after the songs had been completed.
 - id: auto-004
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: 'The album was preceded by three singles: "Kick Stones (The Boys)", "Pin Up Boys" and "Dobro".'
   reviewed: true
   sources:
@@ -60,8 +60,8 @@ claims:
     excerpt: The album was preceded by the singles "Kick Stones (The Boys)", "Pin Up Boys" and "Dobro".
 - id: auto-005
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Westside Cowboy formed in Manchester in 2023 after three members met studying at the Royal Northern
     College of Music.
   reviewed: true
@@ -72,8 +72,8 @@ claims:
       Paddy Murphy met while studying at the Royal Northern College of Music
 - id: auto-006
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Loren Humphrey had already produced the band's second EP before agreeing to make their debut album.
   reviewed: true
   sources:
@@ -82,8 +82,8 @@ claims:
     excerpt: He produced their second EP before agreeing to make their debut album.
 - id: auto-013
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Victoria Borlando of Pitchfork wrote that the band sheds some of its early country influences
     for tightly wound indie rock and sharp songwriting.
   author: Victoria Borlando
@@ -95,8 +95,8 @@ claims:
       on tightly wound indie rock and sharp, thoughtful songwriting.
 - id: auto-014
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Connor Gilroy of The Alternative said the album feels closer to a louder, more frenetic future
     for slacker rock than to alt-country.
   author: Connor Gilroy
@@ -107,8 +107,8 @@ claims:
     excerpt: it "ultimately feels closer to a louder more frenetic future for slacker rock than alt-country"
 - id: auto-015
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Tom Breihan of Stereogum heard 1990s indie rock in the album's monotone vocals, interlocking guitars
     and shouted harmonies.
   author: Tom Breihan
@@ -120,8 +120,8 @@ claims:
       and shouted harmonies
 - id: auto-016
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Luke Nuttall of the Soundboard identified post-punk and American roots influences rather than
     the Britpop revivalism tied to some Manchester bands.
   author: Luke Nuttall
@@ -133,8 +133,8 @@ claims:
       than the Britpop revivalism associated with some Manchester bands
 - id: auto-017
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Marissa R. Moss of Rolling Stone UK described the album's arrangements as forceful and noted their
     frequent climaxes.
   author: Marissa R. Moss
@@ -146,8 +146,8 @@ claims:
       frequent climaxes.
 - id: auto-018
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: 'The three guitar- or bass-playing members split lead vocal duties: Haycocks sings lead on seven
     tracks, Bradbury on three and Anson-O''Connell on one.'
   reviewed: true
@@ -158,8 +158,8 @@ claims:
       frequently credited with backing vocals.
 - id: auto-019
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Rishi Shah of NME read the album's ordinary imagery as a response to young-adult uncertainty.
   author: Rishi Shah
   reviewed: true
@@ -169,8 +169,8 @@ claims:
     excerpt: Shah read the album's ordinary imagery as a response to young-adult uncertainty.
 - id: auto-022
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Breihan named It Goes On his Album of the Week for Stereogum, praising its controlled builds,
     overlapping voices and mix of confidence and anxiety despite tracing its ingredients to earlier indie-rock
     groups.
@@ -183,8 +183,8 @@ claims:
       praised its controlled builds, overlapping voices and combination of confidence and anxiety
 - id: auto-023
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Nick Reilly of Rolling Stone UK wrote that the record transcended the band's "Britainicana" label,
     citing the wall of sound in "Kick Stones", the balladry of "Take My Leaving as I Love You" and the
     looseness of "Pin Up Boys".
@@ -197,8 +197,8 @@ claims:
       label, highlighting the wall of sound in "Kick Stones"
 - id: auto-024
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Matt Mitchell graded the album A for Paste, pointing to the musicians' friendship and Murphy's
     drumming as the source of its intensity.
   author: Matt Mitchell
@@ -210,8 +210,8 @@ claims:
       drumming as the foundation of its intensity.
 - id: auto-025
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Rishi Shah awarded the album four stars for NME, linking its acceptance of flaws to uncertainty
     in early adulthood.
   author: Rishi Shah
@@ -223,8 +223,8 @@ claims:
       in early adulthood.
 - id: auto-026
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Daisy Carter of DIY gave the album four and a half stars, praising its deliberately rough production,
     dynamic shifts and harmonies.
   author: Daisy Carter
@@ -235,8 +235,8 @@ claims:
     excerpt: Carter praised its deliberately rough production, dynamic shifts and harmonies
 - id: auto-027
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: John Murphy of MusicOMH gave the album four and a half stars, saying it successfully transferred
     the band's live sound to the studio and praising its vocal interplay and drumming.
   author: John Murphy
@@ -248,8 +248,8 @@ claims:
       highlighted its vocal interplay and drumming.
 - id: auto-028
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Liam Martin of AllMusic found the repeated crescendos mostly earned and the quieter songs emotionally
     direct, though he felt the band took few large formal risks.
   author: Liam Martin
@@ -262,8 +262,8 @@ claims:
       band took few large formal risks.
 - id: auto-031
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Hopper Ho of The Mancunion claimed the album pioneers a new era of British indie music and said
     it has listeners' bodies flailing and hearts aching.
   author: Hopper Ho
@@ -275,8 +275,8 @@ claims:
       that the album "has your body flailing and your heart aching."
 - id: auto-032
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: It Goes On was recorded at Greenmount Studios in Leeds with producer Loren Humphrey.
   body_long: The album was recorded at Greenmount Studios in Leeds, produced by Loren Humphrey, who has
     also worked with Geese, Cameron Winter and Wunderhorse.
@@ -287,8 +287,8 @@ claims:
     excerpt: It Goes On was recorded at Greenmount Studios in Leeds with producer Loren Humphrey
 - id: auto-033
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Producer Loren Humphrey is credited for previous work with Geese, Cameron Winter, Wunderhorse,
     and others.
   reviewed: true
@@ -298,8 +298,8 @@ claims:
     excerpt: who is credited for his work with Geese, Cameron Winter, Wunderhorse, and more
 - id: auto-034
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Westside Cowboy previously released two EPs, This Better Be Something Great and So Much Country
     'Till We Get There, and supported Geese on tour.
   reviewed: true
@@ -311,8 +311,8 @@ claims:
       Geese'
 - id: auto-035
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: In support of the album, Westside Cowboy will embark on their biggest headline tour yet in autumn
     and winter, after summer festival performances.
   reviewed: true
@@ -324,8 +324,8 @@ claims:
       Reading and Leeds, and more
 - id: auto-040
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Nearly all the band's songs use just two guitars, bass, and drums, and if they want an extra sound
     like a shaker, a member has to play it while still playing their main instrument.
   reviewed: true
@@ -337,8 +337,8 @@ claims:
       they already have
 - id: auto-041
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Each member of the band writes songs and they rotate who sings lead vocals.
   reviewed: true
   sources:
@@ -347,8 +347,8 @@ claims:
     excerpt: Each member writes songs, and they rotate singing lead.
 - id: auto-042
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The band briefly tried to label their sound 'Britainicana,' a blend referencing British rock and
     American pop culture influences, though they now feel sheepish about the term.
   reviewed: true
@@ -360,8 +360,8 @@ claims:
       cringe at now
 - id: auto-043
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The album was produced by Loren Humphrey, who first produced the band's second EP before signing
     on for the debut album.
   reviewed: true
@@ -371,8 +371,8 @@ claims:
     excerpt: He produced Westside Cowboy’s second EP, and then signed on for the debut album.
 - id: auto-045
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Westside Cowboy formed in Manchester in 2023 and developed a sound combining scuzzy 90s guitars
     with a subtle love of skiffle, which they dubbed 'Britainicana'.
   reviewed: true
@@ -383,8 +383,8 @@ claims:
       and a subtle love of skiffle gave birth to a sound they called Britainicana
 - id: auto-046
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The band described their Britainicana style as a lyrical celebration of the mundane set against
     90s alt-rock influences like Pavement.
   reviewed: true
@@ -395,8 +395,8 @@ claims:
       (think Pavement and you’re halfway there)
 - id: auto-047
   type: fact
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: It Goes On arrives nearly two years after the band's debut single and is being called one of the
     most thrilling British albums of 2026.
   reviewed: true
@@ -410,8 +410,8 @@ claims:
     excerpt: marks one of the most thrilling records to have been released by a British band in 2026
 - id: auto-054
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Westside Cowboy rose to prominence after winning Glastonbury's Emerging Talent Competition in
     April 2025 and playing multiple sets at The Great Escape 2025.
   reviewed: true
@@ -422,8 +422,8 @@ claims:
       have struggled to find a buzzier British guitar band than Westside Cowboy
 - id: auto-055
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The band signed to Island Records and to Wildlife Entertainment for management in 2026, and toured
     with Black Country, New Road, Blondshell and Geese.
   reviewed: true
@@ -435,8 +435,8 @@ claims:
       New Road, Blondshell and Geese
 - id: auto-056
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: The quartet lineup trades lead vocals between Aoife Anson O'Connell (bass), Jimmy Bradbury (guitar)
     and Reuben Haycocks (guitar), with Paddy Murphy on drums.
   reviewed: true
@@ -447,8 +447,8 @@ claims:
       lead vocals; coupled with Paddy Murphy’s impassioned drumming
 - id: auto-057
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The album was recorded in Leeds with producer Loren Humphrey.
   reviewed: true
   sources:
@@ -458,8 +458,8 @@ claims:
       rip up the rulebook of their identity
 - id: auto-058
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: The reviewer describes the record as the most comprehensive statement yet of the alt-country,
     indie and rockabilly influences that shaped the band.
   author: NME
@@ -471,8 +471,8 @@ claims:
       indie and rockabilly worlds that shaped them
 - id: auto-061
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The album uses friendly, everyday imagery, like blockbuster DVDs and paperchains, to capture the
     ambiguity and uncertainty of modern young adulthood.
   author: NME
@@ -488,8 +488,8 @@ claims:
       for each other” (‘Coyote’) are nuggets of the world’s simple pleasures
 - id: auto-062
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: making
   body: The album was produced by Loren Humphrey, known for his work with Geese, Cameron Winter and Wunderhorse,
     at Greenmount Studios in Leeds.
   reviewed: true
@@ -500,8 +500,8 @@ claims:
       Cameron Winter and Wunderhorse, at Greenmount Studios in Leeds'
 - id: auto-066
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: The reviewer first saw Westside Cowboy in February 2025 opening for mary in the junkyard at a
     tiny Manchester venue.
   reviewed: true
@@ -513,8 +513,8 @@ claims:
       six people.
 - id: auto-067
   type: trivia
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: On a UK tour supporting Geese, Westside Cowboy reportedly held their own against their bigger
     tourmates.
   reviewed: true
@@ -525,8 +525,8 @@ claims:
       tales of Westside Cowboy holding their own and giving their tourmates a run for their money
 - id: auto-068
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: Paddy Murphy is the band's drummer and is regularly singled out as the group's standout performer.
   reviewed: true
   sources:
@@ -536,8 +536,8 @@ claims:
       as Westside Cowboy’s ace in the hole
 - id: auto-069
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The reviewer says the band seem to channel an imagined American alternative rock sound with a
     constant mood of sunset-lit, proud melancholy.
   author: The Skinny
@@ -549,8 +549,8 @@ claims:
       alternative rock where everything happened at once
 - id: auto-070
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: The review describes the record's sound as taut yet fuzzy guitars layered with chiming, rhythmic
     synths that occasionally build into frenzy.
   author: The Skinny
@@ -562,8 +562,8 @@ claims:
       yet rhythmic synths that sometimes veer into a thrilling frenzy
 - id: auto-071
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: 'The critic notes the album repeats one structural trick throughout: songs build instrument by
     instrument before the melody lifts into warmth and then abruptly crashes.'
   body_long: The reviewer compares this recurring movement to Camper Van Beethoven's 'Take the Skinheads
@@ -581,8 +581,8 @@ claims:
       album
 - id: auto-074
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Westside Cowboy are a Manchester quartet who had already released two acclaimed EPs, supported
     Geese, and won Glastonbury's 2025 Emerging Talent Competition before this debut.
   reviewed: true
@@ -593,8 +593,8 @@ claims:
       Talent Competition, the Manchester quartet
 - id: auto-075
   type: interpretation
-  depth: listen
-  phase: after
+  depth: summary
+  topic: reception
   body: Carter says the record expands the band's Americana-tinged slacker sound while avoiding gimmickry,
     making it far greater than the sum of its parts.
   author: Daisy Carter
@@ -606,8 +606,8 @@ claims:
       gimmicky territory to stand as a collection that''s far greater than the sum of its parts'
 - id: auto-076
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Carter writes that across the album the band prove themselves masters of the Pixies' loud-quiet-loud
     dynamic shifts.
   author: Daisy Carter
@@ -619,8 +619,8 @@ claims:
       shifts
 - id: auto-077
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Carter describes the production as deliberately scrappy, meant to capture the lightning-in-a-bottle
     energy of the band's live shows.
   author: Daisy Carter
@@ -632,8 +632,8 @@ claims:
       energy of their live shows
 - id: auto-086
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: Westside Cowboy are a Manchester quartet who spent years releasing EPs and touring extensively
     before recording this debut album.
   body_long: The band built a strong live reputation playing festivals throughout 2025, and the review
@@ -651,8 +651,8 @@ claims:
       studio
 - id: auto-087
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Three of the band's four members swap lead vocal duties across the album, each bringing a deadpan,
     downbeat quality.
   reviewed: true

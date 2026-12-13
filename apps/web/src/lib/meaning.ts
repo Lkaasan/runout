@@ -8,7 +8,7 @@ export interface MeaningSection {
 
 export interface Meaning {
   sections: MeaningSection[];
-  /** Study-depth claims from every section, shown behind one disclosure. */
+  /** Deep claims from every section, shown behind one disclosure. */
   deeper: Claim[];
 }
 
@@ -20,17 +20,17 @@ const ORDER: { type: Claim["type"]; title: string }[] = [
   { type: "trivia", title: "Trivia" },
 ];
 
-/** Groups a song's claims by type; listen-depth claims in sections, study-depth ones apart. */
+/** Groups a song's claims by type; summary claims in sections, deep ones apart. */
 export function groupMeaning(claims: Claim[]): Meaning {
   const sections = ORDER.map(({ type, title }) => ({
     type,
     title,
-    claims: claims.filter((c) => c.type === type && c.depth === "listen"),
+    claims: claims.filter((c) => c.type === type && c.depth === "summary"),
   })).filter((s) => s.claims.length > 0);
 
   const rank = new Map(ORDER.map((o, i) => [o.type, i]));
   const deeper = claims
-    .filter((c) => c.depth === "study")
+    .filter((c) => c.depth === "deep")
     .sort((a, b) => (rank.get(a.type) ?? 99) - (rank.get(b.type) ?? 99));
 
   return { sections, deeper };

@@ -7,8 +7,8 @@ apple_music_id: '6767652039'
 claims:
 - id: auto-038
   type: fact
-  depth: listen
-  phase: before
+  depth: summary
+  topic: background
   body: '"Dobro" was released as a single ahead of the album, with lead vocals from guitarist Jimmy Bradbury
     and harmonies from bassist Aoife Anson O''Connell.'
   reviewed: true
@@ -19,8 +19,8 @@ claims:
       backed by harmonies from bassist Aoife Anson O''Connell'
 - id: auto-039
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: background
   body: '"Dobro" followed earlier singles "Kick Stones (The Boys)" and "Pin Up Boys" as the third preview
     of the band''s debut album.'
   reviewed: true
@@ -31,8 +31,8 @@ claims:
       of the Manchester-born band's first full-length collection of songs
 - id: auto-080
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Carter points to the bluesy guitar underpinning this track as a nod to T.Rex.
   author: Daisy Carter
   reviewed: true

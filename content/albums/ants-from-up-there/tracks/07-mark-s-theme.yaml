@@ -7,8 +7,8 @@ apple_music_id: '1586070266'
 claims:
 - id: auto-020
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Mark''s Theme'' is a saxophone-led instrumental written by Lewis Evans following the death
     of his uncle Mark from COVID-19 in 2021.'
   reviewed: true
@@ -19,8 +19,8 @@ claims:
       his uncle Mark from COVID-19 in 2021'
 - id: auto-021
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: The track was described as akin to Tom Waits or Edward Hopper's visual world, according to a comparison
     noted by MusicOMH.
   author: MusicOMH
@@ -31,8 +31,8 @@ claims:
     excerpt: akin to Tom Waits or Edward Hopper's visual world, according to MusicOMH
 - id: auto-072
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: making
   body: '"Mark''s Theme" is a mournful, largely instrumental piece.'
   reviewed: true
   sources:

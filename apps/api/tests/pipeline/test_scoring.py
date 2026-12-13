@@ -28,6 +28,7 @@ def src(**kw) -> CandidateSource:
 
 
 def cand(id_="c", body="The pig floated over Battersea.", type_=ClaimType.fact, **kw) -> Candidate:
+    kw.setdefault("topic", "making")
     return Candidate(id=id_, type=type_, body=body, sources=kw.pop("sources", [src()]), **kw)
 
 

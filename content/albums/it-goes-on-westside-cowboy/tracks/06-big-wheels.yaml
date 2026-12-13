@@ -7,8 +7,8 @@ apple_music_id: '6767652043'
 claims:
 - id: auto-030
   type: interpretation
-  depth: study
-  phase: after
+  depth: deep
+  topic: reception
   body: Todd Dedman of Beats Per Minute rated the album 83 percent but called "Big Wheels" a misstep whose
     borrowed phrases interrupted the record's momentum.
   author: Todd Dedman
@@ -20,8 +20,8 @@ claims:
       whose borrowed phrases interrupted the record's momentum.
 - id: auto-050
   type: fact
-  depth: listen
-  phase: during
+  depth: summary
+  topic: making
   body: '''Big Wheels'' slows the pace with an existential, reflective mood carried by gorgeous, blissful
     rhythms.'
   reviewed: true

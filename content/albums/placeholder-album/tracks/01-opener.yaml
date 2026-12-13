@@ -3,15 +3,6 @@ title: Opener
 duration: "3:10"
 apple_music_id: "0000000001"
 isrc: "XX0000000001"
-between:
-  claim: opener-intro
-moments:
-  - at: "0:45"
-    until: "1:00"
-    claim: drum-sample
-annotations:
-  - lines: [2, 4]
-    claim: verse-meaning
 links:
   - relation: samples
     to: { type: track, apple_music_id: "0000009999", title: "Original Break" }
@@ -22,11 +13,13 @@ credits:
 claims:
   - id: opener-intro
     type: trivia
-    depth: listen
+    topic: making
+    depth: summary
     body: "The first song written for the record, and the last one recorded."
   - id: drum-sample
     type: fact
-    depth: listen
+    topic: making
+    depth: summary
     body: "The drum loop is lifted from a 1969 b-side."
     sources:
       - ref: interview-1
@@ -36,7 +29,8 @@ claims:
     reviewed: true
   - id: verse-meaning
     type: artist_intent
-    depth: study
+    topic: meaning
+    depth: deep
     body: "The second verse is about leaving home."
     sources:
       - ref: liner-notes

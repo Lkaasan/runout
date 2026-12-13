@@ -7,8 +7,8 @@ apple_music_id: '6767652041'
 claims:
 - id: auto-011
   type: fact
-  depth: study
-  phase: before
+  depth: deep
+  topic: making
   body: Haycocks wrote "Well Done Kid, You Did It" while forcing himself to finish a song every day because
     he was anxious about writing an album.
   reviewed: true

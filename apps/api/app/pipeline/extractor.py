@@ -43,9 +43,13 @@ is discarded. The claim must say that they said it ("Waters said...").
 5. "body" is one or two plain sentences, under 300 characters, in your own words. "body_long" may \
 add context in your own words, or be null.
 6. subject: "album" for the album as a whole, "track" for one song (then give its track_number \
-from the list). Use "phase": "before" for background and how it was made, "during" for what to \
-listen for in a song, "after" for reception and legacy. Use "depth": "listen" for the most \
-notable points (at most a few per song) and "study" for detail.
+from the list). Give each claim one "topic": "background" (the people and circumstances leading \
+up to the record, and how it was announced and released), "making" (writing, recording, \
+production, players, artwork), "meaning" (what the record or a song is about: themes, titles, \
+references, intentions and readings of it), "reception" (reviews, charts, awards, tours and the \
+response when it came out), "legacy" (its influence on later artists and work). If two fit, take \
+the more specific one. Use "depth": "summary" for the most notable points (at most a few per \
+song) and "deep" for detail.
 7. If the page itself says sources disagree about something, report the claim once and add a \
 second evidence entry with "stance": "contradicts" for the passage that disagrees.
 8. If the page has nothing worth reporting, return an empty list. Output only the JSON result."""
@@ -56,8 +60,11 @@ CLAIM_SCHEMA = {
         "subject": {"type": "string", "enum": ["album", "track"]},
         "track_number": {"type": ["integer", "null"]},
         "type": {"type": "string", "enum": ["fact", "artist_intent", "interpretation", "trivia"]},
-        "depth": {"type": "string", "enum": ["listen", "study"]},
-        "phase": {"type": "string", "enum": ["before", "during", "after"]},
+        "topic": {
+            "type": "string",
+            "enum": ["background", "making", "meaning", "reception", "legacy"],
+        },
+        "depth": {"type": "string", "enum": ["summary", "deep"]},
         "body": {"type": "string"},
         "body_long": {"type": ["string", "null"]},
         "author": {"type": ["string", "null"]},
@@ -76,7 +83,7 @@ CLAIM_SCHEMA = {
             },
         },
     },
-    "required": ["subject", "type", "depth", "phase", "body", "evidence"],
+    "required": ["subject", "type", "topic", "depth", "body", "evidence"],
     "additionalProperties": False,
 }
 

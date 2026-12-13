@@ -7,8 +7,8 @@ apple_music_id: '1586070267'
 claims:
 - id: auto-022
   type: fact
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '''The Place Where He Inserted the Blade'' is a flute-led track dealing lyrically with trust and
     vulnerability in relationships, and its recording was noted as difficult due to a technical error
     by Wayne.'
@@ -23,8 +23,8 @@ claims:
     excerpt: Its recording was noted by the band as difficult due to a technical error on Wayne's part
 - id: auto-056
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: '''The Place Where He Inserted the Blade'' leans into a bluesy, late-period Dylan influence, inspired
     by his 2020 album.'
   author: James Kilkenny
@@ -36,8 +36,8 @@ claims:
       The Blade', inspired by 2020’s 'I’ve Made Up My Mind…')
 - id: auto-064
   type: interpretation
-  depth: listen
-  phase: during
+  depth: summary
+  topic: meaning
   body: This track is described as a glorious carnival sway-along, part of the album's shift toward more
     accessible, bloom-like arrangements.
   author: MB

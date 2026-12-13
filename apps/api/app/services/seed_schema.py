@@ -4,9 +4,16 @@ import re
 from datetime import date
 from typing import Annotated
 
-from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, model_validator
+from pydantic import (
+    BaseModel,
+    BeforeValidator,
+    ConfigDict,
+    Field,
+    field_validator,
+    model_validator,
+)
 
-from app.models.enums import ClaimType, Depth, EntityType, Phase, Relation, SourceKind, Stance, Tier
+from app.models.enums import ClaimType, Depth, EntityType, Relation, SourceKind, Stance, Tier, Topic
 
 _TIME = re.compile(r"^(?:(\d+):)?([0-5]?\d):([0-5]\d)(?:\.(\d{1,3}))?$")
 
@@ -63,9 +70,9 @@ class ClaimSourceSeed(Strict):
 class ClaimSeed(Strict):
     id: str
     type: ClaimType
-    depth: Depth = Depth.listen
-    # Optional on tracks (derived from how the claim is used); required for album-level claims.
-    phase: Phase | None = None
+    # Required. Defaulted only so that leaving it out gets a message that says what to write.
+    topic: Topic = Field(default=None, validate_default=True)
+    depth: Depth = Depth.summary
     # Album file only: attach the claim to the artist instead of the album.
     subject: EntityType | None = None
     body: str
@@ -75,32 +82,12 @@ class ClaimSeed(Strict):
     sources: list[ClaimSourceSeed] = []
     reviewed: bool = False
 
-
-class ClaimRef(Strict):
-    claim: str
-
-
-class MomentSeed(Strict):
-    at: Timestamp
-    until: Timestamp | None = None
-    claim: str
-
-    @model_validator(mode="after")
-    def _ordered(self):
-        if self.until is not None and self.until <= self.at:
-            raise ValueError("'until' must be after 'at'")
-        return self
-
-
-class AnnotationSeed(Strict):
-    lines: tuple[int, int]
-    claim: str
-
-    @model_validator(mode="after")
-    def _ordered(self):
-        if self.lines[0] < 0 or self.lines[1] < self.lines[0]:
-            raise ValueError("'lines' must be [first, last] with 0 <= first <= last")
-        return self
+    @field_validator("topic", mode="before")
+    @classmethod
+    def _topic_given(cls, value: object) -> object:
+        if value is None:
+            raise ValueError("a claim needs a topic: " + ", ".join(Topic))
+        return value
 
 
 class LinkTarget(Strict):
@@ -153,9 +140,6 @@ class TrackSeed(Strict):
     duration: Timestamp | None = None
     apple_music_id: str | None = None
     isrc: str | None = None
-    between: ClaimRef | None = None
-    moments: list[MomentSeed] = []
-    annotations: list[AnnotationSeed] = []
     links: list[LinkSeed] = []
     credits: list[CreditSeed] = []
     claims: list[ClaimSeed] = []

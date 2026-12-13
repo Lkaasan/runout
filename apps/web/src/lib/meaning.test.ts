@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { Claim } from "@/api/client";
 import { groupMeaning } from "./meaning";
 
-function claim(id: number, type: Claim["type"], depth: Claim["depth"] = "listen"): Claim {
+function claim(id: number, type: Claim["type"], depth: Claim["depth"] = "summary"): Claim {
   return {
     id,
     subject_type: "track",
@@ -10,7 +10,7 @@ function claim(id: number, type: Claim["type"], depth: Claim["depth"] = "listen"
     type,
     body: `claim ${id}`,
     body_long: null,
-    phase: "during",
+    topic: "making",
     depth,
     author: null,
     confidence: null,
@@ -39,11 +39,11 @@ describe("groupMeaning", () => {
     expect(groupMeaning([]).sections).toEqual([]);
   });
 
-  it("puts study-depth claims in one list, in the same speaker order", () => {
+  it("puts deep claims in one list, in the same speaker order", () => {
     const { sections, deeper } = groupMeaning([
       claim(1, "fact"),
-      claim(2, "fact", "study"),
-      claim(3, "artist_intent", "study"),
+      claim(2, "fact", "deep"),
+      claim(3, "artist_intent", "deep"),
     ]);
     expect(sections[0].claims.map((c) => c.id)).toEqual([1]);
     expect(deeper.map((c) => c.id)).toEqual([3, 2]);

@@ -7,8 +7,8 @@ apple_music_id: '6767652050'
 claims:
 - id: auto-085
   type: interpretation
-  depth: study
-  phase: during
+  depth: deep
+  topic: meaning
   body: Carter notes this track dials down the band's usual guitar squalls for twinkling piano before
     bursting into full-bodied catharsis.
   author: Daisy Carter
