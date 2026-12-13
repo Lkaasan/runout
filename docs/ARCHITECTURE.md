@@ -2,7 +2,7 @@
 
 How the app is built today. For direction see the [reference pivot plan](../plans/reference-pivot/plan.md); [PLAN.md](PLAN.md) is the original foundations plan.
 
-**Status:** Runout is a sourced reference for albums, artists and the music industry. You can search, browse artists and albums, pick a song and read what we know about it, with sources. Listening happens elsewhere: albums and songs link out to Apple Music. The information panel has **Overview**, **Meaning**, **Making**, **Connections** and **Sources** tabs for the album or the selected song. Labels and studios (slice 5) are not built yet.
+**Status:** Runout is a sourced reference for albums, artists and the music industry. You can search, browse artists and albums, pick a song and read what we know about it, with sources. Listening happens elsewhere: albums and songs link out to Apple Music. The information panel has **Overview**, **Meaning**, **Making**, **Connections** and **Sources** tabs for the album or the selected song. Albums link to their label, studio and people, each with a page of its own.
 
 ## System overview
 
@@ -59,23 +59,24 @@ runout/
 │   │   │   ├── research.py          CLI for the information finder
 │   │   │   ├── export_openapi.py    Writes the OpenAPI schema for the client
 │   │   │   ├── models/              SQLAlchemy models + enums
-│   │   │   ├── routes/              health, albums, browse (search, artists), entities, admin
+│   │   │   ├── routes/              health, albums, browse (search, artists), entities (labels, studios, people), admin
 │   │   │   ├── services/
 │   │   │   │   ├── claim_rules.py   The five claim rules (single place status changes)
 │   │   │   │   ├── seed_schema.py   Pydantic models for the YAML files
 │   │   │   │   ├── seed_loader.py   Read + validate + cross-reference seed files
 │   │   │   │   ├── importer.py      Idempotent upsert into the database
 │   │   │   │   ├── browse.py        Search and artist pages
+│   │   │   │   ├── entity_pages.py  Label, studio and person pages
 │   │   │   │   └── serialize.py     ORM -> API models; approved-only claim queries
 │   │   │   └── pipeline/            Information finder: collect, extract, verify, trace, promote
-│   │   ├── alembic/                 Migrations (0001 initial, 0002 artist slug, 0003 claim topic)
+│   │   ├── alembic/                 Migrations (0001 initial, 0002 artist slug, 0003 claim topic, 0004 labels and studios)
 │   │   ├── evals/                   Gold sets and run log for the finder
 │   │   ├── scripts/                 One-off migrations of seed files
 │   │   └── tests/                   pytest (SQLite in memory)
 │   └── web/                         Next.js 16 frontend (App Router, Tailwind 4)
 │       ├── openapi.json             Generated. Committed, CI checks it is fresh
 │       └── src/
-│           ├── app/                 Routes: /, /search, /artist/[slug], /album/[slug]
+│           ├── app/                 Routes: /, /search, /album, /artist, /label, /studio, /person (/[slug])
 │           ├── api/                 client.ts (typed client), schema.d.ts (generated)
 │           ├── components/          AlbumSession, SearchBox, cards, ClaimCard, ClaimList, panel/ (one file per tab)
 │           └── lib/                 format, panel, meaning, sources, search, tracks, listen (outbound links)
@@ -97,6 +98,9 @@ erDiagram
     ARTIST ||--o{ ALBUM : has
     ALBUM ||--o{ TRACK : has
     PERSON ||--o{ CREDIT : "credited as"
+    LABEL  |o--o{ LABEL : "parent of"
+    LABEL  ||--o{ LINK : "released_by"
+    STUDIO ||--o{ LINK : "recorded_at"
     ALBUM  ||--o{ CREDIT : ""
     TRACK  ||--o{ CREDIT : ""
     CLAIM  ||--o{ CLAIM_SOURCE : "backed by"
@@ -105,7 +109,7 @@ erDiagram
 
     CLAIM {
         string key "album-slug/claim-id"
-        enum subject_type "artist album track person"
+        enum subject_type "artist album track person label studio"
         int subject_id "polymorphic, no FK"
         enum type "fact artist_intent interpretation trivia"
         enum topic "background making meaning reception legacy"
@@ -128,7 +132,7 @@ erDiagram
         int from_id
         enum to_type
         int to_id "null if target is outside the catalogue"
-        enum relation "samples influenced_by features covers references"
+        enum relation "samples ... released_by recorded_at"
         string target_title
         string target_apple_music_id
     }
@@ -138,6 +142,9 @@ Notes:
 - `claim.subject_*` and `link.from_*` / `to_*` are polymorphic references, so they are not foreign keys.
 - A link can point at something that is not in the database (for example a sampled original). It is then described by `target_title` and `target_apple_music_id`.
 - Lyric text is never stored.
+- The relations are `samples`, `influenced_by`, `features`, `covers`, `references`, `released_by`, `recorded_at`, `produced_by`, `managed_by` and `signed_to`.
+- A label or studio is named in an album or track file (`label: { name: Drag City, claim: auto-030 }`). The claim is required: the link is only public once that claim is approved. `country`, `founded` and a label's `parent` are stored but never served, because nothing sources them; say such things in a claim.
+- A claim can be about a label, studio or person: in `album.yaml`, give it `subject: label` and `about: Drag City`.
 - `topic` says what part of the record's story a claim belongs to. `depth` says whether it shows up front (`summary`) or under "Deeper notes" (`deep`); either way a card shows `body`, and "Go deeper" reveals `body_long`, excerpts and sources.
 - Enums are stored as VARCHAR with a CHECK constraint, so the same schema works on Postgres and SQLite.
 
@@ -224,6 +231,7 @@ sequenceDiagram
 | Sources | Every source behind the claims, primary first, with the claims it backs or disputes | there is a claim |
 
 - The last tab used is remembered in `localStorage`. If the new selection lacks it, a song falls back to Meaning and then Overview; the album falls back to Overview.
+- The album header links to the label; the Making tab links to the studio and each credited person. `/label/<slug>` and `/studio/<slug>` list the albums with the claim that connects each one; `/person/<slug>` lists credits. A label or studio with nothing approved is a 404.
 - "Listen on Apple Music" links are built from the stored Apple Music IDs (`lib/listen.ts`) and only show when the album has one.
 - The typed client (`api.GET("/albums/{slug}", ...)`) is generated from the API schema, so a mismatch is a TypeScript error.
 - Pages are server-rendered with `cache: "no-store"`, so newly approved claims show up on the next load.
@@ -274,6 +282,7 @@ CI "client" job re-runs pnpm gen:api and fails on any git diff
 | GET | `/albums/{slug}/tracks/{number}` | none | Track with claims, credits, links (`?disc=` optional) |
 | GET | `/search?q=` | none | Artists and albums by name |
 | GET | `/artists`, `/artists/{slug}` | none | Artists, and one with their albums and claims |
+| GET | `/labels/{slug}`, `/studios/{slug}`, `/people/{slug}` | none | Name, albums and claims |
 | GET | `/entities/{type}/{id}` | none | Name, claims, links out and links in |
 | GET | `/admin/claims?status=draft` | basic | Review queue with `problems` |
 | PATCH | `/admin/claims/{id}` | basic | Approve, reject or edit; 422 if a rule fails |
@@ -310,5 +319,5 @@ Requirements: Node 22.12 or newer, pnpm, uv. Docker is optional.
 
 | Next | Adds |
 |------|------|
-| Slice 5 | Labels and studios, label and person pages |
+| Slice 6 | A niche of 20 to 30 albums |
 | Later | Admin review UI, hosting, photos and performances (see [FEATURES.md](FEATURES.md)) |

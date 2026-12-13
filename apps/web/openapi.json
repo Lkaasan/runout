@@ -152,6 +152,16 @@
             "title": "Credits",
             "type": "array"
           },
+          "label": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EntityRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "links": {
             "items": {
               "$ref": "#/components/schemas/LinkOut"
@@ -174,6 +184,16 @@
           "slug": {
             "title": "Slug",
             "type": "string"
+          },
+          "studio": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EntityRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "title": {
             "title": "Title",
@@ -198,7 +218,9 @@
           "tracks",
           "credits",
           "claims",
-          "links"
+          "links",
+          "label",
+          "studio"
         ],
         "title": "AlbumDetail",
         "type": "object"
@@ -523,6 +545,10 @@
             "title": "Person",
             "type": "string"
           },
+          "person_slug": {
+            "title": "Person Slug",
+            "type": "string"
+          },
           "role": {
             "title": "Role",
             "type": "string"
@@ -530,6 +556,7 @@
         },
         "required": [
           "person",
+          "person_slug",
           "role"
         ],
         "title": "CreditOut",
@@ -542,6 +569,37 @@
         ],
         "title": "Depth",
         "type": "string"
+      },
+      "EntityAlbum": {
+        "properties": {
+          "album": {
+            "$ref": "#/components/schemas/AlbumSummary"
+          },
+          "claim": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ClaimOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "roles": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Roles",
+            "type": "array"
+          }
+        },
+        "required": [
+          "album",
+          "roles",
+          "claim"
+        ],
+        "title": "EntityAlbum",
+        "type": "object"
       },
       "EntityDetail": {
         "properties": {
@@ -589,13 +647,73 @@
         "title": "EntityDetail",
         "type": "object"
       },
+      "EntityPage": {
+        "description": "A label, studio or person and the records they touch.",
+        "properties": {
+          "albums": {
+            "items": {
+              "$ref": "#/components/schemas/EntityAlbum"
+            },
+            "title": "Albums",
+            "type": "array"
+          },
+          "claims": {
+            "items": {
+              "$ref": "#/components/schemas/ClaimOut"
+            },
+            "title": "Claims",
+            "type": "array"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "slug": {
+            "title": "Slug",
+            "type": "string"
+          },
+          "type": {
+            "$ref": "#/components/schemas/EntityType"
+          }
+        },
+        "required": [
+          "type",
+          "slug",
+          "name",
+          "albums",
+          "claims"
+        ],
+        "title": "EntityPage",
+        "type": "object"
+      },
+      "EntityRef": {
+        "description": "A label or studio to link to.",
+        "properties": {
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "slug": {
+            "title": "Slug",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "slug"
+        ],
+        "title": "EntityRef",
+        "type": "object"
+      },
       "EntityType": {
         "description": "Things a claim can be about, and things a link can connect.",
         "enum": [
           "artist",
           "album",
           "track",
-          "person"
+          "person",
+          "label",
+          "studio"
         ],
         "title": "EntityType",
         "type": "string"
@@ -737,7 +855,12 @@
           "influenced_by",
           "features",
           "covers",
-          "references"
+          "references",
+          "released_by",
+          "recorded_at",
+          "produced_by",
+          "managed_by",
+          "signed_to"
         ],
         "title": "Relation",
         "type": "string"
@@ -949,6 +1072,16 @@
             ],
             "title": "Isrc"
           },
+          "label": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EntityRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "links": {
             "items": {
               "$ref": "#/components/schemas/LinkOut"
@@ -959,6 +1092,16 @@
           "number": {
             "title": "Number",
             "type": "integer"
+          },
+          "studio": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EntityRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "title": {
             "title": "Title",
@@ -975,7 +1118,9 @@
           "album_slug",
           "claims",
           "credits",
-          "links"
+          "links",
+          "label",
+          "studio"
         ],
         "title": "TrackDetail",
         "type": "object"
@@ -1533,6 +1678,86 @@
         "summary": "Health"
       }
     },
+    "/labels/{slug}": {
+      "get": {
+        "description": "A label, the records it released and approved claims about it.",
+        "operationId": "get_label_labels__slug__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "slug",
+            "required": true,
+            "schema": {
+              "title": "Slug",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntityPage"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Label"
+      }
+    },
+    "/people/{slug}": {
+      "get": {
+        "description": "A person, the records they are credited on and approved claims about them.",
+        "operationId": "get_person_people__slug__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "slug",
+            "required": true,
+            "schema": {
+              "title": "Slug",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntityPage"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Person"
+      }
+    },
     "/search": {
       "get": {
         "description": "Artists and albums in the library matching a name. An empty query returns nothing.",
@@ -1585,6 +1810,46 @@
           }
         },
         "summary": "Search"
+      }
+    },
+    "/studios/{slug}": {
+      "get": {
+        "description": "A studio, the records made there and approved claims about it.",
+        "operationId": "get_studio_studios__slug__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "slug",
+            "required": true,
+            "schema": {
+              "title": "Slug",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntityPage"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Studio"
       }
     }
   }

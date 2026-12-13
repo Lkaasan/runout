@@ -9,7 +9,7 @@ The current direction is set by [plans/reference-pivot/plan.md](../plans/referen
 - One feature per PR where possible. Features are grouped by area, not ordered: you decide what to build next and move it into **Next up**.
 - Anything with a ⚠️ has a legal, licensing or account decision to make before building.
 
-**Status (2026-12-05):** Runout is a sourced reference for albums, artists and the music industry. Search, the homepage, artist pages and the album page (tracklist beside an information panel; `?track=N` links straight to a song) are in. The [reference pivot](../plans/reference-pivot/plan.md) is under way: the player, MusicKit and lyrics code are gone, and albums and songs link out to Apple Music. Claims are filed by topic, and the panel has Overview, Meaning, Making, Connections and Sources tabs.
+**Status (2026-12-13):** Runout is a sourced reference for albums, artists and the music industry. Search, the homepage, artist pages and the album page (tracklist beside an information panel; `?track=N` links straight to a song) are in. The [reference pivot](../plans/reference-pivot/plan.md) is under way: the player, MusicKit and lyrics code are gone, and albums and songs link out to Apple Music. Claims are filed by topic, and the panel has Overview, Meaning, Making, Connections and Sources tabs. Labels, studios and people have pages.
 
 ## The vision
 
@@ -56,11 +56,11 @@ Reception gets a tab later, once there is content for it; until then it sits in 
 
 Labels, studios, people and the business around a record.
 
-- [ ] **I1 Labels and studios.** New entities beside people: name, country, founded, parent label. Reference pivot slice 5.
-- [ ] **I2 Label and person pages.** `/label/<slug>` and `/person/<slug>` list albums, credits and claims; the album page links to them. Reference pivot slice 5.
+- [x] **I1 Labels and studios.** New entities beside people: name, country, founded, parent label. Each album's link to one needs an approved claim.
+- [x] **I2 Label and person pages.** `/label/<slug>` and `/person/<slug>` list albums, credits and claims; the album page links to them.
 - [ ] **I3 Release and chart facts.** Ordinary sourced claims about an album or a label.
 - [ ] **I4 Management and signings.** Who managed and signed whom (`managed_by`, `signed_to` links).
-- [ ] **I5 Studio pages.** What was recorded where.
+- [x] **I5 Studio pages.** What was recorded where (`/studio/<slug>`).
 
 ## Content depth
 
@@ -140,9 +140,8 @@ Needs user accounts, which the foundations plan explicitly left out. Decide the 
 
 ## Next up
 
-The remaining [reference pivot](../plans/reference-pivot/plan.md) slices, one PR each, in order (1 docs, 2 removing playback, 3 topics and 4 the album page are done):
+The remaining [reference pivot](../plans/reference-pivot/plan.md) slices, one PR each, in order (1 docs, 2 removing playback, 3 topics, 4 the album page and 5 labels and studios are done):
 
-5. Labels, studios and their pages (I1, I2).
 6. Content: a niche of 20 to 30 albums (K6, human-led).
 
 ## Open decisions
@@ -160,7 +159,8 @@ The remaining [reference pivot](../plans/reference-pivot/plan.md) slices, one PR
 
 Shipped items with PR links go here, newest first. Older entries describe the product as it was then.
 
-- Album page by topic (S7): reference pivot slice 4
+- Labels, studios and people with pages (I1, I2, I5): reference pivot slice 5
+- Album page by topic (S7): [#25](https://github.com/Lkaasan/runout/pull/25)
 - Search, homepage and artist pages (X5, part): [#20](https://github.com/Lkaasan/runout/pull/20)
 - Browse-first album page: [#19](https://github.com/Lkaasan/runout/pull/19)
 - Layout: tracklist left, information right; Album tab (before, after, credits) and Meaning tab (all of a song's approved claims, grouped by who is speaking)

@@ -20,7 +20,7 @@ def album_summary(a: Album) -> AlbumSummary:
     )
 
 
-def _newest_first(albums: list[Album]) -> list[Album]:
+def newest_first(albums: list[Album]) -> list[Album]:
     # Albums with no date go last; title keeps the order stable.
     dated = sorted(
         (a for a in albums if a.release_date), key=lambda a: (a.release_date, a.title), reverse=True
@@ -30,7 +30,7 @@ def _newest_first(albums: list[Album]) -> list[Album]:
 
 
 def _artist_summary(artist: Artist, albums: list[Album]) -> ArtistSummary:
-    cover = next((a.artwork_url for a in _newest_first(albums) if a.artwork_url), None)
+    cover = next((a.artwork_url for a in newest_first(albums) if a.artwork_url), None)
     return ArtistSummary(
         slug=artist.slug, name=artist.name, album_count=len(albums), artwork_url=cover
     )
@@ -61,7 +61,7 @@ def get_artist(session: Session, slug: str) -> ArtistDetail | None:
     return ArtistDetail(
         slug=artist.slug,
         name=artist.name,
-        albums=[album_summary(a) for a in _newest_first(list(albums))],
+        albums=[album_summary(a) for a in newest_first(list(albums))],
         claims=[ser.claim_out(c) for c in claims],
     )
 

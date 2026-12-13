@@ -10,6 +10,11 @@ artist:
 release_date: '1999-01-12'
 apple_music_id: '81379263'
 artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/96/97/8e/96978efb-6f96-af48-0ad5-34a06545c021/036172916122.png/600x600bb.jpg
+label: { name: Drag City, claim: auto-030 }
+credits:
+- { person: Bill Callahan, role: producer }
+- { person: Jim O'Rourke, role: "producer, guitar, bass, piano" }
+
 claims:
 - id: auto-001
   type: fact

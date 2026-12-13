@@ -7,6 +7,11 @@ const RELATION: Record<Link["relation"], string> = {
   features: "Features",
   covers: "Covers",
   references: "References",
+  released_by: "Released by",
+  recorded_at: "Recorded at",
+  produced_by: "Produced by",
+  managed_by: "Managed by",
+  signed_to: "Signed to",
 };
 
 /** What this record or song draws on and points to. */

@@ -57,6 +57,8 @@ class EntityType(enum.StrEnum):
     album = "album"
     track = "track"
     person = "person"
+    label = "label"
+    studio = "studio"
 
 
 class Relation(enum.StrEnum):
@@ -65,3 +67,9 @@ class Relation(enum.StrEnum):
     features = "features"
     covers = "covers"
     references = "references"
+    # The business around a record.
+    released_by = "released_by"
+    recorded_at = "recorded_at"
+    produced_by = "produced_by"
+    managed_by = "managed_by"
+    signed_to = "signed_to"

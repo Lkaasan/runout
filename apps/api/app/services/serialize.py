@@ -3,12 +3,13 @@
 from sqlalchemy import select
 from sqlalchemy.orm import Session, selectinload
 
-from app.models import Claim, ClaimSource, Link
-from app.models.enums import Depth, EntityType, Status
+from app.models import Claim, ClaimSource, Label, Link, Studio
+from app.models.enums import Depth, EntityType, Relation, Status
 from app.schemas import (
     AdminClaimOut,
     ClaimOut,
     ClaimSourceOut,
+    EntityRef,
     LinkOut,
     SourceOut,
 )
@@ -76,6 +77,32 @@ def is_public(claim: Claim | None, depth: Depth | None) -> bool:
     if claim is None:
         return True
     return claim.status == Status.approved and (depth is None or claim.depth == depth)
+
+
+# Shown as the record's label and studio, not among its connections.
+BUSINESS = {Relation.released_by: Label, Relation.recorded_at: Studio}
+
+
+def business_ref(
+    session: Session, relation: Relation, from_type: EntityType, from_id: int
+) -> EntityRef | None:
+    """The label or studio of an album or track, if the claim saying so is public."""
+    links = session.scalars(
+        select(Link)
+        .where(
+            Link.from_type == from_type,
+            Link.from_id == from_id,
+            Link.relation == relation,
+            Link.to_id.is_not(None),
+        )
+        .options(selectinload(Link.claim))
+        .order_by(Link.id)
+    )
+    for link in links:
+        if link.claim is not None and is_public(link.claim, None):
+            entity = session.get(BUSINESS[relation], link.to_id)
+            return EntityRef(name=entity.name, slug=entity.slug)
+    return None
 
 
 def link_out(link: Link, depth: Depth | None = None) -> LinkOut | None:

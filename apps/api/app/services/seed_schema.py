@@ -67,14 +67,31 @@ class ClaimSourceSeed(Strict):
     locator: Text | None = None
 
 
+NAMED_SUBJECTS = (EntityType.label, EntityType.studio, EntityType.person)
+
+
+class StudioSeed(Strict):
+    name: str
+    # The claim that says so. Nothing is shown until it is approved.
+    claim: str
+    country: str | None = None
+    founded: int | None = None
+
+
+class LabelSeed(StudioSeed):
+    parent: str | None = None
+
+
 class ClaimSeed(Strict):
     id: str
     type: ClaimType
     # Required. Defaulted only so that leaving it out gets a message that says what to write.
     topic: Topic = Field(default=None, validate_default=True)
     depth: Depth = Depth.summary
-    # Album file only: attach the claim to the artist instead of the album.
+    # Album file only: attach the claim to the artist, or to a label, studio or person named in
+    # `about`, instead of to the album.
     subject: EntityType | None = None
+    about: str | None = None
     body: str
     body_long: str | None = None
     author: str | None = None
@@ -88,6 +105,15 @@ class ClaimSeed(Strict):
         if value is None:
             raise ValueError("a claim needs a topic: " + ", ".join(Topic))
         return value
+
+    @model_validator(mode="after")
+    def _about_names_the_subject(self):
+        named = self.subject in NAMED_SUBJECTS
+        if named and not self.about:
+            raise ValueError(f"a claim about a {self.subject} needs `about:` with its name")
+        if self.about and not named:
+            raise ValueError("`about:` only goes with subject label, studio or person")
+        return self
 
 
 class LinkTarget(Strict):
@@ -128,6 +154,8 @@ class AlbumSeed(Strict):
     apple_music_id: str | None = None
     musicbrainz_release_id: str | None = None
     artwork_url: str | None = None
+    label: LabelSeed | None = None
+    studio: StudioSeed | None = None
     credits: list[CreditSeed] = []
     claims: list[ClaimSeed] = []
     links: list[LinkSeed] = []
@@ -140,6 +168,8 @@ class TrackSeed(Strict):
     duration: Timestamp | None = None
     apple_music_id: str | None = None
     isrc: str | None = None
+    label: LabelSeed | None = None
+    studio: StudioSeed | None = None
     links: list[LinkSeed] = []
     credits: list[CreditSeed] = []
     claims: list[ClaimSeed] = []

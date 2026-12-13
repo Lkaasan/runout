@@ -69,9 +69,12 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
   const claims = subject?.claims ?? [];
   const credits = subject?.credits ?? [];
   const links = subject?.links ?? [];
+  const studio = subject?.studio ?? null;
+  const label = subject?.label ?? null;
   const tabIds = availableTabs({
     meaning: claims.some((c) => c.topic === "meaning"),
-    making: claims.some((c) => c.topic === "making") || credits.length > 0,
+    making:
+      claims.some((c) => c.topic === "making") || credits.length > 0 || !!studio || !!label,
     connections: links.length > 0,
     sources: claims.some((c) => c.sources.length > 0),
   });
@@ -151,7 +154,7 @@ export function SidePanel({ tracks, album }: { tracks: PanelTrack[]; album: Albu
         ) : tab === "meaning" ? (
           <MeaningTab claims={claims} />
         ) : tab === "making" ? (
-          <MakingTab claims={claims} credits={credits} />
+          <MakingTab claims={claims} credits={credits} studio={studio} label={label} />
         ) : tab === "connections" ? (
           <ConnectionsTab links={links} />
         ) : (

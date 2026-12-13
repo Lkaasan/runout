@@ -201,6 +201,46 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/labels/{slug}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get Label
+         * @description A label, the records it released and approved claims about it.
+         */
+        get: operations["get_label_labels__slug__get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/people/{slug}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get Person
+         * @description A person, the records they are credited on and approved claims about them.
+         */
+        get: operations["get_person_people__slug__get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/search": {
         parameters: {
             query?: never;
@@ -213,6 +253,26 @@ export interface paths {
          * @description Artists and albums in the library matching a name. An empty query returns nothing.
          */
         get: operations["search_search_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/studios/{slug}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get Studio
+         * @description A studio, the records made there and approved claims about it.
+         */
+        get: operations["get_studio_studios__slug__get"];
         put?: never;
         post?: never;
         delete?: never;
@@ -267,12 +327,14 @@ export interface components {
             claims: components["schemas"]["ClaimOut"][];
             /** Credits */
             credits: components["schemas"]["CreditOut"][];
+            label: components["schemas"]["EntityRef"] | null;
             /** Links */
             links: components["schemas"]["LinkOut"][];
             /** Release Date */
             release_date: string | null;
             /** Slug */
             slug: string;
+            studio: components["schemas"]["EntityRef"] | null;
             /** Title */
             title: string;
             /** Tracks */
@@ -365,6 +427,8 @@ export interface components {
         CreditOut: {
             /** Person */
             person: string;
+            /** Person Slug */
+            person_slug: string;
             /** Role */
             role: string;
         };
@@ -373,6 +437,13 @@ export interface components {
          * @enum {string}
          */
         Depth: "summary" | "deep";
+        /** EntityAlbum */
+        EntityAlbum: {
+            album: components["schemas"]["AlbumSummary"];
+            claim: components["schemas"]["ClaimOut"] | null;
+            /** Roles */
+            roles: string[];
+        };
         /** EntityDetail */
         EntityDetail: {
             /** Claims */
@@ -388,11 +459,36 @@ export interface components {
             type: components["schemas"]["EntityType"];
         };
         /**
+         * EntityPage
+         * @description A label, studio or person and the records they touch.
+         */
+        EntityPage: {
+            /** Albums */
+            albums: components["schemas"]["EntityAlbum"][];
+            /** Claims */
+            claims: components["schemas"]["ClaimOut"][];
+            /** Name */
+            name: string;
+            /** Slug */
+            slug: string;
+            type: components["schemas"]["EntityType"];
+        };
+        /**
+         * EntityRef
+         * @description A label or studio to link to.
+         */
+        EntityRef: {
+            /** Name */
+            name: string;
+            /** Slug */
+            slug: string;
+        };
+        /**
          * EntityType
          * @description Things a claim can be about, and things a link can connect.
          * @enum {string}
          */
-        EntityType: "artist" | "album" | "track" | "person";
+        EntityType: "artist" | "album" | "track" | "person" | "label" | "studio";
         /** HTTPValidationError */
         HTTPValidationError: {
             /** Detail */
@@ -434,7 +530,7 @@ export interface components {
          * Relation
          * @enum {string}
          */
-        Relation: "samples" | "influenced_by" | "features" | "covers" | "references";
+        Relation: "samples" | "influenced_by" | "features" | "covers" | "references" | "released_by" | "recorded_at" | "produced_by" | "managed_by" | "signed_to";
         /** SearchResults */
         SearchResults: {
             /** Albums */
@@ -501,10 +597,12 @@ export interface components {
             duration_ms: number | null;
             /** Isrc */
             isrc: string | null;
+            label: components["schemas"]["EntityRef"] | null;
             /** Links */
             links: components["schemas"]["LinkOut"][];
             /** Number */
             number: number;
+            studio: components["schemas"]["EntityRef"] | null;
             /** Title */
             title: string;
         };
@@ -835,6 +933,68 @@ export interface operations {
             };
         };
     };
+    get_label_labels__slug__get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EntityPage"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    get_person_people__slug__get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EntityPage"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
     search_search_get: {
         parameters: {
             query?: {
@@ -854,6 +1014,37 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["SearchResults"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    get_studio_studios__slug__get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EntityPage"];
                 };
             };
             /** @description Validation Error */

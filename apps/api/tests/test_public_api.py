@@ -27,7 +27,9 @@ def test_album_detail_has_only_approved_claims(seeded):
     assert set(by_topic) == {"background", "reception"}
     assert by_topic["background"]["body"].startswith("Recorded")
     assert by_topic["reception"]["author"] == "Placeholder Critic"
-    assert album["credits"] == [{"person": "Pat Producer", "role": "producer"}]
+    assert album["credits"] == [
+        {"person": "Pat Producer", "person_slug": "pat-producer", "role": "producer"}
+    ]
 
 
 def test_album_links_are_returned_only_when_their_claim_is_public(seeded, engine):
@@ -59,7 +61,9 @@ def test_track_detail(seeded):
     assert claims["making"]["sources"][0]["source"]["title"].startswith("Placeholder Artist")
     (link,) = track["links"]
     assert link["relation"] == "samples" and link["target_title"] == "Original Break"
-    assert track["credits"] == [{"person": "Sam Drummer", "role": "drums"}]
+    assert track["credits"] == [
+        {"person": "Sam Drummer", "person_slug": "sam-drummer", "role": "drums"}
+    ]
 
 
 def test_draft_claims_never_appear_publicly(seeded, engine):

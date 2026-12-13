@@ -41,7 +41,7 @@ const album = {
     { number: 1, disc: 1, title: "Held", duration_ms: 242_000, apple_music_id: null },
     { number: 2, disc: 1, title: "River Guard", duration_ms: 382_000, apple_music_id: null },
   ],
-  credits: [{ person: "Jim O'Rourke", role: "producer" }],
+  credits: [{ person: "Jim O'Rourke", person_slug: "jim-o-rourke", role: "producer" }],
   claims: [claim(100, "Announced in the autumn.", "background")],
   links: [],
 } as unknown as AlbumDetail;
@@ -127,6 +127,14 @@ describe("AlbumSession", () => {
   it("links the artist name to the artist page", () => {
     render(<AlbumSession album={album} details={details} />);
     expect(screen.getByRole("link", { name: "Smog" }).getAttribute("href")).toBe("/artist/smog");
+  });
+
+  it("links the label beside the year when there is one", () => {
+    const signed = { ...album, label: { name: "Drag City", slug: "drag-city" } };
+    render(<AlbumSession album={signed} details={details} />);
+    expect(screen.getByRole("link", { name: "Drag City" }).getAttribute("href")).toBe(
+      "/label/drag-city",
+    );
   });
 
   it("shows how many notes each song has", () => {

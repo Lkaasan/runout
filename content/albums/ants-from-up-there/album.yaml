@@ -10,6 +10,10 @@ artist:
 release_date: '2022-02-04'
 apple_music_id: '1586070259'
 artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/6a/c6/8f6ac6c6-5bcd-fa25-94f2-fd9922725215/5054429151442.png/600x600bb.jpg
+studio: { name: Chale Abbey Studios, claim: auto-050 }
+credits:
+- { person: Sergio Maschetzko, role: producer }
+
 claims:
 - id: auto-001
   type: fact

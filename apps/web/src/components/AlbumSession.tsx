@@ -51,6 +51,14 @@ export function AlbumSession({
                 {album.artist}
               </Link>
               {album.release_date ? ` · ${album.release_date.slice(0, 4)}` : ""}
+              {album.label && (
+                <>
+                  {" · "}
+                  <Link href={`/label/${album.label.slug}`} className="hover:text-neutral-100">
+                    {album.label.name}
+                  </Link>
+                </>
+              )}
             </p>
             {albumUrl && (
               <p className="mt-2 text-sm">

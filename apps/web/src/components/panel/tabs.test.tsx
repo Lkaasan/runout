@@ -94,12 +94,26 @@ describe("MakingTab", () => {
     render(
       <MakingTab
         claims={[claim(1, "Recorded in a barn.", { topic: "making" }), claim(2, "About loss.")]}
-        credits={[{ person: "Brian Humphries", role: "engineer" }]}
+        credits={[{ person: "Brian Humphries", person_slug: "brian-humphries", role: "engineer" }]}
       />,
     );
     expect(screen.getByText("Recorded in a barn.")).toBeTruthy();
     expect(screen.getByText("Brian Humphries")).toBeTruthy();
     expect(screen.queryByText("About loss.")).toBeNull();
+  });
+  it("links to the studio, the label and each person", () => {
+    render(
+      <MakingTab
+        claims={[]}
+        credits={[{ person: "Jim O'Rourke", person_slug: "jim-o-rourke", role: "producer" }]}
+        studio={{ name: "The Barn", slug: "the-barn" }}
+        label={{ name: "Drag City", slug: "drag-city" }}
+      />,
+    );
+    const href = (name: string) => screen.getByRole("link", { name }).getAttribute("href");
+    expect(href("The Barn")).toBe("/studio/the-barn");
+    expect(href("Drag City")).toBe("/label/drag-city");
+    expect(href("Jim O'Rourke")).toBe("/person/jim-o-rourke");
   });
   it("says so when there is nothing", () => {
     render(<MakingTab claims={[]} credits={[]} />);

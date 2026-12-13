@@ -5,9 +5,11 @@ from app.models.entities import (
     Claim,
     ClaimSource,
     Credit,
+    Label,
     Link,
     Person,
     Source,
+    Studio,
     Track,
 )
 
@@ -18,8 +20,10 @@ __all__ = [
     "Claim",
     "ClaimSource",
     "Credit",
+    "Label",
     "Link",
     "Person",
     "Source",
+    "Studio",
     "Track",
 ]
