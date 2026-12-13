@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session, selectinload
 
 from app.deps import SessionDep
 from app.models import Album, Credit, Link, Track
-from app.models.enums import Depth, EntityType
+from app.models.enums import Depth, EntityType, Relation
 from app.schemas import (
     AlbumDetail,
     AlbumSummary,
@@ -31,13 +31,19 @@ def _credits(session: Session, **where) -> list[CreditOut]:
     rows = session.scalars(
         select(Credit).filter_by(**where).options(selectinload(Credit.person)).order_by(Credit.id)
     )
-    return [CreditOut(person=c.person.name, role=c.role) for c in rows]
+    return [
+        CreditOut(person=c.person.name, person_slug=c.person.slug, role=c.role) for c in rows
+    ]
 
 
 def _links(session: Session, from_type: EntityType, from_id: int, depth: Depth | None):
     rows = session.scalars(
         select(Link)
-        .where(Link.from_type == from_type, Link.from_id == from_id)
+        .where(
+            Link.from_type == from_type,
+            Link.from_id == from_id,
+            Link.relation.not_in(ser.BUSINESS),
+        )
         .options(ser.selectinload(Link.claim).options(ser.CLAIM_LOAD))
         .order_by(Link.id)
     )
@@ -69,6 +75,8 @@ def get_album(slug: str, session: SessionDep, depth: Depth | None = None) -> Alb
         credits=_credits(session, album_id=album.id),
         claims=[ser.claim_out(c) for c in ser.public_claims(session, subjects, depth=depth)],
         links=_links(session, EntityType.album, album.id, depth),
+        label=ser.business_ref(session, Relation.released_by, EntityType.album, album.id),
+        studio=ser.business_ref(session, Relation.recorded_at, EntityType.album, album.id),
     )
 
 
@@ -94,4 +102,6 @@ def get_track(
         ],
         credits=_credits(session, track_id=track.id),
         links=_links(session, EntityType.track, track.id, depth),
+        label=ser.business_ref(session, Relation.released_by, EntityType.track, track.id),
+        studio=ser.business_ref(session, Relation.recorded_at, EntityType.track, track.id),
     )

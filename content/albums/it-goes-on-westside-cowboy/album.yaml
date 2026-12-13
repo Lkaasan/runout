@@ -10,6 +10,10 @@ artist:
 release_date: '2026-08-21'
 apple_music_id: '6767652034'
 artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/b9/74/a4b974d9-583a-e0d2-4e60-8f4939546ddb/26UMGIM54625.rgb.jpg/600x600bb.jpg
+studio: { name: Greenmount Studios, claim: auto-032 }
+credits:
+- { person: Loren Humphrey, role: producer }
+
 claims:
 - id: auto-001
   type: fact

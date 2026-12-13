@@ -82,8 +82,33 @@ class Person(Base):
     __tablename__ = "person"
 
     id: Mapped[int] = mapped_column(primary_key=True)
+    slug: Mapped[str] = mapped_column(String(128), unique=True)
     name: Mapped[str] = mapped_column(String(255), unique=True)
     musicbrainz_id: Mapped[str | None] = mapped_column(String(64))
+
+
+class Label(Base):
+    """A record label. `country`, `founded` and the parent are kept as data but never shown:
+    anything a reader sees about a label is a claim."""
+
+    __tablename__ = "label"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    slug: Mapped[str] = mapped_column(String(128), unique=True)
+    name: Mapped[str] = mapped_column(String(255), unique=True)
+    country: Mapped[str | None] = mapped_column(String(64))
+    founded: Mapped[int | None] = mapped_column(Integer)
+    parent_id: Mapped[int | None] = mapped_column(ForeignKey("label.id"))
+
+
+class Studio(Base):
+    __tablename__ = "studio"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    slug: Mapped[str] = mapped_column(String(128), unique=True)
+    name: Mapped[str] = mapped_column(String(255), unique=True)
+    country: Mapped[str | None] = mapped_column(String(64))
+    founded: Mapped[int | None] = mapped_column(Integer)
 
 
 class Credit(Base):

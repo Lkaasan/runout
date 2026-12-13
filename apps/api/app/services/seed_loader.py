@@ -6,7 +6,14 @@ from pathlib import Path
 import yaml
 from pydantic import BaseModel, ValidationError
 
-from app.services.seed_schema import AlbumSeed, SourceSeed, SourcesFile, TrackSeed
+from app.models.enums import EntityType
+from app.services.seed_schema import (
+    NAMED_SUBJECTS,
+    AlbumSeed,
+    SourceSeed,
+    SourcesFile,
+    TrackSeed,
+)
 
 
 @dataclass(frozen=True)
@@ -135,6 +142,28 @@ def _check_references(
     def check_claim(rel: str, path: str, claim_id: str) -> None:
         if claim_id not in claim_ids:
             errors.append(SeedError(rel, path, f"unknown claim '{claim_id}'"))
+
+    names = {EntityType.label: set(), EntityType.studio: set(), EntityType.person: set()}
+    for rel, owner in [(album_file, bundle.album), *tracks]:
+        for kind, entity in ((EntityType.label, owner.label), (EntityType.studio, owner.studio)):
+            if entity:
+                names[kind].add(entity.name)
+                check_claim(rel, f"{kind}.claim", entity.claim)
+        names[EntityType.person].update(c.person for c in owner.credits)
+    for i, claim in enumerate(bundle.album.claims):
+        if claim.about and claim.about not in names[claim.subject]:
+            where = "a credit" if claim.subject == EntityType.person else f"a `{claim.subject}:`"
+            errors.append(
+                SeedError(
+                    album_file, f"claims[{i}].about", f"'{claim.about}' is not named in {where}"
+                )
+            )
+    for rel, t in tracks:
+        for i, claim in enumerate(t.claims):
+            if claim.subject in NAMED_SUBJECTS:
+                errors.append(
+                    SeedError(rel, f"claims[{i}].subject", "put this claim in album.yaml")
+                )
 
     for rel, t in tracks:
         key = (t.disc, t.number)

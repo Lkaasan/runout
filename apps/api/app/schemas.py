@@ -58,7 +58,15 @@ class AdminClaimOut(ClaimOut):
 
 class CreditOut(BaseModel):
     person: str
+    person_slug: str
     role: str
+
+
+class EntityRef(BaseModel):
+    """A label or studio to link to."""
+
+    name: str
+    slug: str
 
 
 class AlbumSummary(BaseModel):
@@ -120,6 +128,9 @@ class AlbumDetail(AlbumSummary):
     claims: list[ClaimOut]
     # Samples, influences and the like that start at the album.
     links: list[LinkOut]
+    # Only set when the claim that says so is approved.
+    label: EntityRef | None
+    studio: EntityRef | None
 
 
 class TrackDetail(TrackSummary):
@@ -129,6 +140,28 @@ class TrackDetail(TrackSummary):
     claims: list[ClaimOut]
     credits: list[CreditOut]
     links: list[LinkOut]
+    label: EntityRef | None
+    studio: EntityRef | None
+
+
+class EntityAlbum(BaseModel):
+    album: AlbumSummary
+    # A person's credits on it.
+    roles: list[str]
+    # For a label or studio: the claim that connects it to this album.
+    claim: ClaimOut | None
+
+
+class EntityPage(BaseModel):
+    """A label, studio or person and the records they touch."""
+
+    type: EntityType
+    slug: str
+    name: str
+    # Newest first.
+    albums: list[EntityAlbum]
+    # Approved claims about them.
+    claims: list[ClaimOut]
 
 
 class EntityDetail(BaseModel):

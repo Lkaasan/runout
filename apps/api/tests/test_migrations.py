@@ -102,3 +102,24 @@ def test_artist_slugs_are_filled_in_for_existing_artists():
         ("Pink-Floyd", "pink-floyd-2"),
         ("Sigur Rós", "sigur-ros"),
     ]
+
+
+def test_people_get_url_names_and_claims_may_be_about_labels():
+    import sqlalchemy as sa
+
+    engine = create_engine("sqlite://", poolclass=StaticPool)
+    insert = sa.text(
+        "INSERT INTO claim (key, subject_type, subject_id, type, body, topic, depth, status,"
+        " flagged) VALUES ('k', 'label', 1, 'fact', 'b', 'background', 'summary', 'draft', 0)"
+    )
+    with engine.begin() as conn:
+        cfg = alembic_config(conn)
+        command.upgrade(cfg, "0003")
+        for name in ("Jim O'Rourke", "Jim O Rourke"):
+            conn.execute(sa.text("INSERT INTO person (name) VALUES (:n)"), {"n": name})
+        command.upgrade(cfg, "head")
+        slugs = conn.execute(sa.text("SELECT slug FROM person ORDER BY id")).scalars().all()
+        assert slugs == ["jim-o-rourke", "jim-o-rourke-2"]
+        conn.execute(insert)
+        command.downgrade(cfg, "0003")
+        assert conn.execute(sa.text("SELECT count(*) FROM claim")).scalar() == 0
