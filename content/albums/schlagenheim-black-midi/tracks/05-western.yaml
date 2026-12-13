@@ -1,0 +1,107 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 5
+title: Western
+duration: '8:08'
+apple_music_id: '1463963213'
+claims:
+- id: auto-025
+  type: fact
+  topic: making
+  depth: summary
+  body: The eight-minute "Western" moves through contrasting sections, opening with pastoral finger-picked
+    guitar before shifting into avant-funk and Frippertronic-influenced freeform passages.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The eight-minute track "Western" is structured around multiple contrasting sections.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: It begins with pastoral finger-picked guitar passages and subdued percussion, evoking a ballad-like
+      atmosphere.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Midway, the track transitions to avant-funk and freeform guitar passages with Frippertronic
+      influences and references to Talking Heads–style rhythms.
+- id: auto-048
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: On "Western," Greep channels Lewis Carroll-style imagery as he moves through an eight-minute suite
+    about a journey to the fictional town of Schlagenheim.
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: On “Western,” they trot through different sections of an eight-minute suite, as Greep channels
+      his inner Lewis Carrol
+- id: auto-063
+  type: interpretation
+  topic: making
+  depth: deep
+  body: Dolan describes 'Western' as opening with pastoral wonder before becoming an avant-funk spree
+    with scraping guitar and a Grateful Dead-like meandering close.
+  author: Jon Dolan
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: There's a sense of pastoral wonder in the opening of "Western," which develops into a micro-managed
+      wash of Frippertronic guitar
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: then winding down into something almost Grateful Dead-like its slow, pretty meandering grace
+- id: auto-075
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The eight-minute 'Western' is called the album's highlight despite its genre shifts and lyrics
+    about anorexic children.
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: the eight-minute song “Western” is the highlight, even as it’s another song that changes
+      genres on a whim and has baffling lyrics about anorexic children
+- id: auto-076
+  type: interpretation
+  topic: making
+  depth: deep
+  body: On 'Western', drummer Morgan Simpson gets to lead the band when it shifts into Talking Heads-like
+    territory, with Dan Carey's production becoming livelier through added overdubbed instruments.
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: When the band goes into Talking Heads territory halfway through, drummer Morgan Simpson —
+      the most captivating performer in their live sessions — gets to lead the band
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: Dan Carey’s mostly dry production also becomes more lively, steadily adding overdubbed instruments
+- id: auto-085
+  type: fact
+  topic: making
+  depth: deep
+  body: Western runs past the eight-minute mark, making it one of the album's longest tracks.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: Others, like Western, breach the eight-minute mark
+- id: auto-094
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: NME calls 'Western' a sublime, eight-minute track, the album's longest, combining shoegaze tendencies
+    with King Crimson-sized riffs.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: Over eight minutes, ’Western’, another sublime track and their longest, combines shoegaze
+      tendencies with King Crimson-sized riffs

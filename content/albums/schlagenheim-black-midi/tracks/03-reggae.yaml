@@ -1,0 +1,22 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 3
+title: Reggae
+duration: '3:29'
+apple_music_id: '1463963210'
+claims:
+- id: auto-023
+  type: fact
+  topic: meaning
+  depth: deep
+  body: Although its title suggests reggae, "Reggae" subverts the genre, using only minimal dub elements
+    alongside math-rock and noise, with aggressive snarling vocals from Greep.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Although the title "Reggae" suggests a reggae influence, the track subverts the genre, incorporating
+      only minimal dub elements alongside math-rock and noise sections.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Greep delivers aggressive, snarling vocals over jittering, juddering guitar riffs from Kwasniewski-Kelvin.

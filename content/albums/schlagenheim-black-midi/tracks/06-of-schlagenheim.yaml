@@ -1,0 +1,36 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 6
+title: Of Schlagenheim
+duration: '6:24'
+apple_music_id: '1463963215'
+claims:
+- id: auto-026
+  type: fact
+  topic: making
+  depth: summary
+  body: The title track "Of Schlagenheim" opens with a drone before shifting into chaotic passages with
+    fluctuating time signatures and sudden melodic interludes.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The title track "Of Schlagenheim" opens with a drone before transitioning into chaotic, erratic
+      passages.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Time signatures fluctuate throughout, combining aggressive post-punk rhythms with sudden
+      melodic interludes.
+- id: auto-066
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Dolan calls 'Of Schlagenheim' the album's best all-out jam, noting Greep sings with comic, stand-up-like
+    intensity.
+  author: Jon Dolan
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: On the mordantly swinging "Of Schlagenheim," the album's best all-out jam, Greep sings with
+      pop-eyed intensity, turning his geeked up agitation into stand-up

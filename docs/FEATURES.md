@@ -71,7 +71,7 @@ Making the content that exists richer and more trustworthy.
 - [ ] **K3 Credits and "Making" data.** Per-track credits (players, engineers, studios, gear) from seed files and MusicBrainz.
 - [ ] **K4 Source-conflict display.** Show disputed claims honestly (already styled; needs review).
 - [~] **K5 Album shelf and artwork.** Cover art is shown on the album page and the homepage, hot-linked from each album's `artwork_url` (never copied into the repo; a placeholder shows if it is missing or fails). Still to do: a better shelf.
-- [ ] **K6 A niche of 20 to 30 albums.** Chosen and reviewed by the owner. Reference pivot slice 6.
+- [~] **K6 A niche of 20 to 30 albums.** Chosen and reviewed by the owner. Reference pivot slice 6. Niche: the Windmill scene; a pilot of three is in ([review list](../plans/reference-pivot/pilot-review.md)).
 
 ## Connections (the deep-dive graph)
 
@@ -148,7 +148,7 @@ The remaining [reference pivot](../plans/reference-pivot/plan.md) slices, one PR
 
 | # | Decision | Needed before |
 |---|----------|---------------|
-| D2 | Which niche the first 20 to 30 albums come from | K6 |
+| D2 | ~~Which niche~~ Decided: the Windmill scene | K6 |
 | D3 | Working name for the app | First public link |
 | D5 | ~~Which tabs ship first~~ Decided: Overview, Meaning, Making, Connections, Sources | S7 |
 | D6 | Photo and video rights policy | F2 |

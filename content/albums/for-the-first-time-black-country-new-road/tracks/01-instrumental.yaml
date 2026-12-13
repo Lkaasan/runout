@@ -1,0 +1,79 @@
+# 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 1
+title: Instrumental
+duration: '5:27'
+claims:
+- id: auto-015
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Instrumental" opens the album functioning as a statement of intent, often called an ''auditory
+    manifesto'', blending klezmer, krautrock rhythms and avant-garde jazz.'
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Opening the album, "Instrumental" functions as a statement of intent, often referred to as
+      an "auditory manifesto"
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The track blends klezmer, krautrock rhythms and avant-garde jazz, drawing comparisons by
+      music journalists to a Blue Note-era hard bop performance and an RPG battle theme
+- id: auto-016
+  type: fact
+  topic: making
+  depth: deep
+  body: '"Instrumental" centers on an Afrobeat-tinged four-note ostinato with layers of drums, saxophone,
+    guitar, piano arpeggios and a synthesiser line from May Kershaw.'
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: It centers around an Afrobeat-tinged four-note ostinato, with the band's members providing
+      a propulsive groove beneath layers of pounding drums, saxophone, guitar, piano arpeggios, and a
+      distinctive synthesiser line from May Kershaw
+- id: auto-065
+  type: fact
+  topic: making
+  depth: summary
+  body: The 5:28 instrumental track that opens the album is simply titled "Instrumental" and features
+    an overwhelming brew of horns.
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Even the 5:28 instrumental track that kicks off the album is simply called "Instrumental"
+      - an overwhelming brew with horns
+- id: auto-091
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Scott describes 'Instrumental' as sounding like it could soundtrack a Cold War drama about espionage.
+  author: Hayley Scott
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: '''Instrumental'', sounds like it could soundtrack a Cold War drama about espionage'
+- id: auto-094
+  type: fact
+  topic: making
+  depth: summary
+  body: The opening track 'Instrumental' had previously served as the band's opening song at live shows.
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: catches the listener off-guard, as it has previously as their first track at live shows
+- id: auto-095
+  type: fact
+  topic: making
+  depth: deep
+  body: '''Instrumental'' draws on klezmer music combined with a post-rock build.'
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: their striking klezmer influence is strongest, the distinctive modality of that tradition
+      colliding with a post-rock build to uneasily danceable effect

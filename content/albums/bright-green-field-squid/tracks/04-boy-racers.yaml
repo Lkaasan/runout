@@ -1,0 +1,70 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 4
+title: Boy Racers
+duration: '7:34'
+apple_music_id: '1544474462'
+claims:
+- id: auto-030
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Murray notes 'Boy Racers' hinges on a Morse code-like guitar line with awkward funk.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: ‘Boy Racers’ hinges on that dot-dash Morse code guitar line, it’s awkward funk finessing
+      the group’s seam between form and formless
+- id: auto-044
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: '"Boy Racer" is described as luring listeners into false security before erupting into an unrelenting,
+    discordant wall of noise.'
+  author: Line of Best Fit
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: beginning relatively reigned in before letting go on an unrelenting, mind-bending wilderness
+      of noise
+- id: auto-065
+  type: trivia
+  topic: making
+  depth: deep
+  body: Boy Racers ends with a burst of extraterrestrial-sounding noise played on a medieval instrument
+    called a rackett.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-2
+    stance: supports
+    excerpt: Boy Racer ends in a burst of extraterrestrial noise, played on a medieval rackett
+- id: auto-067
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Boy Racers" starts as a pared-back groove before the beat drops out midway, giving way to a
+    bleak, distorted drone with a mechanical voice.'
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-album-review-pi
+    stance: supports
+    excerpt: “Boy Racers” kicks off as a linear groove, its noodling bassline and clipped rhythm guitar
+      among the album’s more pared-back arrangements
+  - ref: squid-bright-green-field-album-review-pi
+    stance: supports
+    excerpt: Roughly halfway through, the beat drops out, giving way to a bleak, distorted drone
+- id: auto-068
+  type: trivia
+  topic: making
+  depth: deep
+  body: The sausage bassoon (rackett) part on "Boy Racers" is played by Arthur Leadbetter's father, a
+    specialist in medieval and Renaissance instruments.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-album-review-pi
+    stance: supports
+    excerpt: Leadbetter’s father, who specializes in medieval rock and Renaissance instruments, handles
+      sausage bassoon duties on “Boy Racers.”

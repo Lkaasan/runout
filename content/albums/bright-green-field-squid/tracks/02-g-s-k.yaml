@@ -1,0 +1,33 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 2
+title: G.S.K.
+duration: '3:10'
+apple_music_id: '1544474460'
+claims:
+- id: auto-028
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Murray says 'G.S.K.' erupts with squelching horns and lurid guitar lines into something riveting
+    but uncategorisable.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: ‘G.S.K.’ erupts out of the mystery, the squelching horns and lurid guitar lines conspiring
+      to evolve into something riveting, but uncategorisable
+- id: auto-053
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: The reviewer says 'G.S.K.', named after pharmaceutical company GlaxoSmithKline, addresses the
+    false humanity corporations claim to have.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: the false and dangerous nature of the humanity that corporations claim to have (‘G.S.K.’
+      – short for pharmaceutical company GlaxoSmithKline)

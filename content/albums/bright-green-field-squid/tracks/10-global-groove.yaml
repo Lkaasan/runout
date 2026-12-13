@@ -1,0 +1,19 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 10
+title: Global Groove
+duration: '5:06'
+apple_music_id: '1544474738'
+claims:
+- id: auto-054
+  type: fact
+  topic: meaning
+  depth: deep
+  body: On 'Global Groove', singing drummer Ollie Judge references watching a favourite war on TV before
+    going to sleep.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: “Watch your favourite war on TV just before you go to sleep,” singing drummer/vocalist Ollie
+      Judge spits on ‘Global Groove’

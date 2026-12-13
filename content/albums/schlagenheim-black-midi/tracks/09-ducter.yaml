@@ -1,0 +1,78 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 9
+title: Ducter
+duration: '6:42'
+apple_music_id: '1463963464'
+claims:
+- id: auto-030
+  type: fact
+  topic: meaning
+  depth: summary
+  body: The closing track "Ducter" is structured around a narrative of a therapy session, with Greep voicing
+    the patient and using extended vocal techniques like Robert Plant-like wails and a Gollum-style chant.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The closing track, "Ducter", is structured around a narrative of a therapy session.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: 'Greep assumes the perspective of the patient, with lyrics including: "He laid out his theories,
+      every one that he got… every quote just eats itself with a different perspective" and "diagnose
+      if you wish, but please first take your hands off your dick".'
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Greep employs extended vocal techniques, alternating between Robert Plant-like wails, Gollum-style
+      chant, and babytalk phrases such as "goo-goo-goos".
+- id: auto-034
+  type: fact
+  topic: background
+  depth: deep
+  body: '"Ducter" was released on 20 June 2019, the day before the album, with an animated music video
+    directed by Anthrox Studio.'
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: On 20 June 2019, black midi released the track "Ducter" accompanied by an animated music
+      video directed by Anthrox Studio.
+- id: auto-077
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: '''Ducter'' is called the most lyrically fascinating track, depicting frontman Geordie Greep''s
+    character in an encounter with a therapist trying to psychoanalyze an unwilling patient.'
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: Closing track “Ducter” is the most lyrically fascinating on the album
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: Greep depicts an encounter with a therapist trying to psychoanalyze an unwilling patient
+- id: auto-078
+  type: interpretation
+  topic: making
+  depth: deep
+  body: '''Ducter'' eventually builds to a crescendo where Greep''s vocals sound halfway between Robert
+    Plant and Gollum as he chants while the band threatens to break apart.'
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: the song eventually devolves into a crescendo where Greep, by now sounding halfway between
+      Robert Plant and Gollum
+- id: auto-084
+  type: fact
+  topic: making
+  depth: deep
+  body: Ducter is described as the more 'radio-friendly' track on the album.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: Near DT MI, their record's only sub three-minute track, or the more "radio-friendly" Ducter
+      seem like potential candidates to be played on the night.

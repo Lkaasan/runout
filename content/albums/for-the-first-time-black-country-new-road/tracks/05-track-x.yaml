@@ -1,0 +1,77 @@
+# 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 5
+title: Track X
+duration: '4:44'
+claims:
+- id: auto-020
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Track X" marks a stylistic departure into a gentle, orchestral atmosphere, built around a reworked
+    guitar riff from ''Sunglasses'', with lyrics recounting fragmented memories of past relationship events.'
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: '"Track X" marks the band''s stylistic departure, trading the band''s usual dissonance for
+      a gentle, orchestral atmosphere, built around a reworked guitar riff adopted from "Sunglasses"'
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Wood's lyrics are often recounting fragmented memories and of past relationship events
+- id: auto-021
+  type: fact
+  topic: reception
+  depth: deep
+  body: '"Track X" has been described as an acid folk ballad and post-minimalist composition, with its
+    restrained structure offering a moment of reprieve and signaling the band''s potential future directions.'
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: has been described as an acid folk ballad and post-minimalist composition by music journalists
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Its restrained structure and absence of a climactic breakdown distinguish it from the rest
+      of the album, offering a moment of reprieve and signaling the band's potential future directions
+- id: auto-064
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Kinney writes that 'Track X' was the first BC,NR track not previously performed live, and its
+    lyric suggests a more romantic figure than the cynical persona heard on 'Athens, France' or 'Sunglasses'.
+  author: Fergal Kinney
+  reviewed: true
+  sources:
+  - ref: music-of-the-month-the-best-albums-and-t
+    stance: supports
+    excerpt: The first track from BC,NR to have not been previously aired live, ‘Track X’ carries much
+      of the pastoral stillness of Penguin Café Orchestra
+  - ref: music-of-the-month-the-best-albums-and-t
+    stance: supports
+    excerpt: Isaac Wood’s lyric suggests a figure far more romantic than the pop culture reference spitting
+      cynic of Athens, France or Sunglasses may have suggested
+- id: auto-092
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Scott notes 'Track X' shows a gentler, more sentimental and introspective side of the band not
+    previously seen.
+  author: Hayley Scott
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: the gentler 'Track X' denotes sentimentality and introspection, a side to the band we haven't
+      previously seen
+- id: auto-097
+  type: fact
+  topic: background
+  depth: deep
+  body: '''Track X'' had never been played in the band''s live sets before touring paused due to the pandemic.'
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: Never having made its way into their live sets prior to the pandemic-induced pause to their
+      touring career

@@ -1,0 +1,67 @@
+sources:
+- id: for-the-first-time-black-country-new-roa
+  kind: database
+  title: For the First Time (Black Country, New Road album)
+  url: https://en.wikipedia.org/wiki/For_the_First_Time_(Black_Country,_New_Road_album)?oldid=1382865990
+  tier: tertiary
+- id: sunglasses-black-country-new-road-song
+  kind: database
+  title: Sunglasses (Black Country, New Road song)
+  url: https://en.wikipedia.org/wiki/Sunglasses_(Black_Country,_New_Road_song)?oldid=1390878207
+  tier: tertiary
+- id: listen-black-country-new-road-athen-s-fr
+  kind: press
+  title: 'Listen: Black Country, New Road – ‘Athen’s, France’'
+  url: https://www.clashmusic.com/news/listen-black-country-new-road-athens-france
+  tier: secondary
+- id: black-country-new-road-sunglasses
+  kind: press
+  title: Black Country, New Road – “Sunglasses”
+  url: https://www.stereogum.com/2052485/black-country-new-road-sunglasses/music/
+  tier: secondary
+- id: the-austin-100-black-country-new-road
+  kind: press
+  title: 'The Austin 100: Black Country, New Road'
+  url: https://www.npr.org/2020/03/17/811179009/the-austin-100-black-country-new-road
+  tier: tertiary
+- id: black-country-new-road-announce-debut-al
+  kind: press
+  title: Black Country, New Road announce debut album 'For The First Time'
+  url: https://www.nme.com/news/music/black-country-new-road-announce-debut-album-for-the-first-time-2802393
+  tier: secondary
+- id: music-of-the-month-the-best-albums-and-t
+  kind: press
+  title: 'Music Of The Month: The Best Albums And Tracks Of January 2021'
+  url: https://thequietus.com/articles/29474-music-of-the-month-the-best-albums-and-tracks-of-january-2021
+  tier: tertiary
+- id: black-country-new-road-remain-ferocious-
+  kind: press
+  title: Black Country, New Road remain ferocious, highly considered, and wildly improvised for their
+    debut
+  url: https://www.thelineofbestfit.com/reviews/albums/black-country-new-road-for-the-first-time-album-review
+  tier: secondary
+- id: black-country-new-road-sax-and-violins-f
+  kind: press
+  title: 'Black Country, New Road: sax and violins from Britain’s most prestigious new band'
+  url: https://www.nme.com/blogs/nme-radar/black-country-new-road-for-the-first-time-interview-2868057
+  tier: secondary
+- id: ninja-tune-welcomes-hotly-tipped-indie-a
+  kind: press
+  title: Ninja Tune welcomes hotly-tipped indie act Black Country, New Road
+  url: https://www.musicweek.com/talent/read/ninja-tune-welcomes-hotly-tipped-indie-act-black-country-new-road/081717
+  tier: tertiary
+- id: black-country-new-road-for-the-first-tim
+  kind: press
+  title: Black Country, New Road – For the first time
+  url: https://www.clashmusic.com/reviews/black-country-new-road-for-the-first-time
+  tier: secondary
+- id: black-country-new-road-for-the-first-tim-2
+  kind: press
+  title: 'Black Country, New Road – ‘For The First Time’ review: an utterly mesmerising debut'
+  url: https://www.nme.com/reviews/album/black-country-new-road-for-the-first-time-review-radar-2871737
+  tier: secondary
+- id: black-country-new-road-for-the-first-tim-3
+  kind: press
+  title: 'Black Country, New Road: For the First Time review – one of the best albums of 2021'
+  url: https://www.theguardian.com/music/2021/feb/07/black-country-new-road-for-the-first-time-review-debut
+  tier: secondary

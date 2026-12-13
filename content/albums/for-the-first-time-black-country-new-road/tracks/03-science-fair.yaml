@@ -1,0 +1,62 @@
+# 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 3
+title: Science Fair
+duration: '6:20'
+claims:
+- id: auto-018
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Science Fair" lyrically describes a student living with his mother who tries to impress a girl
+    he met at a science fair by setting things on fire.'
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Lyrically, it mentions a student living with his mother, who tries to impress a girl he met
+      in a science fair by setting things on fire
+- id: auto-019
+  type: fact
+  topic: meaning
+  depth: deep
+  body: The song climaxes in a frenzied repetition of a line referencing the band's name, encapsulating
+    anxieties about belonging and identity, and the line recurs later in the album.
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The song climaxes in a frenzied repetition of "It's Black Country out there!", a line that
+      recurs later in the album, encapsulating the group's anxieties about belonging and identity
+- id: auto-063
+  type: fact
+  topic: background
+  depth: summary
+  body: The new track 'Science Fair' was released alongside the announcement of the debut album.
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: listen to new track ‘Science Fair’ below
+- id: auto-068
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Science Fair" was released as the first single from the album.'
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: delivers us seamlessly into the first single to be taken from the new record, “Science Fair.”
+- id: auto-075
+  type: fact
+  topic: making
+  depth: summary
+  body: '''Science Fair'' and ''Track X'' are newer album tracks that show a gentler side of the band
+    compared to earlier material, despite having floated around in earlier live forms.'
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Newer material and album highlights 'Science Fair' and 'Track X' – despite some floating
+      around in earlier live forms – show a gentler side to the band.

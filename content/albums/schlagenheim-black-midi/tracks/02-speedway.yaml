@@ -1,0 +1,46 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 2
+title: Speedway
+duration: '3:17'
+apple_music_id: '1463963204'
+claims:
+- id: auto-022
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Speedway" is built on staccato guitar lines and oscillating electronic percussion, drawing comparisons
+    to early Talking Heads and Ought, with Picton''s monotone lead vocals referencing urban neglect.'
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The track is built on staccato guitar lines and oscillating electronic percussion, drawing
+      comparisons to early Talking Heads and Ought.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Picton provides lead vocals in a monotone delivery, with lyrics referencing urban issues
+      and imagery such as "dog shit park" and new cities, juxtaposing civic neglect against future possibilities.
+- id: auto-033
+  type: fact
+  topic: background
+  depth: deep
+  body: '"Speedway" was released 31 January 2019 as a Rough Trade tour-only 12-inch with remixes, rather
+    than through streaming services.'
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: '"Speedway" followed on 31 January 2019 as a Rough Trade release, distributed as a tour-only
+      12-inch with remixes rather than through streaming services.'
+- id: auto-074
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: '''Speedway'' is noted as unusually laid-back compared to the rest of the record, yet still compelling.'
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: “Speedway” is suspiciously laid-back compared to the rest of the record, it’s still compelling

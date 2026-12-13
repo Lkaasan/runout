@@ -1,0 +1,19 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 1
+title: Resolution Square
+duration: 0:40
+apple_music_id: '1544474459'
+claims:
+- id: auto-027
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Murray describes 'Resolution Square' as a formless intro that sounds like something coming into
+    focus.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: ‘Resolution Square’ is a formless intro, the sound of something coming into focus

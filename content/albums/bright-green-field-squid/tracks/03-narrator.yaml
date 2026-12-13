@@ -1,0 +1,114 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 3
+title: Narrator
+duration: '8:28'
+apple_music_id: '1544474461'
+claims:
+- id: auto-007
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Narrator" was released in January 2021 as the album''s lead single, coinciding with the album''s
+    announcement.'
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: In January 2021 the lead single off the album, "Narrator", was released, which corresponded
+      with the album's announcement.
+- id: auto-017
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Narrator" was the first single from Squid''s debut album Bright Green Field, released on January
+    27, 2021 via Warp.'
+  body_long: The eight-minute song features vocals from Martha Skye Murphy and was released alongside
+    an edited version.
+  reviewed: true
+  sources:
+  - ref: narrator-song
+    stance: supports
+    excerpt: It is the first single from their debut album, Bright Green Field.
+  - ref: narrator-song
+    stance: supports
+    excerpt: The song was released on January 27, 2021, under Warp.
+  - ref: narrator-song
+    stance: supports
+    excerpt: Narrator is eight minutes long and was released along with an edited version.
+- id: auto-018
+  type: fact
+  topic: making
+  depth: summary
+  body: The song builds from a calm opening into a chaotic, scream-filled finale.
+  reviewed: true
+  sources:
+  - ref: narrator-song
+    stance: supports
+    excerpt: The song is a buildup, initially beginning calm.
+  - ref: narrator-song
+    stance: supports
+    excerpt: By the end, there is a "scream-ridden finale" with "shrieking instrumentals".
+- id: auto-029
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Murray calls 'Narrator' sprightly, angular and catchy, epitomising the band's group approach and
+    ability to subvert pop conventions.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: The rather more sprightly, angular, and downright catchy ‘Narrator’ comes next, a song that
+      epitomises their all-in group approach
+- id: auto-042
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Narrator", the album''s first single, pairs vocalist/drummer Ollie Judge with guest vocalist
+    Martha Skye Murphy.'
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: finds the brashness of vocalist/drummer Ollie Judge challenged in sonance by the deft softness
+      of guest vocalist Martha Skye Murphy
+- id: auto-043
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: The contrast between Judge's bold vocals and Murphy's unassuming ones is read as a self-aware
+    highlighting of imbalances of life.
+  author: Line of Best Fit
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: While Judge is bold and dominant Murphy's vocals are demure and unassuming, having to fight
+      to be heard
+- id: auto-060
+  type: interpretation
+  topic: making
+  depth: deep
+  body: The reviewer says 'Narrator' moves from a verse with criss-crossing guitar lines reminiscent of
+    early Foals through dark, dangerous weirdness into a slow-building cacophony ending in chaos.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: travelling from a verse filled with criss-crossing guitar lines reminiscent of early Foals
+      through a mid-section of dark and dangerous weirdness, before emerging out the other side into a
+      slow-building cacophony that ends in utter chaos
+- id: auto-069
+  type: fact
+  topic: making
+  depth: deep
+  body: '"Narrator" features guest vocalist Martha Skye Murphy, who enters around the song''s midpoint.'
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-album-review-pi
+    stance: supports
+    excerpt: At the song’s midpoint, guest vocalist Martha Skye Murphy slowly creeps in, lingering around
+      the edges

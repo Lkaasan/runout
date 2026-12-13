@@ -1,0 +1,81 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 7
+title: Bmbmbm
+duration: '4:56'
+apple_music_id: '1463963460'
+claims:
+- id: auto-027
+  type: fact
+  topic: making
+  depth: summary
+  body: '"bmbmbm", the band''s debut single, is built on a repetitive one-note bass riff over a no-wave-influenced
+    stomp rhythm with jagged, industrial textures.'
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: '"bmbmbm", the band''s debut single, is built on a repetitive, one-note bass riff over a
+      no-wave influenced stomp rhythm.'
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The track is characterized by jagged, industrial textures and propulsive percussion.
+- id: auto-028
+  type: trivia
+  topic: making
+  depth: deep
+  body: The album version of "bmbmbm" uses a warped vocal sample of a wailing woman, replacing an earlier
+    sample from Big Brother contestant Nikki Grahame.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: A warped vocal sample of a wailing woman appears in the album version, replacing an earlier
+      sample from Big Brother contestant Nikki Grahame.
+- id: auto-032
+  type: fact
+  topic: background
+  depth: deep
+  body: '"bmbmbm" was released on 30 May 2018 through Speedy Wunderground as the band''s first official
+    release, on a small run of vinyl.'
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: '"bmbmbm", released on 30 May 2018 through Speedy Wunderground, was the band''s first official
+      release, issued on a small run of vinyl and shared online.'
+- id: auto-049
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: The reviewer notes black midi have been closing their much-lauded live shows with "bmbmbm."
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: because they’ve been closing their much-lauded live shows with it
+- id: auto-058
+  type: trivia
+  topic: background
+  depth: deep
+  body: The band have performed live backing Damo Suzuki, the former Can vocalist whose era the song Bmbmbm
+    evokes.
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-review-the-weird
+    stance: supports
+    excerpt: indeed, the band have backed him in concert
+- id: auto-092
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: NME calls 'bmbmbm' a standout track that gathers momentum at an incredible pace, with danger lingering
+    around it.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: Stand out track ‘bmbmbm’, for example, gathers momentum at an incredible pace, with danger
+      lingering around it

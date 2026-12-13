@@ -1,0 +1,865 @@
+# black midi, Schlagenheim. Skeleton from https://music.apple.com/us/album/schlagenheim/1463962813
+# Skeleton only: no claims yet. Run `app.research collect/extract` to propose some.
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+slug: schlagenheim-black-midi
+title: Schlagenheim
+artist:
+  name: black midi
+  apple_music_id: '1265994913'
+release_date: '2019-06-21'
+apple_music_id: '1463962813'
+artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/14/eb/7414eb0c-80d0-d30e-4f4f-4a7462ccafda/191402007350.png/600x600bb.jpg
+label: {name: Rough Trade, claim: auto-001}
+credits:
+- {person: Dan Carey, role: producer}
+claims:
+- id: auto-001
+  type: fact
+  topic: background
+  depth: summary
+  body: Schlagenheim is black midi's debut studio album, released 21 June 2019 through Rough Trade Records
+    and produced by Dan Carey.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Schlagenheim is the debut studio album by the English experimental rock band Black Midi,
+      released on 21 June 2019 through Rough Trade Records.
+- id: auto-002
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was recorded over five days at Speedy Wunderground studio in November 2018, developed
+    from extended jam sessions refined into structured compositions.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Produced by Dan Carey, the album was recorded over five days at Speedy Wunderground studio
+      in November 2018, and developed from extended jam sessions refined into structured compositions.
+- id: auto-003
+  type: fact
+  topic: making
+  depth: deep
+  body: It is the band's only studio album to feature founding guitarist Matt Kwasniewski-Kelvin, who
+    left the band in 2020.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: It is the band's only studio album to feature founding guitarist Matt Kwasniewski-Kelvin,
+      who departed from the band in 2020.
+- id: auto-004
+  type: fact
+  topic: reception
+  depth: summary
+  body: Schlagenheim received widespread critical acclaim and was shortlisted for the 2019 Mercury Prize,
+    appearing on multiple year-end best-of lists.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Upon release, Schlagenheim received widespread critical acclaim, with reviewers praising
+      the band's technical proficiency, inventive songwriting, and unpredictability.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: It was shortlisted for the 2019 Mercury Prize and appeared on multiple publications' year-end
+      lists of the best albums of 2019.
+- id: auto-005
+  type: fact
+  topic: background
+  depth: summary
+  body: Black midi was formed in London in 2017 by Geordie Greep, Matt Kwasniewski-Kelvin, Cameron Picton,
+    and Morgan Simpson, all of whom met at the BRIT School.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Black Midi was formed in London in 2017 by Geordie Greep (vocals, guitar), Matt Kwasniewski-Kelvin
+      (vocals, guitar), Cameron Picton (vocals, bass), and Morgan Simpson (drums).
+  - ref: schlagenheim
+    stance: supports
+    excerpt: All four members met while studying at the BRIT School for Performing Arts and Technology
+      in Croydon, a school known for producing commercially successful artists such as Adele, Amy Winehouse,
+      and Jessie J.
+- id: auto-006
+  type: trivia
+  topic: background
+  depth: deep
+  body: Bassist Cameron Picton was the final member to join the band, becoming part of the group on the
+    morning of their first live performance.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Picton was the final addition, joining the band on the morning of their first live performance.
+- id: auto-007
+  type: fact
+  topic: background
+  depth: deep
+  body: The band's name comes from the internet music style black MIDI, which Geordie Greep chose because
+    he liked its visual quality rather than its musical association.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The name of the band itself is taken from the niche internet music style known as black MIDI,
+      which involves creating dense compositions consisting a large number of MIDI notes.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Greep selected the name after encountering it online, later noting that he was drawn to its
+      visual quality rather than its musical association.
+- id: auto-008
+  type: fact
+  topic: background
+  depth: deep
+  body: The band's early reputation grew through live performances at the Windmill venue in Brixton, the
+    only venue that responded when Greep contacted several, and a viral KEXP performance video from Reykjavik.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The band first gained attention through live performances in London, particularly at the
+      Windmill venue in Brixton, which was the only location to respond after Greep contacted several
+      others.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: A video of their January 2018 performance for KEXP-FM in Reykjavík, Iceland was uploaded
+      online and became a catalyst for broader attention, generating significant interest despite the
+      band having released only a limited number of tracks at the time.
+- id: auto-009
+  type: fact
+  topic: background
+  depth: deep
+  body: The band Shame, also associated with the Windmill venue, described Black Midi as the "best band
+    in London", boosting their reputation.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Their reputation was further enhanced when the band Shame, also associated with the venue,
+      described Black Midi as the "best band in London".
+- id: auto-010
+  type: fact
+  topic: background
+  depth: deep
+  body: The band signed to Rough Trade Records in January 2019, and their air of mystery grew from a deliberate
+    lack of online presence and limited press engagement.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The group subsequently signed to Rough Trade Records in January 2019.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Their reputation was bolstered by a deliberate lack of online presence and limited press
+      engagement, which led to the perception of the group as enigmatic.
+- id: auto-011
+  type: fact
+  topic: making
+  depth: summary
+  body: Producer Dan Carey, previously known for work with Kae Tempest, Bat for Lashes and Bloc Party,
+    began planning to record the band after seeing them at the opening night of their Windmill residency.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Schlagenheim was produced by Dan Carey, who had previously worked with artists and bands
+      including Kae Tempest, Bat for Lashes and Bloc Party.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Carey first saw the band perform during the opening night of their Windmill residency and
+      expressed interest in recording them soon afterward.
+- id: auto-012
+  type: fact
+  topic: making
+  depth: deep
+  body: Eight of the nine tracks on the album were completed during the five-day recording sessions, which
+    grew out of extended jam sessions from which riffs were extracted and refined.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: It took place over a five-day period, during which eight of the nine tracks were completed.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The songs were developed from extended jam sessions, often lasting several hours, from which
+      individual riffs or motifs were extracted and refined into full songs.
+- id: auto-013
+  type: fact
+  topic: making
+  depth: deep
+  body: Although early coverage stressed improvisation, the band clarified the album was carefully assembled
+    from session material rather than recorded spontaneously.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Although early coverage of the group emphasized improvisation, the band clarified that the
+      album was carefully assembled from material generated during these sessions rather than recorded
+      spontaneously.
+- id: auto-014
+  type: fact
+  topic: making
+  depth: summary
+  body: Carey expanded the album's sound with piano, accordion, synthesisers, and drum machines to create
+    textures impossible to reproduce live.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Carey deliberately expanded the album's sonic palette with additional instruments and production
+      techniques intended to create textures that could not be replicated in live performance, including
+      piano, accordion, synthesisers, and drum machines.
+- id: auto-015
+  type: interpretation
+  topic: making
+  depth: deep
+  body: Joe Goggins of Loud and Quiet described Carey's approach as a "no-nonsense" production style that
+    encouraged experimentation while keeping clarity, resulting in a dry, dynamic sound.
+  author: Joe Goggins
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: He employed a "no-nonsense" production style, according to Joe Goggins of Loud and Quiet,
+      encouraging experimentation while retaining clarity, with the final sound characterized as dry,
+      dynamic, and alternately chaotic and restrained.
+- id: auto-016
+  type: fact
+  topic: meaning
+  depth: summary
+  body: The title Schlagenheim is a non-word invented by the band, interpreted as a German-sounding expression
+    meaning "hit home" tied to a fictional setting created by Greep where several songs are set.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The title Schlagenheim is stated to be a non-word invented by the band.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: It has been interpreted as a German expression meaning "hit home", derived from a fictional
+      setting created by Greep, with several songs described as taking place in this imagined world.
+- id: auto-017
+  type: trivia
+  topic: background
+  depth: deep
+  body: Before settling on the title Schlagenheim, Greep wanted to call the album Hellfire, a name later
+    used for the band's third studio album.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Before settling on the title, Greep wanted to call the album Hellfire, which ultimately became
+      the name of their third studio album.
+- id: auto-018
+  type: fact
+  topic: making
+  depth: summary
+  body: Schlagenheim is categorised as math rock, experimental rock, and noise rock, drawing on influences
+    like post-punk, krautrock, avant-garde jazz, and screamo, across nine tracks totaling 43 minutes.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Schlagenheim is a math rock, experimental rock, and noise rock record with additional elements
+      and influences including post-punk, progressive rock, post-rock, speed metal, avant-garde jazz,
+      no wave, krautrock, and screamo.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The album consists of nine tracks with a total running time of 43 minutes.
+- id: auto-019
+  type: fact
+  topic: meaning
+  depth: summary
+  body: The lyrics are largely abstract, surreal and esoteric, with Greep often writing fictional narratives
+    set in the imagined world of Schlagenheim rather than personal accounts.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The lyrics on Schlagenheim are generally abstract, surreal, or esoteric, with many songs
+      set within a fictional world also named Schlagenheim.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Greep often writes fictional narratives rather than personal accounts.
+- id: auto-020
+  type: fact
+  topic: making
+  depth: deep
+  body: Greep's vocal delivery, ranging from whispers to yelps and shouts, has been described as unconventional
+    and divisive, drawing comparisons to Mark E. Smith of the Fall and Les Claypool of Primus.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: his vocal delivery ranges from spoken passages and whispered narration to yelps, snarls,
+      and shouts, and has been described as unconventional and divisive, drawing occasional comparisons
+      to Mark E. Smith of the Fall and Les Claypool of Primus.
+- id: auto-031
+  type: fact
+  topic: making
+  depth: deep
+  body: The album's cover art was designed by visual artist David Rudnick.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Its cover art was designed by visual artist David Rudnick.
+- id: auto-035
+  type: fact
+  topic: background
+  depth: deep
+  body: The album was announced on 14 May 2019 at a last-minute London show with tickets distributed via
+    private email link, and its track listing was withheld until release day to preserve secrecy.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The album's announcement was made on 14 May 2019 at a last-minute show in north-east London,
+      tickets for which were distributed through a private email link, with the single "Talking Heads"
+      released on 17 May 2019.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: In keeping with the group's preference for secrecy, the track listing of Schlagenheim was
+      withheld until the release date, with Rough Trade requesting that advance recipients not reveal
+      it publicly.
+- id: auto-036
+  type: fact
+  topic: reception
+  depth: summary
+  body: The album's release was supported by extensive touring across the UK, Europe, North America and
+    Japan, including shows at SXSW and the Pitchfork Music Festival.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The release was accompanied by extensive touring across the United Kingdom, Europe, North
+      America, and Japan.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Their itinerary also included performances at South by Southwest in Austin, Texas, in March
+      2019, and at the Pitchfork Music Festival held on 21 July in Chicago.
+- id: auto-037
+  type: trivia
+  topic: legacy
+  depth: deep
+  body: In September 2019 the band released individual instrument tracks for all nine songs on their website
+    for fans to remix, stipulating they could not be sold or used commercially.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: In September 2019, black midi released the individual instrument tracks for all nine songs
+      on their website, inviting fans to create remixes, though stipulating that they could not be sold
+      or used commercially.
+- id: auto-038
+  type: fact
+  topic: reception
+  depth: summary
+  body: Schlagenheim received a Metacritic score of 82/100 indicating "universal acclaim" and 7.8/10 on
+    AnyDecentMusic?.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: At Metacritic, which assigns a weighted average rating out of 100 to reviews from mainstream
+      critics, Schlagenheim received a rating of 82 out of 100 based on twenty critic reviews, indicating
+      "universal acclaim".
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Similarly, on AnyDecentMusic?, it received a rating of 7.8 out of 10, based on twenty three
+      reviews.
+- id: auto-039
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Jeremy D. Larson of Pitchfork gave the album a "Best New Music" distinction, calling it "twitchy,
+    hair-raising, always on the move" and praising its ability to "screw in deep and rewire the synapses".
+  author: Jeremy D. Larson
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Jeremy D. Larson of Pitchfork awarded Schlagenheim a "Best New Music" distinction, describing
+      it as "twitchy, hair-raising, always on the move", and praising the band's ability to create music
+      that "screws in deep and rewires the synapses".
+- id: auto-040
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Steven Edelstone of Paste called Greep and Kwasniewski-Kelvin "two of our most inventive contemporary
+    guitarists" and compared the album favorably to Trout Mask Replica, calling it a masterpiece.
+  author: Steven Edelstone
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: In a positive review for Paste, Steven Edelstone described Greep and Kwasniewski-Kelvin as
+      "two of our most inventive contemporary guitarists" and noted that one of the album's few shortcomings
+      was its limited emphasis on Morgan Simpson's drumming.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: He praised Schlagenheim for its unpredictability and compared it to Trout Mask Replica, concluding
+      that it was "one of the best albums [he had] ever heard" and "a masterpiece".
+- id: auto-041
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Joshua Copperman of PopMatters argued the band's talent "exceeds the hype" but that they often
+    seemed emotionally shallow, calling the album both the most promising and most exasperating release
+    of 2019.
+  author: Joshua Copperman
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Joshua Copperman of PopMatters argued that while Black Midi's talent "exceeds the hype",
+      the band often came across as emotionally shallow.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Citing "Of Schlagenheim" as an example of ideas that undermined one another, he described
+      the album as both the most promising and most exasperating release of 2019.
+- id: auto-042
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Alexis Petridis of The Guardian praised the band's hypnotic, shifting grooves but criticized their
+    "po-faced seriousness", calling the album an "imperfect, intriguing debut".
+  author: Alexis Petridis
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: In a mixed review for The Guardian, Alexis Petridis highlighted the band's technical skill,
+      noting their ability to create grooves that were "hypnotically repetitious while constantly shifting
+      and changing."
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Petridis concluded that Schlagenheim was "an imperfect, intriguing debut" that, despite its
+      flaws, suggested the band would be worth following.
+- id: auto-043
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Paul Glynn of the BBC said the album had been described by critics as everything from thrilling
+    to frustrating.
+  author: Paul Glynn
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Paul Glynn of the BBC claimed that the album "has been described by critics as everything
+      from thrilling to frustrating."
+- id: auto-044
+  type: fact
+  topic: reception
+  depth: deep
+  body: Simpson's drumming was singled out as especially good by multiple outlets including Paste, Pitchfork,
+    and The Quietus.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Schlagenheim was praised for the technical proficiency of the musicianship, with Paste, Pitchfork,
+      and The Quietus singling out Simpson's drumming as especially good.
+- id: auto-045
+  type: fact
+  topic: background
+  depth: summary
+  body: Before the album was announced, a KEXP video of black midi performing songs that would appear
+    on Schlagenheim spread widely among music nerds online.
+  body_long: The 26-minute KEXP session, filmed in an Icelandic hostel, circulated like samizdat among
+    fans of prog, no wave, and post-punk before the record itself was announced.
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: In January, KEXP uploaded a 26-minute video of four British kids positioned in a homey Icelandic
+      hostel
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: Before black midi had even announced their album, the video was passed around like samizdat
+      by people who watch drum tutorials online
+- id: auto-046
+  type: trivia
+  topic: making
+  depth: deep
+  body: In the KEXP video, guitarist Matt Kwasniewski-Kelvin held his phone up to his guitar pickups to
+    play a recording of a woman ranting.
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: we see guitarist Matt Kwasniewski-Kelvin put his cell phone up to his guitar pickups and
+      play a recording of a woman ranting ad nauseam
+- id: auto-052
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: The reviewer says black midi swim against the current of modern verse-chorus indie music, instead
+    embracing exclusion, referentiality and insularity reminiscent of underground scenes in the '80s and
+    '90s.
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: Schlagenheim offers prime counter-programming for our current rich, harmonic, verse-chorus-verse
+      era of indie music
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: 'All the indie rock tropes of old are summoned: exclusion, referentiality, insularity, recalling
+      a time in the ’80s and ’90s when the underground just covered each other all the time'
+- id: auto-053
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: The critic suggests black midi's refusal to court mainstream appeal reads as a stand against the
+    computable nature of pop in the streaming age, though it might simply be youthful indifference to
+    stakes.
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: It’s ego and oddity reclassified as a human stand against the computable nature of pop in
+      the streaming age—prog as proof of life
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: Or maybe they’re just young and operating without any stakes
+- id: auto-054
+  type: interpretation
+  topic: making
+  depth: summary
+  body: The reviewer credits drummer Morgan Simpson's playing as the anchor that elevates the band's chaotic
+    improvisational songs into a cohesive new musical language.
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: At all times, their fellowship of chaos is moored to Simpson’s drumming—shadowy, melodic,
+      crucial to the success of every moment on the album
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: It is Simpson who elevates these songs from heady improv experiments to a new, exciting language
+      of music
+- id: auto-055
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The review describes Schlagenheim as a restless, nerve-wracking high-wire act from a band that
+    teeters on brilliance but could fall apart at any moment.
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: Schlagenheim is the first act of a band that teeters on brilliance—a restless, nerve-wracking
+      high wire act that could easily fall off at any moment
+- id: auto-056
+  type: fact
+  topic: background
+  depth: summary
+  body: Black midi are graduates of the Brit School, a Croydon performing arts institution usually associated
+    with pop-facing vocalists like Adele and Jessie J.
+  body_long: The review notes the band's swift rise defies expectations of what the Brit School typically
+    produces, since the school's reputation leans toward earnest pop vocalists rather than experimental
+    rock acts.
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-review-the-weird
+    stance: supports
+    excerpt: Croydon performing arts institution the Brit School has long been a major pop bugbear
+  - ref: black-midi-schlagenheim-review-the-weird
+    stance: supports
+    excerpt: 'the swift rise of Black Midi puts paid to that idea: Brit-schooled they may be, but pop-facing
+      they are not'
+- id: auto-057
+  type: fact
+  topic: making
+  depth: deep
+  body: In interviews the band have discussed their love of 20th century classical composers such as Bartók
+    and Alfred Schnittke.
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-review-the-weird
+    stance: supports
+    excerpt: the quartet have discussed their love of 20th century classical music from Bartók to Alfred
+      Schnittke
+- id: auto-059
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: Dolan calls Schlagenheim an excellent debut that creates a unique, cathartic brand of experimental
+    punishment, drawing on influences from King Crimson to Death Grips.
+  author: Jon Dolan
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: With nods to King Crimson, Talking Heads, Death Grips, and many others, London's Black Midi
+      creates a unique brand of cathartic punishment on their excellent debut.
+- id: auto-060
+  type: fact
+  topic: background
+  depth: deep
+  body: The band members are barely college age and met at the same prestigious performing arts school
+    that produced Adele and Amy Winehouse.
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: The band's barely college age (they met at the same prestigious performing arts school that
+      produced Adele and Amy Winehouse)
+- id: auto-061
+  type: fact
+  topic: reception
+  depth: deep
+  body: The band had generated a lot of UK hype despite how odd their music is, according to the review.
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: not to mention a lot of UK hype for a band this odd
+- id: auto-062
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Dolan says the album is not an easy listen, particularly due to singer Geordie Greep's athletically
+    hectoring vocals.
+  body_long: He compares Greep's style to Les Claypool and Jello Biafra, describing him as a soapbox ranter
+    you can't help but listen to.
+  author: Jon Dolan
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: Schlagenheim isn't an easy listen — especially singer Geordie Greep's athletically hectoring
+      vocals
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: which can suggest Les Claypool of Primus or the Dead Kennedys' Jello Biafra as the sort of
+      speaking-in-tongues street corner soapbox ranter
+- id: auto-065
+  type: interpretation
+  topic: making
+  depth: summary
+  body: Dolan notes most songs on the album run under five minutes and none feel indulgent despite the
+    dense arrangements.
+  author: Jon Dolan
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: most songs clock in at under five minutes, and even the longer ones seem to go by in a blip
+- id: auto-067
+  type: fact
+  topic: reception
+  depth: summary
+  body: Schlagenheim debuted on the UK Official Albums Chart at number 43.
+  reviewed: true
+  sources:
+  - ref: official-albums-chart-on-28-6-2019
+    stance: supports
+    excerpt: 'NewSCHLAGENHEIMBLACK MIDI LW: New Peak: 43, Weeks: 1'
+- id: auto-068
+  type: fact
+  topic: background
+  depth: summary
+  body: Black midi had barely formed as a band before going to the studio with producer Dan Carey, who
+    liked an early song of theirs.
+  body_long: The band had yet to release a full-length album and had barely formed before a trip to the
+    studio with producer Dan Carey, who liked the 'boom boom boom' song they did.
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: they had yet to release a full-length album and had barely formed before a trip to the studio
+      with producer Dan Carey
+- id: auto-069
+  type: fact
+  topic: background
+  depth: summary
+  body: Black midi is composed of former BRIT School attendees who signed to Rough Trade and quickly became
+    an in-demand, hyped band.
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: They are a band of talented BRIT School attendees that, much like Black MIDI itself, found
+      themselves with a niche but devoted audience
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: One Rough Trade signing later, the band is seemingly ubiquitous and with glowing profiles
+- id: auto-071
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: A critic argues the album's central flaw is that it is a series of impressive moments without
+    an emotional core, favoring chaotic ideas over vulnerability.
+  body_long: The review states the balance between vulnerability and chaos defines the better indie music
+    of the decade, and that black midi refuses to hit that balance.
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: it’s a series of devastatingly cool moments without any emotional core to ground it
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: The balance between vulnerability and chaos defines the better indie music of the decade
+- id: auto-079
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The review concludes Schlagenheim is technically proficient but emotionally shallow, calling it
+    both the most promising and exasperating record of 2019.
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: Technically proficient but emotionally shallow, Schlagenheim too often feels like feeding
+      all mathcore and post-punk into a neural network
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: their restlessness results in both the most promising and exasperating record of 2019
+- id: auto-080
+  type: fact
+  topic: making
+  depth: summary
+  body: Schlagenheim's songs grew out of lengthy improvised jam sessions before being shaped into the
+    album's tracks.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: The 43-minute LP is made up of tracks born out of similarly lengthy impromptu jam sessions,
+      where they would ride the waves of repetition until they could see something resembling the musical
+      shore.
+- id: auto-081
+  type: fact
+  topic: reception
+  depth: summary
+  body: Schlagenheim was nominated for the 2019 Mercury Prize and was described by critics as divisive.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: their Mercury-nominated and divisive debut album Schlagenheim
+- id: auto-082
+  type: trivia
+  topic: reception
+  depth: deep
+  body: Ahead of the album's release, 6 Music DJ Steve Lamacq let the band fill ten minutes of airtime
+    with whatever they wanted before the drivetime news.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: So for Black Midi to be given carte blanche to "fill 10 minutes with whatever they fancy"
+      ahead of the drivetime news felt like a strangely watershed moment.
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: The experimental young guitar slingers were afforded the luxury by 6 Music DJ Steve Lamacq
+      in June, around the release of their Mercury-nominated and divisive debut album Schlagenheim.
+- id: auto-086
+  type: fact
+  topic: background
+  depth: summary
+  body: Frontman Geordie Greep cites Marvin Gaye and Frank Zappa as his two main musical influences.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: The 19-year-old cites Marvin Gaye and Frank Zappa as his two main musical influences
+- id: auto-087
+  type: fact
+  topic: background
+  depth: summary
+  body: The band met at the Brit School, and their sound recalls classic Krautrock acts like Neu! and
+    Can at their most motorik.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: but the band, who met at The Brit School, call to mind classic Krautrock from the likes of
+      Neu! and Can when they are at their motorik best.
+- id: auto-088
+  type: fact
+  topic: reception
+  depth: summary
+  body: Schlagenheim was shortlisted for the 2019 Mercury Prize, which honors the best British album of
+    the year.
+  reviewed: true
+  sources:
+  - ref: mercury-prize-2019-shortlist-the-1975-sl
+    stance: supports
+    excerpt: Nominees include The 1975 (A Brief Inquiry Into Online Relationships), slowthai (Nothing
+      Great About Britain), Black Midi (Schlagenheim)
+  - ref: mercury-prize-2019-shortlist-the-1975-sl
+    stance: supports
+    excerpt: The award honors the best British album of the last 12 months, as chosen by a panel of British
+      music critics and industry professionals
+- id: auto-089
+  type: fact
+  topic: background
+  depth: summary
+  body: Black Midi, a London four-piece, signed to Rough Trade Records and skipped the usual press-interview
+    cycle while releasing Schlagenheim.
+  body_long: The band consists of Georgie Greep, Matt Kwasneiwski-Kelvin, Cameron Picton and Morgan Simpson,
+    and built momentum through excitable early live performances.
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: They signed to Rough Trade Records, ditched the usual press-interview cycle and will formally
+      reveal the tracklist of the album on release date.
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: the London four-piece have soared since early live performances gathered excitable momentum
+      last year
+- id: auto-090
+  type: interpretation
+  topic: making
+  depth: summary
+  body: NME says Schlagenheim blends doodling pianos, accordions, reversed guitar riffs, synthesisers
+    and drum machines into a genre-blurring, unpredictable record.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: Incorporating doodling pianos, accordions, reversed guitar riffs, synthesisers, and drum
+      machines, ‘Schlagenheim’ blurs boundaries
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: Schlagenheim is elusive, unpredictable and all the better for it.
+- id: auto-095
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: Robin Murray called Schlagenheim a vital, stunning, puzzling album that demands to be heard, ranking
+    it fifth on Clash's albums of the year list.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: clash-albums-of-the-year-2019
+    stance: supports
+    excerpt: ‘Schlagenheim’ is a vital, stunning, puzzling album, one that demands to be heard.
+- id: auto-096
+  type: interpretation
+  topic: making
+  depth: summary
+  body: Murray described black midi as an intensely improvisatory and technically skilled live act that
+    blends post-punk, speed metal and avant jazz into molten metallic sound.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: clash-albums-of-the-year-2019
+    stance: supports
+    excerpt: their intensely improvisatory approach and supreme technical musicianship allows them to
+      meld together post-punk, speed metal, avant jazz, and more
