@@ -1,0 +1,122 @@
+# 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 2
+title: Athens, France
+duration: '6:22'
+claims:
+- id: auto-005
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Athens, France" was released as the band''s debut single in January 2019 through Speedy Wunderground.'
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Black Country, New Road released their debut single, "Athens, France" in January 2019 through
+      Speedy Wunderground
+- id: auto-009
+  type: fact
+  topic: making
+  depth: deep
+  body: The re-recorded version of 'Athens, France' features changed lyrics that removed sexually explicit
+    content, along with a warmer, more harmonious outro.
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The re-recorded version of "Athens, France" features changed lyrics, notably removing some
+      sexually explicit content, and includes a warmer, more harmonious outro
+- id: auto-017
+  type: fact
+  topic: meaning
+  depth: deep
+  body: The album version of 'Athens, France' combines post-punk and post-hardcore influences with sweeping
+    strings and a jazz-inflected coda, reflecting the band's evolving perspective on fame, regret and
+    identity.
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The album version features a more cohesive arrangement, combining post-punk and post-hardcore
+      influences with sweeping strings and a jazz-inflected coda
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The reworking underscores the band's evolving perspective on themes of fame, regret, and
+      identity
+- id: auto-037
+  type: fact
+  topic: making
+  depth: deep
+  body: The band's debut single "Athens, France" was recorded with producer Dan Carey and released on
+    18 January 2019 through Speedy Wunderground.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Six of its former members reassembled, later recording their debut single, "Athen's, France",
+      with producer Dan Carey; the track was released on 18 January 2019 through his label Speedy Wunderground.
+- id: auto-055
+  type: fact
+  topic: making
+  depth: summary
+  body: Producer Dan Carey saw the band playing a support slot in London and brought them to his Streatham
+    studio to record new material for the Speedy Wunderground singles series, resulting in 'Athens, France'.
+  reviewed: true
+  sources:
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: producer Dan Carey caught them playing a support slot elsewhere in the capital.
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: Bewitched, he immediately got them to travel to his Streatham studio, to work on fresh material
+      for the ongoing Speedy Wunderground singles series.
+- id: auto-056
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Pierre Hall said Isaac's lyrics on the track had a cut-up style blending The Fall and William
+    Burroughs, tumbling out of him while remaining clever and acerbic.
+  author: Pierre Hall
+  reviewed: true
+  sources:
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: lyrically, Isaac had this whole The Fall meets (William) Burroughs cut-ups thing going on,
+      the lyrics seemed to tumble out of him – but they were clever and acerbic in equal measure.
+- id: auto-066
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Athens, France" was re-recorded for the album to fit tonally with the rest of the record and
+    to reflect how the song had grown after a year of heavy touring.'
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: re-recorded to fit tonally with the rest of the album and to reflect how the song had grown
+      after a year of heavy touring
+- id: auto-067
+  type: fact
+  topic: meaning
+  depth: deep
+  body: On the album version of "Athens, France", Wood's lyrics turn more inward, removing explicit sexual
+    references from earlier versions of the song.
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Lyrically Wood turns the focus inwards, removing explicit sexual references and replacing
+      them with lines like
+- id: auto-096
+  type: fact
+  topic: making
+  depth: summary
+  body: '''Athens, France'' and ''Sunglasses'' were both previously released songs that were reworked
+    and given tighter structures and more adventurous arrangements for the album.'
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: this has been released before, but both have been reworked and beefed up, the structures
+      a little tighter, the arrangements a little more adventurous

@@ -1,0 +1,54 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 7
+title: '2010'
+duration: '4:28'
+apple_music_id: '1544474465'
+claims:
+- id: auto-032
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Murray says the vivacity of '2010' gives way to some gnarly metal scenes.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: a vivacity which in turn gives way to some gnarly metal scenes
+- id: auto-046
+  type: fact
+  topic: background
+  depth: deep
+  body: '"2010" was also set to feature on a Live-to-Vinyl EP recorded for Record Store Day.'
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: which will also feature on a very special Live-to-Vinyl EP recorded for Record Store Day
+- id: auto-047
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: '"2010" uses doubled vocals and multi-rhythmic, percussion-led melodies to depict a disturbing
+    duality between mundane lyrics and dramatic, cacophonous instrumentation.'
+  author: Line of Best Fit
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: takes on a doubling of vocals and multi-rhythmic percussion-led melodies to depict a disturbing
+      duality between the monotonous mundanity of the lyrics and dramatic cacophony of the instruments
+- id: auto-061
+  type: interpretation
+  topic: making
+  depth: deep
+  body: The reviewer notes that '2010' shifts abruptly between sung-spoken, psychedelic passages and scything
+    noise rock within seconds.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: ‘2010’ sees them turn on a sixpence from sung-spoken lyrics and twinkly psychedelica, to
+      scything noise rock and back again within a matter of seconds

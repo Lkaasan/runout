@@ -24,6 +24,10 @@ from app.services.seed_loader import load_album
 
 
 def main(argv: list[str] | None = None) -> int:
+    # A Windows console cannot show every character a page title may hold; do not crash over one.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")
     parser = argparse.ArgumentParser(prog="python -m app.research")
     sub = parser.add_subparsers(dest="command", required=True)
 

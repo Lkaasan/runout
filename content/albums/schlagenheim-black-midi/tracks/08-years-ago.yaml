@@ -1,0 +1,74 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 8
+title: Years Ago
+duration: '2:34'
+apple_music_id: '1463963462'
+claims:
+- id: auto-029
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Years Ago" is a brief, densely layered track with rapid rhythmic shifts, motorik grooves, and
+    polyrhythmic piano lines, featuring Kwasniewski-Kelvin''s vocal splutters.'
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: '"Years Ago" is a brief, densely layered track featuring rapid rhythmic shifts, motorik grooves,
+      and sudden bursts of noise.'
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Guitar and percussion interact with polyrhythmic piano lines, while Kwasniewski-Kelvin's
+      vocal splutters punctuate the composition.
+- id: auto-051
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: '"Years Ago" is described as a short burst of gibberish-sounding music that makes the listener
+    question whether the band knows everything or nothing about songwriting.'
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: The thrill of listening to a short burst of gibberish-core on a song like “Years Ago” makes
+      you wonder if they know literally everything or literally nothing about how songs work
+- id: auto-064
+  type: interpretation
+  topic: making
+  depth: deep
+  body: Dolan says 'Years Ago' opens like a Brian Eno/Harold Budd ambient piece before turning into something
+    resembling David Yow guesting on a hyperactive Slint outtake.
+  author: Jon Dolan
+  reviewed: true
+  sources:
+  - ref: black-midi-create-cathartic-experimental
+    stance: supports
+    excerpt: '"Years Ago" opens with a burbling android undergroove out of a Brian Eno/Harold Budd ambient
+      composition, then becomes something more like the Jesus Lizard''s David Yow doing guest vocals on
+      a hyperactive Slint outtake'
+- id: auto-072
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: '''Years Ago'' is said to ruin a beautiful polyrhythmic piano riff with excessive screaming.'
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: which ruins a beautiful polyrhythmic piano riff with more screaming antics
+- id: auto-093
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: NME describes 'Years Ago' as a short, trimmed burst of creativity and noise, featuring hard-hitting
+    cymbals and rough, fast guitar riffs.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: '‘Years Ago’ and ‘near DT, MI’ are short, trimmed bursts of creativity and noise: hard-hitting
+      cymbals, rough and fast guitar riffs, slippery grooves'

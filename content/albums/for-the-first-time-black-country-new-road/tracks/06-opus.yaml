@@ -1,0 +1,47 @@
+# 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 6
+title: Opus
+duration: '8:01'
+claims:
+- id: auto-022
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Opus" closes the album by reprising motifs from ''Instrumental'', expanding them into an eight-minute
+    composition with apocalyptic vocals and a line interpreted as a metaphorical declaration of creative
+    destruction.'
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The album ends with "Opus", reprising many of the motifs introduced in "Instrumental", but
+      expands them into an eight-minute composition with dramatic scope
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: culminating in the line "What we built must fall to the rising flames", which has been interpreted
+      as a metaphorical declaration of creative destruction
+- id: auto-070
+  type: fact
+  topic: making
+  depth: summary
+  body: The eight-minute "Opus" closes the album, mirroring how "Instrumental" opens it.
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Just like “Instrumental” came in at the beginning, the aptly named 8 minute “Opus” marks
+      the end
+- id: auto-098
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: A reviewer describes the closing track 'Opus' as restless, darting between sections quickly, and
+    feeling like a slightly premature ending to the album.
+  author: NME reviewer
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: its restless instrumentation darting from section to section with exhilarating haste. It
+      does feel like a slightly premature ending

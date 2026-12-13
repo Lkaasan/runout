@@ -1,0 +1,63 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 1
+title: '953'
+duration: '5:20'
+apple_music_id: '1463962823'
+claims:
+- id: auto-021
+  type: fact
+  topic: meaning
+  depth: summary
+  body: The opening track "953" establishes the album's intense, unpredictable tone with sharp guitar
+    riffs, driving percussion and complex time signatures including an initial 5/8 riff.
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: The opening track "953" establishes the album's intense and unpredictable tone.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: It begins with sharp, aggressive guitar riffs and driving percussion, featuring complex time
+      signatures such as an initial 58 riff.
+- id: auto-050
+  type: interpretation
+  topic: making
+  depth: deep
+  body: Opener "953" is singled out as introducing drummer Morgan Simpson's downbeat-driven style and
+    singer Geordie Greep's divisive, dynamic voice.
+  author: Pitchfork
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: This is best captured by the opener, “953,” where you are introduced to drummer Morgan Simpson’s
+      tender and indestructible relationship to the downbeat
+- id: auto-070
+  type: interpretation
+  topic: making
+  depth: deep
+  body: A critic describes '953' as constantly shifting between a 5/8 riff, a slower section, noise, a
+    breakdown, and a double-time section before returning to its opening riffs.
+  author: author
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: “953” begins with a ⅝ riff that could easily anchor an entirely different song but is quickly
+      abandoned for a slower segment
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: Then there’s a cacophonous breakdown. Then there’s a double-time section. Then that opening
+      riff comes back again.
+- id: auto-091
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: NME describes opener '953' as a cacophony of noise that is as searing as it gets.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-nme
+    stance: supports
+    excerpt: with opener ‘953’ revealing itself as a cacophony of noise that’s as searing as it gets

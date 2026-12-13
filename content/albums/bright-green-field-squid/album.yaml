@@ -1,0 +1,507 @@
+# Squid, Bright Green Field. Skeleton from https://music.apple.com/us/album/bright-green-field/1544474458
+# Skeleton only: no claims yet. Run `app.research collect/extract` to propose some.
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+slug: bright-green-field-squid
+title: Bright Green Field
+artist:
+  name: Squid
+  apple_music_id: '1282030531'
+release_date: '2021-05-07'
+apple_music_id: '1544474458'
+artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/1f/cd/f71fcd9d-0705-687e-d31e-5580355c8ba8/0801061031435.png/600x600bb.jpg
+label: {name: Warp, claim: auto-001}
+credits:
+- {person: Dan Carey, role: producer}
+claims:
+- id: auto-001
+  type: fact
+  topic: background
+  depth: summary
+  body: Bright Green Field is Squid's debut studio album, recorded throughout 2020 and released on 7 May
+    2021 through Warp Records.
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: The album was recorded throughout 2020, and was released on 7 May 2021 through Warp Records.
+- id: auto-002
+  type: fact
+  topic: background
+  depth: summary
+  body: 'Three singles accompanied the album: "Narrator" on 27 January, "Paddling" on 16 March, and "Pamphlets"
+    on 27 April.'
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: 'Three singles accompanied the album: "Narrator", released on 27 January; "Paddling", released
+      on 16 March; and "Pamphlets", released on 27 April.'
+- id: auto-003
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was produced by Dan Carey, who had worked with Squid-affiliated acts including Black
+    Midi, Fontaines D.C., and Black Country, New Road.
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: the album was produced by Dan Carey, who had been associated with many of the band's affiliated
+      acts, including Black Midi, Fontaines D.C., and Black Country, New Road.
+- id: auto-004
+  type: fact
+  topic: meaning
+  depth: summary
+  body: The album's title comes from a surrealist short story by Anna Kavan called "Bright Green Field,"
+    in which the narrator is pursued by grass enveloping everything she sees.
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: The title of the album comes from a surrealist short story by Anna Kavan titled "Bright Green
+      Field", in which the narrator is pursued by grass enveloping everything she sees.
+- id: auto-006
+  type: fact
+  topic: background
+  depth: deep
+  body: Squid signed with Warp Records in March 2020 and released two standalone singles with the label
+    that spring, "Sludge" and "Broadcaster".
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: The band signed with Warp Records in March 2020 and, later that spring, released two standalone
+      singles with the label, "Sludge" and "Broadcaster".
+- id: auto-008
+  type: trivia
+  topic: making
+  depth: deep
+  body: The band undertook an extensive list of recordings for the album's production and mastering, including
+    a 30-person choir, a horn and string ensemble, and field recordings of bees.
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: there was an extensive list of recordings undertaken for the production and mastering of
+      the album, including a 30-person choir, a horn and string ensemble, and field recordings of bees.
+- id: auto-010
+  type: fact
+  topic: reception
+  depth: summary
+  body: The album received widespread acclaim from critics, holding a weighted average score of 89 on
+    Metacritic based on 19 reviews, indicating "universal acclaim."
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: the album received a weighted average score of 89, based on 19 reviews, indicating "universal
+      acclaim".
+- id: auto-011
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: Will Richards of NME gave the album a perfect score, calling it an uncompromising debut that fulfils
+    every ounce of the band's potential.
+  author: Will Richards
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: '"[a]n uncompromising debut that fulfils every ounce of the band''s potential"'
+- id: auto-012
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Richards wrote that across the album the band veer between genres, styles and moods with abandon,
+    mirroring the changing political and cultural landscape it was made in.
+  author: Will Richards
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: the band veer between genres, styles and moods with abandon, mirroring the frightening, ever-changing
+      political and cultural landscape it was created in
+- id: auto-013
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: Alice Jenner of The Line of Best Fit hailed the album as a debut for the ages, praising its blend
+    of calm and chaos.
+  author: Alice Jenner
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: hailed the album as "a debut for the ages" and praised its "perfect blend of calm and chaos
+      [...] they stitch together moments of quintessential jazz and soul harmony with cacophonous punk
+      impulse."
+- id: auto-014
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Timothy Monger of AllMusic called the much-anticipated debut an energetic shouting match of vivid
+    new wave, Krautrock, and post-punk influences, noting its own distinct identity from earlier singles
+    like "The Cleaner."
+  author: Timothy Monger
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: an "energetic shouting match of vivid new wave, Krautrock, and post-punk influences"
+  - ref: bright-green-field
+    stance: supports
+    excerpt: Like an avalanche gathering up everything in its path, Squid seem to thrive on evolution
+      and an inherent sense of danger.
+- id: auto-015
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Andrew Perry of Mojo called the album a thrilling post-punk/Krautrock collision, praising both
+    Carey's production and Judge's vocals.
+  author: Andrew Perry
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: Andrew Perry called the album a "thrilling post-punk/Krautrock collision", also directing
+      praise toward Carey's production and Judge's vocals.
+- id: auto-016
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Tony Inglis of The Skinny gave a mixed review, calling the group the buzz band of the moment and
+    noting the album mixes genres like indie-rock with funk and jazz.
+  author: Tony Inglis
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: mixing genres like straight-ahead indie-rock with funk and jazz, and exploring ambient and
+      textural backdrops which make their now-home Warp apt
+- id: auto-019
+  type: fact
+  topic: background
+  depth: summary
+  body: Squid announced their debut album Bright Green Field, released May 7 via Warp.
+  reviewed: true
+  sources:
+  - ref: squid-announce-debut-album-bright-green-
+    stance: supports
+    excerpt: Squid have announced their debut album Bright Green Field. It’s out May 7 via Warp
+  - ref: listen-to-squid-s-hypnotic-new-single-pa
+    stance: supports
+    excerpt: which will arrive May 7 via Warp Records
+- id: auto-020
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was produced by Dan Carey, written in drummer/vocalist Oliver Judge's local pub, and
+    recorded in Carey's London basement studio.
+  reviewed: true
+  sources:
+  - ref: squid-announce-debut-album-bright-green-
+    stance: supports
+    excerpt: Bright Green Field was produced by Dan Carey. The record was written in drummer/vocalist
+      Oliver Judge’s local pub and recorded in Carey’s London basement studio.
+- id: auto-021
+  type: fact
+  topic: background
+  depth: deep
+  body: Squid released their debut EP Town Centre in 2019 before signing to Warp in 2020 and releasing
+    the tracks "Sludge" and "Broadcaster."
+  reviewed: true
+  sources:
+  - ref: squid-announce-debut-album-bright-green-
+    stance: supports
+    excerpt: Squid released their debut EP Town Centre in 2019 before signing to Warp in 2020 and releasing
+      the tracks “Sludge” and “Broadcaster.”
+- id: auto-022
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was produced by Dan Carey.
+  reviewed: true
+  sources:
+  - ref: listen-to-squid-s-hypnotic-new-single-pa
+    stance: supports
+    excerpt: Speaking of the Dan Carey-produced ‘Bright Green Field’, drummer/lead vocalist Ollie Judge
+      explained
+- id: auto-024
+  type: fact
+  topic: reception
+  depth: summary
+  body: Squid planned a UK and Ireland headline tour in support of the record for September/October, after
+    postponing some shows due to the coronavirus crisis.
+  reviewed: true
+  sources:
+  - ref: listen-to-squid-s-hypnotic-new-single-pa
+    stance: supports
+    excerpt: Squid will embark on a UK and Ireland headline tour in support of the record this September/October
+  - ref: listen-to-squid-s-hypnotic-new-single-pa
+    stance: supports
+    excerpt: having previously postponed some of those shows due to the coronavirus crisis
+- id: auto-025
+  type: fact
+  topic: background
+  depth: summary
+  body: Bright Green Field is Squid's debut album, departing from their earlier EP and 2020 singles 'Sludge'
+    and 'Broadcaster' in favour of a fresh approach.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: Debut album ‘Bright Green Field’ encapsulates this, eschewing their prior works – that stellar
+      EP, or 2020 singles ‘Sludge’ and ‘Broadcaster’
+- id: auto-026
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: Robin Murray calls Bright Green Field one of the most complete guitar debuts of 2021 and an invigorating,
+    inspired listen.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: ‘Bright Green Field’ is an invigorating, inspired listen, and holds its head high as one
+      of the most complete guitar debuts 2021 will witness
+- id: auto-035
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was produced by Dan Carey, whose production emphasises performance over the finished
+    object.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: Dan Carey’s production perhaps holds the key here – in emphasising the performance over the
+      object
+- id: auto-036
+  type: fact
+  topic: background
+  depth: deep
+  body: Squid have played sets at Brixton's Windmill and, with their penchant for angular riffs, have
+    become linked to the post-punk resurgence.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: Having played sets at Brixton’s Windmill and with a penchant for angular riffs, they’ve become
+      linked to the ongoing post-punk resurgence
+- id: auto-037
+  type: interpretation
+  topic: legacy
+  depth: deep
+  body: Murray hears futurism reminiscent of Gang Of Four, but says Squid more readily recall the sense
+    of possibility found in Tortoise, Can, and Godspeed You! Black Emperor.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: we certainly hear aspects of the futurism which drove Gang Of Four to such epic heights,
+      they more readily recall the sense of possibility which lingers in Tortoise or Can
+- id: auto-038
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: A reviewer says Squid's debut is far weirder than the post-punk label critics have tentatively
+    given it, calling it a challenging but rewarding listen.
+  author: IL
+  reviewed: true
+  sources:
+  - ref: become-an-independent-member-to-bookmark
+    stance: supports
+    excerpt: While the Brighton-based band have tentatively been labelled post-punk by critics, their
+      debut album, Bright Green Field, is far weirder than that label suggests
+  - ref: become-an-independent-member-to-bookmark
+    stance: supports
+    excerpt: It makes for a challenging first listen – deliberately so, you’d guess – but there are real
+      rewards for those who take the time to unravel this cacophony
+- id: auto-039
+  type: fact
+  topic: making
+  depth: summary
+  body: Bright Green Field was produced by Dan Carey at his South London studio during the previous summer's
+    heatwave.
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: Produced by the inimitable brilliance that is Dan Carey in his South London studio during
+      last summer's heatwave
+- id: auto-040
+  type: fact
+  topic: background
+  depth: summary
+  body: Squid formed as a five-piece at university in Brighton.
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: Formed at university in Brighton, the five-piece have also been as collaborative as they
+      have experimental.
+- id: auto-041
+  type: fact
+  topic: making
+  depth: deep
+  body: The album features guest contributions from Emma-Jean Thackray and Lewis Evans of Black Country,
+    New Road, alongside a horn and string ensemble.
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: a horn and string ensemble - other guest spots include Emma-Jean Thackray, and Lewis Evans
+      of Black Country, New Road
+- id: auto-048
+  type: fact
+  topic: making
+  depth: deep
+  body: The album incorporates field recordings, including church bells and guitar feedback.
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: Also incorporating “field recordings”, from church bells to guitar feedback, this simple
+      gesture works in amplifying Bright Green Field's place in the organic world
+- id: auto-049
+  type: fact
+  topic: background
+  depth: summary
+  body: Unlike most debuts, Bright Green Field is not a collection of previously released material, as
+    Squid aimed to constantly evolve and try new techniques.
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: Unlike most debuts Bright Green Field isn't a grand collection of previously released work
+      - Squid are a band intent on constantly evolving and trying new techniques
+- id: auto-050
+  type: fact
+  topic: reception
+  depth: summary
+  body: At the time of the review, Squid were already working on a tour to showcase further new music
+    later in the year.
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: they’re already working on a tour to showcase yet more new music for later in the year
+- id: auto-051
+  type: fact
+  topic: background
+  depth: summary
+  body: Squid said Bright Green Field exists within an imaginary cityscape, with songs depicting the places,
+    events and architecture within it.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: the record exists in an “imaginary cityscape” with the songs illustrating “the places, events
+      and architecture that exist within it.”
+- id: auto-056
+  type: interpretation
+  topic: making
+  depth: summary
+  body: The reviewer notes the album tops 50 minutes and sees the band veering between genres, styles
+    and moods, mirroring the changing political and cultural landscape of its creation.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: Across the album, which tops 50-minutes in length, the band veer between genres, styles and
+      moods with abandon, mirroring the frightening, ever-changing political and cultural landscape it
+      was created in
+- id: auto-058
+  type: fact
+  topic: background
+  depth: summary
+  body: Squid chose to sign to electronic label Warp rather than a more traditional indie label, despite
+    likely having other offers.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: Opting to avoid signing to a more traditional indie-focused label – from whom they surely
+      had offers – to pair with iconic electronic staple Warp
+- id: auto-059
+  type: trivia
+  topic: background
+  depth: deep
+  body: Despite being an indie breakout hit of 2019, 'Houseplants' was left off the album alongside other
+    accessible tracks like 'Match Bet' and 'The Dial', with the record instead made up of 11 entirely
+    new songs.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: ‘Houseplants’, one of the indie breakout hits of 2019, doesn’t make the album alongside ‘Match
+      Bet’, ‘The Dial’ and other more accessible tracks in their catalogue
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: ‘Bright Green Field’ is made up of 11 entirely new songs and all the better for it
+- id: auto-062
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The reviewer concludes that Squid needed the canvas of a full album to fulfil their potential,
+    and that Bright Green Field goes above and beyond in its weird, frantic glory.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: Squid would only be able to truly fulfil their potential when given the canvas of an album
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: in all of its weird, frantic and fantastic glory, they’ve gone above and beyond
+- id: auto-063
+  type: fact
+  topic: background
+  depth: summary
+  body: Bright Green Field is Squid's debut full-length record, made up entirely of new songs rather than
+    repackaging earlier EP or single tracks.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-2
+    stance: supports
+    excerpt: compiled wholly from new songs and not repackaging any of their strong, intriguing one-off
+      EP and single releases
+- id: auto-064
+  type: fact
+  topic: background
+  depth: deep
+  body: The album is released on Warp Records, which the reviewer calls an apt home given the band's ambient
+    and textural experimentation.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-2
+    stance: supports
+    excerpt: exploring ambient and textural backdrops which make their now-home Warp apt
+- id: auto-066
+  type: fact
+  topic: background
+  depth: summary
+  body: Squid formed at college in coastal England and the band consists of Ollie Judge, Louis Borlase,
+    Arthur Leadbetter, Laurie Nankivell, and Anton Pearson.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-album-review-pi
+    stance: supports
+    excerpt: Six years after forming at college in coastal England, Judge, Louis Borlase, Arthur Leadbetter,
+      Laurie Nankivell, and Anton Pearson have pushed that unrest to the point of catharsis
+- id: auto-070
+  type: fact
+  topic: making
+  depth: deep
+  body: Beyond standard rock instrumentation, the album uses alto saxophone, violin, trumpet, cello, trombone,
+    and rackett, a 16th-century wind instrument also called the sausage bassoon.
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-album-review-pi
+    stance: supports
+    excerpt: Bright Green Field’s sense of disorientation is aided by alto saxophone, violin, trumpet,
+      cello, trombone, and rackett—a 16th-century wind instrument also known as the sausage bassoon

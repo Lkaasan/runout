@@ -1,0 +1,58 @@
+sources:
+- id: bright-green-field
+  kind: database
+  title: Bright Green Field
+  url: https://en.wikipedia.org/wiki/Bright_Green_Field?oldid=1382854588
+  tier: tertiary
+- id: narrator-song
+  kind: database
+  title: Narrator (song)
+  url: https://en.wikipedia.org/wiki/Narrator_(song)?oldid=1390876608
+  tier: tertiary
+- id: squid-announce-debut-album-bright-green-
+  kind: press
+  title: 'Squid Announce Debut Album Bright Green Field, Share Video for New Song “Narrator”: Watch |
+    Pitchfork'
+  url: https://pitchfork.com/news/squid-announce-debut-album-bright-green-field-share-video-for-new-song-narrator-watch/
+  tier: secondary
+- id: listen-to-squid-s-hypnotic-new-single-pa
+  kind: press
+  title: Listen to Squid's hypnotic new single 'Paddling'
+  url: https://www.nme.com/news/music/listen-to-squids-hypnotic-new-single-paddling-2901952
+  tier: secondary
+- id: squid-bright-green-field
+  kind: press
+  title: Squid – Bright Green Field
+  url: https://www.clashmusic.com/reviews/squid-bright-green-field
+  tier: secondary
+- id: become-an-independent-member-to-bookmark
+  kind: press
+  title: 'Album reviews: Squid – Bright Green Field and Van Morrison – Latest Record Project Volume 1'
+  url: https://www.independent.co.uk/arts-entertainment/music/reviews/squid-bright-green-field-review-van-morrison-b1842351.html
+  tier: tertiary
+- id: embodying-our-ever-changing-world-squid-
+  kind: press
+  title: Embodying our ever-changing world, Squid's Bright Green Field is a perfect blend of calm and
+    chaos
+  url: https://www.thelineofbestfit.com/reviews/albums/squid-bright-green-field-album-review
+  tier: secondary
+- id: squid-bright-green-field-review-a-dazzli
+  kind: press
+  title: 'Squid – ‘Bright Green Field’ review: a dazzling debut of wild experimentation'
+  url: https://www.nme.com/reviews/album/squid-bright-green-field-review-radar-2933954
+  tier: secondary
+- id: squid-bright-green-field-2
+  kind: press
+  title: Squid – Bright Green Field
+  url: https://www.theskinny.co.uk/music/reviews/albums/squid-bright-green-field
+  tier: secondary
+- id: squid-bright-green-field-album-review-pi
+  kind: press
+  title: 'Squid: Bright Green Field Album Review | Pitchfork'
+  url: https://pitchfork.com/reviews/albums/squid-bright-green-field/
+  tier: secondary
+- id: squid-announce-debut-album-bright-green--2
+  kind: interview
+  title: Squid Announce Debut Album Bright Green Field, Share Lead Single “Narrator”
+  url: https://www.pastemagazine.com/music/squid/squid-debut-album-bright-green-field
+  tier: secondary

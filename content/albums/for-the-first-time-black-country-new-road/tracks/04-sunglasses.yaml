@@ -1,0 +1,350 @@
+# 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+# 9 artist statement(s) added from plans/reference-pivot/pilot-review.md,
+# added on the repository owner's instruction.
+number: 4
+title: Sunglasses
+duration: '9:50'
+claims:
+- id: auto-010
+  type: fact
+  topic: making
+  depth: deep
+  body: For the album version of 'Sunglasses', a new distorted guitar intro was added and Isaac Wood adopted
+    a more melodic, vulnerable-sounding vocal approach with harmonies.
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: a new distorted guitar intro was added, transitions were smoothed out, and frontman Isaac
+      Wood adopted a more melodic vocal approach, introducing harmonies and a tone that was interpreted
+      as more vulnerable
+- id: auto-035
+  type: fact
+  topic: making
+  depth: deep
+  body: For the 2021 album version, a minute-long droning guitar intro was added along with several lyrical
+    changes to the song.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: For the 2021 album version, a minute-long droning guitar intro was introduced, as well as
+      several lyrical changes.
+- id: auto-039
+  type: fact
+  topic: making
+  depth: summary
+  body: The band felt Savours's recording method and the resulting sound on "Sunglasses" was more fitting
+    for the direction of their debut album.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The band later said that Savours's recording method, and the sound it produced on "Sunglasses",
+      felt "much more appropriate" to the direction they wanted to pursue on their debut album.
+- id: auto-040
+  type: fact
+  topic: making
+  depth: deep
+  body: The song's structure builds from a slow, minimal groove with spoken word vocals and gentle saxophone
+    into a chaotic crescendo of shrieking skronk.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The track's first two minutes establish a slow, minimal groove, built upon a foundation of
+      gentle guitar, drums, and ambient noise.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The arrangement intensifies through his increasingly strained delivery until the saxophone
+      erupts into a shrieking skronk, driving the song into a chaotic crescendo.
+- id: auto-041
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Joyzine described a later section of the song as a 'post-punk spasmodic attack' as it morphs into
+    an explosion of free jazz and noise.
+  author: Joyzine
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: producing what Joyzine referred to as a "post-punk spasmodic attack" as the track ultimately
+      morphs into an explosion of free jazz and noise.
+- id: auto-042
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Clash characterized the 2019 single as a timely response to young middle class anxiety.
+  author: Clash
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Clash characterized the 2019 single as "a timely riposte to young middle class anxiety".
+- id: auto-043
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Kitty Empire of The Guardian theorized that Wood's self-described virginity and the song's tales
+    of bad sex were playing with a public persona.
+  author: Kitty Empire
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Kitty Empire theorized Wood's self-described virginity and the song's "tales of bad sex"
+      as "playing with" a public persona.
+- id: auto-044
+  type: fact
+  topic: making
+  depth: deep
+  body: The 2021 re-recording changed a lyric from 'big pharma' to 'pig' and replaced a line from the
+    original chorus with a new one about burning cards.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: notably altering a mention of "big pharma" to "pig" and replacing a line from the original
+      single's chorus, "And fuck me like you mean it this time, Isaac" with "And burn what’s left of all
+      the cards you kept".
+- id: auto-045
+  type: trivia
+  topic: background
+  depth: deep
+  body: The limited-edition 7-inch vinyl of the 2019 single, each with a unique Polaroid cover, sold out
+    within two hours, prompting further pressings.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The first pressing sold out within two hours of its initial announcement, prompting Blank
+      Editions to issue a second, limited to 250 copies.
+- id: auto-046
+  type: trivia
+  topic: background
+  depth: deep
+  body: A later vinyl pressing's cover featured a photo of band members Isaac Wood and Tyler Hyde physically
+    assembling the original Polaroid sleeves.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The third and final pressing updated the cover art once more, featuring a photograph of band
+      members Isaac Wood and Tyler Hyde physically assembling the original Polaroid sleeves.
+- id: auto-047
+  type: fact
+  topic: making
+  depth: deep
+  body: 'Two music videos were made for "Sunglasses": the first used still frames from GoPro footage,
+    and the second, released alongside the album, was directed by Bart Price using stock photography and
+    footage.'
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The first was uploaded to YouTube on 25 July 2019 alongside the single, composed of still
+      frames from GoPro footage found online, which the band used for the 7-inch vinyl's Polaroid photographs.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The second, directed by Bart Price, coincided with the release of For the First Time on 5
+      February 2021.
+- id: auto-048
+  type: trivia
+  topic: reception
+  depth: deep
+  body: Tyler Hyde described video director Bart Price, of whom the band knew little, as a mysterious
+    guy that no one really knows much about.
+  author: Tyler Hyde
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The band's little knowledge of Price led Tyler Hyde to describe him as "this mysterious guy
+      that no one really knows much about".
+- id: auto-049
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The 2019 single was met with critical acclaim, with John Doran of The Quietus declaring the band
+    "the best in the entire world" despite only two released singles.
+  author: John Doran
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Despite Black Country, New Road having only released two singles up to that point, The Quietus
+      co-founder and editor John Doran declared the band "the best in the entire world."
+- id: auto-050
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Stereogum's Peter Helman described the nine-minute track as a "wild ride", while Joyzine's Ioan
+    Humphreys called it one of the best things he'd heard in 10-20 years.
+  author: Peter Helman
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Stereogum's Peter Helman further noted the band's early hype, describing the track's nine-minute
+      runtime as a "wild ride".
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Ioan Humphreys of Joyzine hailed the single as "one of the best things I have heard in the
+      last 10 [or] 20 years".
+- id: auto-051
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Stan Rastogi of The Line of Best Fit praised the band's post-punk ingenuity, highlighting the
+    song's poetic hysteria and artful performance.
+  author: Stan Rastogi
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Stan Rastogi praised the group's "post-punk ingenuity," highlighting the song's "poetic hysteria"
+      and "chaotically artful performance".
+- id: auto-052
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Alyana Vera of Post-Trash said Wood's more buoyant vocal delivery on the album version makes it
+    feel almost like a reprise of the earlier single.
+  author: Alyana Vera
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Alyana Vera of Post-Trash said that Isaac Wood's more buoyant vocal delivery makes the track
+      feel "almost like a reprise" of its earlier iteration.
+- id: auto-053
+  type: trivia
+  topic: legacy
+  depth: deep
+  body: A Cheltenham brewery named an unauthorized sour IPA after a line from the song's lyrics, which
+    the band chose not to pursue legally.
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Cheltenham-based DEYA Brewing Company named a sour IPA "I Am Locked Away in a High-Tech,
+      Wraparound, Translucent, Blue-Tinted Fortress" after the song's lyrics.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Although the release was not sanctioned by the band, they opted not to pursue legal action.
+- id: auto-057
+  type: fact
+  topic: making
+  depth: summary
+  body: The song morphs through post-rock, post-punk and free-jazz noise, with the seven-piece band prominently
+    featuring saxophone and violin.
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: Its nine minutes are a wild ride, morphing from post-rock to post-punk to an explosion of
+      free-jazzy noise
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: the seven-piece band prominently features a saxophone and a violin
+- id: auto-059
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: Critic Stephen Thompson describes "Sunglasses" as a polarizing track that keeps building power
+    as it progresses.
+  author: Stephen Thompson
+  reviewed: true
+  sources:
+  - ref: the-austin-100-black-country-new-road
+    stance: supports
+    excerpt: It's a polarizing circus that constantly teeters on the rails, but it just keeps accumulating
+      power as it hurtles along
+- id: auto-069
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Sunglasses" was revamped with a new growling, distorted guitar intro to fit the flow of the
+    album.'
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: leans into the new growling distorted guitar intro to “Sunglasses”, which too has been revamped
+      to fit the flow of For The First Time
+- id: auto-074
+  type: fact
+  topic: making
+  depth: deep
+  body: Early singles 'Athens, France' and 'Sunglasses' drew comparisons to Slint and The Fall, with 'Sunglasses'
+    described as a nine-minute track touching on NutriBullets, single malt whiskey, and a defence of Kanye
+    West.
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: the latter a dizzying nine-minute ride that takes in NutriBullets, single malt whiskey, and
+      an emphatic defence of Kanye West – invited comparisons to Slint and The Fall
+- id: auto-089
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Scott writes that 'Sunglasses' responded to young middle class anxiety and its chaotic sound reflects
+    a collective uneasiness, becoming an unlikely generational anthem.
+  body_long: She compares Isaac Wood's vocal about the hollowness of materialism and the song's wiry tension
+    to how This Heat's 'Deceit' captured the Cold War without naming it, suggesting 'Sunglasses' similarly
+    captures the feel of 2020.
+  author: Hayley Scott
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: was a timely riposte to young middle class anxiety, but it also signalled a collective uneasiness
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: the song has become an unlikely anthem for a generation living in confusing, problematic
+      times
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: sounds like 2020, in the same way This Heat's 'Deceit' sounded like a nightmarish Cold War
+      cautionary tale without ever explicitly mentioning it
+- id: auto-109
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Producer Andy Savours described the band's sound despite its large lineup as focused and compact,
+    and the nine-minute song as having no waste or excess.
+  author: Andy Savours
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Savours recalled the band's collective sound, despite their large lineup, as "focused and
+      compact".
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: He additionally described "Sunglasses", and its nine-minute runtime, as having "no waste
+      or excess".
+  - ref: how-the-seven-minds-of-black-country-new
+    stance: supports
+    excerpt: they sounded so focused and compact – like one raging beast. Even though ‘Sunglasses’ is
+      a nine-minute epic there is no waste or excess.
+- id: auto-110
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Saxophonist Lewis Evans said the lyrics were written before the violin and saxophone parts, letting
+    those musicians respond rhythmically to Wood's vocal delivery.
+  author: Lewis Evans
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Saxophonist Lewis Evans said that the lyrics were written before the violin and saxophone
+      parts were composed, allowing the musicians to respond rhythmically to Isaac Wood's delivery.
+  - ref: frenz-experiments-black-country-new-road
+    stance: supports
+    excerpt: Isaac wrote the lyrics before me and Georgia wrote our parts, so we were able to respond
+      to his lyrics, as we knew where he would place himself rhythmically.

@@ -1,0 +1,31 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 6
+title: Documentary Filmmaker
+duration: '4:55'
+apple_music_id: '1544474464'
+claims:
+- id: auto-031
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Murray describes 'Documentary Filmmaker' as a grinding, Brutalist piece of avant rock.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: ‘Documentary Filmmaker’ is a kind of grinding, Brutalist piece of avant rock
+- id: auto-045
+  type: interpretation
+  topic: making
+  depth: deep
+  body: '"Documentary Filmmaker" combines long instrumental passages with monotonal dialogue, slowing
+    to an unnerving pace.'
+  author: Line of Best Fit
+  reviewed: true
+  sources:
+  - ref: embodying-our-ever-changing-world-squid-
+    stance: supports
+    excerpt: fold long instrumental passages with monotonal dialogue, the pace slowing to the point where
+      it becomes unnerving

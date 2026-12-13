@@ -51,6 +51,14 @@ def _squash(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+# Some sites put a sign-up prompt in the first <h1>, above the article's own headline.
+_PROMPT = re.compile(
+    r"^(become an? .*member|subscribe|sign (in|up)|log ?in|register)\b"
+    r"|\bto (bookmark|continue reading|read) this\b",
+    re.IGNORECASE,
+)
+
+
 def html_to_text(html: str) -> tuple[str, str]:
     """(title, article text), one line per paragraph.
 
@@ -62,9 +70,11 @@ def html_to_text(html: str) -> tuple[str, str]:
     for tag in soup(_NOISE):
         tag.decompose()
     title = (soup.title.get_text(strip=True) if soup.title else "") or ""
-    heading = soup.find("h1")
-    if heading and heading.get_text(strip=True):
-        title = _squash(heading.get_text(""))
+    for heading in soup.find_all("h1"):
+        text = _squash(heading.get_text(""))
+        if text and not _PROMPT.search(text):
+            title = text
+            break
     root = soup.find("article") or soup.find("main") or soup.body or soup
 
     paragraphs = []

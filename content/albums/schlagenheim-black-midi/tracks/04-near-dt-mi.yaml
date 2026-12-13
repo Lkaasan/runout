@@ -1,0 +1,65 @@
+# 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 4
+title: Near DT, MI
+duration: '2:20'
+apple_music_id: '1463963212'
+claims:
+- id: auto-024
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Near DT, MI" is a concise track with Picton singing lead vocals about the Flint water crisis,
+    combining noisy math-rock with D-beat rhythms.'
+  reviewed: true
+  sources:
+  - ref: schlagenheim
+    stance: supports
+    excerpt: At under three minutes, "Near DT, MI" is a concentrated expression of the band's technical
+      and political concerns.
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Picton sings lead vocals addressing the Flint water crisis, repeating lines such as "There's
+      lead in the water, there's lead in the water/there's lead in the water and you think that I'm fine?".
+  - ref: schlagenheim
+    stance: supports
+    excerpt: Musically, the track combines noisy math-rock passages with D-beat rhythms, featuring linear
+      crescendos and abrupt shifts that heighten tension within a concise framework.
+- id: auto-047
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Near DT, MI" alludes to the Flint, Michigan water crisis, sung in a straightforward lead vocal
+    by bassist Cameron Picton.'
+  reviewed: true
+  sources:
+  - ref: black-midi-schlagenheim-album-review-pit
+    stance: supports
+    excerpt: Picton sings a more straightforward lead on “Near DT, MI,” which alludes to the ongoing Flint
+      water crisis in Michigan
+- id: auto-073
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: '''Near DT, MI'' is highlighted as the most conventional and clearest song on the record, with
+    bassist Cameron Picton''s lyrics about water contamination leaving little room for interpretation.'
+  author: unnamed
+  reviewed: true
+  sources:
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: especially on “Near DT,MI”, a linear crescendo into the most satisfying climax on the record
+  - ref: black-midi-s-schlagenheim-is-technically
+    stance: supports
+    excerpt: bassist Cameron Picton screams, and there’s little room for interpretation
+- id: auto-083
+  type: fact
+  topic: making
+  depth: deep
+  body: Near DT, MI is the only track on Schlagenheim under three minutes long.
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: Near DT MI, their record's only sub three-minute track, or the more "radio-friendly" Ducter
+      seem like potential candidates to be played on the night.

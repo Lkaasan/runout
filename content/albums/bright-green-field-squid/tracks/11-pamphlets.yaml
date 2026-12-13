@@ -1,0 +1,44 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 11
+title: Pamphlets
+duration: '8:03'
+apple_music_id: '1544474739'
+claims:
+- id: auto-009
+  type: fact
+  topic: making
+  depth: deep
+  body: The music video for "Pamphlets" premiered on 18 May 2021 on the band's YouTube channel, created
+    and directed by Raman Djafari, with rigging and character animation by Barney Abrahams.
+  reviewed: true
+  sources:
+  - ref: bright-green-field
+    stance: supports
+    excerpt: a music video for the album's third single, "Pamphlets", was premiered and released on the
+      band's YouTube channel. It was created and directed by Raman Djafari, while Barney Abrahams did
+      the rigging and character animation.
+- id: auto-034
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Murray calls closing track 'Pamphlets' a remarkable eight-minute feast that fuses dissonant ideas
+    held together by an internal logic.
+  author: Robin Murray
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: Ending with the remarkable eight minute feast ‘Pamphlets’, Squid seem able to fuse together
+      dissonant ideas in a very cellular fashion
+- id: auto-052
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: The reviewer says 'Pamphlets' interrogates right-wing propaganda.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: their first full-length record sees them interrogate right-wing propaganda (‘Pamphlets’)

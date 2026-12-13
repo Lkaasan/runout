@@ -1,0 +1,30 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 5
+title: Paddling
+duration: '6:15'
+apple_music_id: '1544474463'
+claims:
+- id: auto-023
+  type: fact
+  topic: making
+  depth: summary
+  body: '''Paddling'' is a six-minute track built around a drum machine loop and pulsing synth line.'
+  reviewed: true
+  sources:
+  - ref: listen-to-squid-s-hypnotic-new-single-pa
+    stance: supports
+    excerpt: The six-minute ‘Paddling’ is built around a drum machine loop and pulsing synth line
+- id: auto-057
+  type: interpretation
+  topic: making
+  depth: deep
+  body: The reviewer highlights 'Paddling' as the song where the band lock into the intoxicating art-punk
+    groove previously mastered on their 2019 single 'Houseplants'.
+  author: NME
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field-review-a-dazzli
+    stance: supports
+    excerpt: most notably funked-up single ‘Paddling’, the band lock into the kind of intoxicating art-punk
+      groove that they mastered on 2019 single ‘Houseplants’

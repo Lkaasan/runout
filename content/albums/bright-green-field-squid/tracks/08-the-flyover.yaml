@@ -1,0 +1,17 @@
+# 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
+# not read one by one: facts and trivia nothing doubted, and named critics' views.
+number: 8
+title: The Flyover
+duration: '1:10'
+apple_music_id: '1544474736'
+claims:
+- id: auto-033
+  type: fact
+  topic: making
+  depth: deep
+  body: '''The Flyover'' is a 70-second track that offers respite and resets the album''s palette.'
+  reviewed: true
+  sources:
+  - ref: squid-bright-green-field
+    stance: supports
+    excerpt: If ‘The Flyover’ offers 70 seconds of respite, it also serves to reset the palette

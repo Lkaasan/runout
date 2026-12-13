@@ -1,0 +1,2324 @@
+# PROPOSED by the information finder. Nothing here is reviewed or approved.
+# Check each claim against its excerpt, then copy what you accept into the album's seed
+# files (claims and sources). Delete this folder when done.
+sources:
+- id: for-the-first-time-black-country-new-roa
+  kind: database
+  title: For the First Time (Black Country, New Road album)
+  url: https://en.wikipedia.org/wiki/For_the_First_Time_(Black_Country,_New_Road_album)?oldid=1382865990
+  tier: tertiary
+- id: sunglasses-black-country-new-road-song
+  kind: database
+  title: Sunglasses (Black Country, New Road song)
+  url: https://en.wikipedia.org/wiki/Sunglasses_(Black_Country,_New_Road_song)?oldid=1390878207
+  tier: tertiary
+- id: listen-black-country-new-road-athen-s-fr
+  kind: press
+  title: 'Listen: Black Country, New Road – ‘Athen’s, France’'
+  url: https://www.clashmusic.com/news/listen-black-country-new-road-athens-france
+  tier: secondary
+- id: making-good-their-escape-black-country-n
+  kind: interview
+  title: 'Making Good Their Escape: Black Country New Road Interviewed (PROPOSED PRIMARY: confirm it is
+    the original, then set tier: primary)'
+  url: https://thequietus.com/interviews/black-country-new-road-interview/
+  tier: secondary
+- id: the-austin-100-black-country-new-road
+  kind: press
+  title: 'The Austin 100: Black Country, New Road'
+  url: https://www.npr.org/2020/03/17/811179009/the-austin-100-black-country-new-road
+  tier: tertiary
+- id: black-country-new-road-sax-and-violins-f
+  kind: press
+  title: 'Black Country, New Road: sax and violins from Britain’s most prestigious new band'
+  url: https://www.nme.com/blogs/nme-radar/black-country-new-road-for-the-first-time-interview-2868057
+  tier: secondary
+- id: black-country-new-road-sunglasses
+  kind: press
+  title: Black Country, New Road – “Sunglasses”
+  url: https://www.stereogum.com/2052485/black-country-new-road-sunglasses/music/
+  tier: secondary
+- id: how-the-seven-minds-of-black-country-new
+  kind: interview
+  title: 'How the seven minds of Black Country, New Road combined their extraordinary abilities to find
+    a collective spirit - Loud And Quiet (PROPOSED PRIMARY: confirm it is the original, then set tier:
+    primary)'
+  url: https://www.loudandquiet.com/interview/how-the-seven-minds-of-black-country-new-road-combined-their-extraordinary-abilities-to-find-a-collective-spirit/
+  tier: secondary
+- id: black-country-new-road-announce-debut-al
+  kind: press
+  title: Black Country, New Road announce debut album 'For The First Time'
+  url: https://www.nme.com/news/music/black-country-new-road-announce-debut-album-for-the-first-time-2802393
+  tier: secondary
+- id: frenz-experiments-black-country-new-road
+  kind: interview
+  title: 'Frenz Experiments – Black Country, New Road Interviewed (PROPOSED PRIMARY: confirm it is the
+    original, then set tier: primary)'
+  url: https://thequietus.com/interviews/black-country-new-road-interview-2/
+  tier: secondary
+- id: black-country-new-road-announce-debut-al-2
+  kind: interview
+  title: 'Black Country, New Road announce debut album ''For the first time'' • News • DIY Magazine (PROPOSED
+    PRIMARY: confirm it is the original, then set tier: primary)'
+  url: https://diymag.com/news/black-country-new-road-debut-album-for-the-first-time-watch-science-fair-video
+  tier: secondary
+- id: black-country-new-road-announce-signing-
+  kind: interview
+  title: 'Black Country, New Road announce signing to Ninja Tune and share video for new track (PROPOSED
+    PRIMARY: confirm it is the original, then set tier: primary)'
+  url: https://www.prescriptionmusicpruk.com/press-releases/2020/12/31/black-country-new-road-announce-signing-to-ninja-tune-and-share-video-for-new-track
+  tier: secondary
+- id: music-of-the-month-the-best-albums-and-t
+  kind: press
+  title: 'Music Of The Month: The Best Albums And Tracks Of January 2021'
+  url: https://thequietus.com/articles/29474-music-of-the-month-the-best-albums-and-tracks-of-january-2021
+  tier: tertiary
+- id: black-country-new-road-remain-ferocious-
+  kind: press
+  title: Black Country, New Road remain ferocious, highly considered, and wildly improvised for their
+    debut
+  url: https://www.thelineofbestfit.com/reviews/albums/black-country-new-road-for-the-first-time-album-review
+  tier: secondary
+- id: ninja-tune-welcomes-hotly-tipped-indie-a
+  kind: press
+  title: Ninja Tune welcomes hotly-tipped indie act Black Country, New Road
+  url: https://www.musicweek.com/talent/read/ninja-tune-welcomes-hotly-tipped-indie-act-black-country-new-road/081717
+  tier: tertiary
+- id: black-country-new-road-for-the-first-tim
+  kind: press
+  title: Black Country, New Road – For the first time
+  url: https://www.clashmusic.com/reviews/black-country-new-road-for-the-first-time
+  tier: secondary
+- id: black-country-new-road-for-the-first-tim-2
+  kind: press
+  title: 'Black Country, New Road – ‘For The First Time’ review: an utterly mesmerising debut'
+  url: https://www.nme.com/reviews/album/black-country-new-road-for-the-first-time-review-radar-2871737
+  tier: secondary
+- id: black-country-new-road-for-the-first-tim-3
+  kind: press
+  title: 'Black Country, New Road: For the First Time review – one of the best albums of 2021'
+  url: https://www.theguardian.com/music/2021/feb/07/black-country-new-road-for-the-first-time-review-debut
+  tier: secondary
+claims:
+- track: album
+  id: proposed-001
+  type: fact
+  topic: background
+  depth: summary
+  body: For the First Time is the debut studio album by Black Country, New Road, released 5 February 2021
+    through Ninja Tune.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: is the debut studio album by the British rock band Black Country, New Road, released on 5
+      February 2021, through Ninja Tune
+- track: album
+  id: proposed-002
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was produced by Andy Savours and recorded in March 2020 during the early stages of the
+    UK's COVID-19 lockdown.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: It was produced by Andy Savours and recorded in March 2020 during the early stages of the
+      COVID-19 lockdown in the United Kingdom
+  - ref: sunglasses-black-country-new-road-song
+    stance: contradicts
+    excerpt: The album was recorded over a six-day period in March 2020 in producer Andy Savours's studio,
+      prior to the COVID-19 lockdown in the United Kingdom.
+- track: album
+  id: proposed-003
+  type: fact
+  topic: making
+  depth: summary
+  body: The album combines reworked versions of earlier singles 'Athens, France' and 'Sunglasses' with
+    new material including 'Science Fair' and 'Track X'.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The album includes reworked versions of the band's earlier singles "Athens, France" and "Sunglasses",
+      alongside new material such as the singles "Science Fair" and "Track X"
+- track: album
+  id: proposed-004
+  type: fact
+  topic: reception
+  depth: summary
+  body: The album received critical acclaim and was nominated for the 2021 Mercury Prize, debuting at
+    No. 4 on the UK Albums Chart.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: For the First Time was nominated for the 2021 Mercury Prize and charted in several countries,
+      debuting at No. 4 on the UK Albums Chart
+- track: album
+  id: proposed-005
+  type: fact
+  topic: background
+  depth: deep
+  body: Several future members of Black Country, New Road previously formed the band Nervous Conditions
+    in 2014, which split in early 2018 following sexual assault allegations against frontman Connor Browne.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Following multiple allegations of sexual assault against Browne, Nervous Conditions split
+      in early 2018
+- track: album
+  id: proposed-006
+  type: fact
+  topic: background
+  depth: deep
+  body: Black Country, New Road formed in 2018 within the South London music scene and gained attention
+    performing at the Brixton Windmill venue.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: They most notably performed at the Brixton Windmill venue, and rapidly garnered attention
+      for their live shows and early recordings
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: contradicts
+    excerpt: The six piece formed from the ashes of an old project in the summer of 2018, a six-piece
+      loosely coagulating on Cambridge.
+- track: 2
+  id: proposed-007
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Athens, France" was released as the band''s debut single in January 2019 through Speedy Wunderground.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Black Country, New Road released their debut single, "Athens, France" in January 2019 through
+      Speedy Wunderground
+- track: album
+  id: proposed-008
+  type: fact
+  topic: background
+  depth: deep
+  body: Early singles developed a strong cult following, with some physical copies reportedly resold for
+    over £100.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: developed a strong cult following, with some physical copies reportedly being resold for
+      over £100
+- track: album
+  id: proposed-009
+  type: fact
+  topic: making
+  depth: deep
+  body: In October 2020 the band signed with Ninja Tune, and the album was intended as a documentation
+    of the band's state during the pandemic.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: That October, the band signed with the English record label Ninja Tune. The album was intended
+      to be a documentation of the band's state during this period
+- track: album
+  id: proposed-010
+  type: fact
+  topic: making
+  depth: deep
+  body: The album's title references Dave Brubeck's 1973 live album We're All Together Again for the First
+    Time.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The album title is a reference to Dave Brubeck's 1973 live album We're All Together Again
+      for the First Time
+- track: 2
+  id: proposed-011
+  type: fact
+  topic: making
+  depth: deep
+  body: The re-recorded version of 'Athens, France' features changed lyrics that removed sexually explicit
+    content, along with a warmer, more harmonious outro.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The re-recorded version of "Athens, France" features changed lyrics, notably removing some
+      sexually explicit content, and includes a warmer, more harmonious outro
+- track: 4
+  id: proposed-012
+  type: fact
+  topic: making
+  depth: deep
+  body: For the album version of 'Sunglasses', a new distorted guitar intro was added and Isaac Wood adopted
+    a more melodic, vulnerable-sounding vocal approach with harmonies.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: a new distorted guitar intro was added, transitions were smoothed out, and frontman Isaac
+      Wood adopted a more melodic vocal approach, introducing harmonies and a tone that was interpreted
+      as more vulnerable
+- track: album
+  id: proposed-013
+  type: artist_intent
+  topic: meaning
+  depth: deep
+  body: Isaac Wood expressed regret about the portrayal of women in some early songs, describing his songwriting
+    as rooted in personal insecurity.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Wood later expressed regret about the portrayal of women in some early songs, describing
+      his songwriting as rooted in personal insecurity
+  - ref: making-good-their-escape-black-country-n
+    stance: supports
+    excerpt: I definitely regret what could be perceived as a slightly reductive and one-dimensional portrayal
+      of women in those early songs for example
+- track: album
+  id: proposed-014
+  type: artist_intent
+  topic: making
+  depth: summary
+  body: The band said they wanted the debut album to sound 'exactly how we love to sound live', summing
+    up their first 18-month journey.
+  author: Black Country, New Road
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: their debut album sums up their first 18-month journey in which they wanted it to sound "exactly
+      how we love to sound live"
+- track: album
+  id: proposed-015
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: The band said they learned their best asset was being able to play quietly, making this record
+    a more considered approach than their earlier intense, angsty recordings.
+  author: Black Country, New Road
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: 'We''ve since learnt our best asset: We can play quietly. We''ve taken that and used it so
+      it''s more dynamic'
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Intensity worked for us with those early recordings, like, 'Oh my god, this band is so intense
+      and angsty', but this record is a much more considered approach
+- track: album
+  id: proposed-016
+  type: fact
+  topic: making
+  depth: deep
+  body: The band extensively toured and rehearsed the tracks before entering the studio, resulting in
+    tight and energetic performances.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Prior to entering the studio, the band had extensively toured and rehearsed the tracks, resulting
+      in tight and energetic performances
+- track: album
+  id: proposed-017
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Max Freedman of Paste noted the band's clear preference for atmospherics over post-punk on the
+    album.
+  author: Max Freedman
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Max Freedman from Paste noticed that the band had a clear preference for atmospherics over
+      post-punk on For the First Time
+- track: album
+  id: proposed-018
+  type: fact
+  topic: meaning
+  depth: summary
+  body: The album explores themes of identity, anxiety, and cultural disillusionment, along with self-denial,
+    emotional exhaustion, and digital culture's influence.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Themes explored on the album include identity, anxiety, and cultural disillusionment
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The lyrics explore themes including self-denial, inferiority, emotional exhaustion, cultural
+      loss, and the pervasive influence of digital culture
+- track: album
+  id: proposed-019
+  type: fact
+  topic: meaning
+  depth: deep
+  body: The lyrics reference a wide range of pop culture and modern anxiety figures including Kanye West,
+    Danish crime dramas, Fonzie, NutriBullets, Bruce Springsteen, Richard Hell, Scott Walker, and Black
+    Midi.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: mentioning figures and artifacts such as Kanye West, Danish crime dramas, Fonzie, NutriBullets,
+      Bruce Springsteen, Richard Hell, Scott Walker, and the British band Black Midi
+- track: 1
+  id: proposed-020
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Instrumental" opens the album functioning as a statement of intent, often called an ''auditory
+    manifesto'', blending klezmer, krautrock rhythms and avant-garde jazz.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Opening the album, "Instrumental" functions as a statement of intent, often referred to as
+      an "auditory manifesto"
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The track blends klezmer, krautrock rhythms and avant-garde jazz, drawing comparisons by
+      music journalists to a Blue Note-era hard bop performance and an RPG battle theme
+- track: 1
+  id: proposed-021
+  type: fact
+  topic: making
+  depth: deep
+  body: '"Instrumental" centers on an Afrobeat-tinged four-note ostinato with layers of drums, saxophone,
+    guitar, piano arpeggios and a synthesiser line from May Kershaw.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: It centers around an Afrobeat-tinged four-note ostinato, with the band's members providing
+      a propulsive groove beneath layers of pounding drums, saxophone, guitar, piano arpeggios, and a
+      distinctive synthesiser line from May Kershaw
+- track: 2
+  id: proposed-022
+  type: fact
+  topic: meaning
+  depth: deep
+  body: The album version of 'Athens, France' combines post-punk and post-hardcore influences with sweeping
+    strings and a jazz-inflected coda, reflecting the band's evolving perspective on fame, regret and
+    identity.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The album version features a more cohesive arrangement, combining post-punk and post-hardcore
+      influences with sweeping strings and a jazz-inflected coda
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The reworking underscores the band's evolving perspective on themes of fame, regret, and
+      identity
+- track: 3
+  id: proposed-023
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Science Fair" lyrically describes a student living with his mother who tries to impress a girl
+    he met at a science fair by setting things on fire.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Lyrically, it mentions a student living with his mother, who tries to impress a girl he met
+      in a science fair by setting things on fire
+- track: 3
+  id: proposed-024
+  type: fact
+  topic: meaning
+  depth: deep
+  body: The song climaxes in a frenzied repetition of a line referencing the band's name, encapsulating
+    anxieties about belonging and identity, and the line recurs later in the album.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The song climaxes in a frenzied repetition of "It's Black Country out there!", a line that
+      recurs later in the album, encapsulating the group's anxieties about belonging and identity
+- track: 4
+  id: proposed-025
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Sunglasses" is an approximately ten-minute track with elements of math rock and post-punk, containing
+    references to Fonzie, Richard Hell, and consumer products.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: '"Sunglasses" is an approximately ten-minute track with elements of math rock and post-punk'
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The delivery contains references to Fonzie, Richard Hell, and consumer products
+  - ref: sunglasses-black-country-new-road-song
+    stance: contradicts
+    excerpt: '"Sunglasses" is a nearly nine-minute song that has been described as post-punk and post-rock,
+      with additional elements of noise rock and free jazz.'
+  - ref: the-austin-100-black-country-new-road
+    stance: contradicts
+    excerpt: packs a career's worth of frenetic force and stylistic detours into a single nine-minute
+      song
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: contradicts
+    excerpt: the latter a dizzying nine-minute ride that takes in NutriBullets, single malt whiskey, and
+      an emphatic defence of Kanye West
+- track: 5
+  id: proposed-026
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Track X" marks a stylistic departure into a gentle, orchestral atmosphere, built around a reworked
+    guitar riff from ''Sunglasses'', with lyrics recounting fragmented memories of past relationship events.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: '"Track X" marks the band''s stylistic departure, trading the band''s usual dissonance for
+      a gentle, orchestral atmosphere, built around a reworked guitar riff adopted from "Sunglasses"'
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Wood's lyrics are often recounting fragmented memories and of past relationship events
+- track: 5
+  id: proposed-027
+  type: fact
+  topic: reception
+  depth: deep
+  body: '"Track X" has been described as an acid folk ballad and post-minimalist composition, with its
+    restrained structure offering a moment of reprieve and signaling the band''s potential future directions.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: has been described as an acid folk ballad and post-minimalist composition by music journalists
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Its restrained structure and absence of a climactic breakdown distinguish it from the rest
+      of the album, offering a moment of reprieve and signaling the band's potential future directions
+- track: 6
+  id: proposed-028
+  type: fact
+  topic: meaning
+  depth: summary
+  body: '"Opus" closes the album by reprising motifs from ''Instrumental'', expanding them into an eight-minute
+    composition with apocalyptic vocals and a line interpreted as a metaphorical declaration of creative
+    destruction.'
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: The album ends with "Opus", reprising many of the motifs introduced in "Instrumental", but
+      expands them into an eight-minute composition with dramatic scope
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: culminating in the line "What we built must fall to the rising flames", which has been interpreted
+      as a metaphorical declaration of creative destruction
+- track: album
+  id: proposed-029
+  type: fact
+  topic: background
+  depth: summary
+  body: The album was originally intended for an October 2020 release but was postponed due to pandemic-related
+    disruptions.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: For the First Time was originally intended for an October 2020 release, but was postponed
+      due to pandemic-related disruptions
+- track: album
+  id: proposed-030
+  type: fact
+  topic: background
+  depth: deep
+  body: The band officially announced the album on 28 October 2020 alongside its lead single 'Science
+    Fair'; 'Track X' followed as the second single on 11 January 2021.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: On 28 October 2020, the band officially announced For the First Time and its track listing
+      alongside the release of its lead single, "Science Fair"
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: On 11 January 2021, "Track X" was released as the second single from the album
+- track: album
+  id: proposed-031
+  type: fact
+  topic: background
+  depth: deep
+  body: Members expressed frustration at being unable to tour due to COVID-19 restrictions, viewing live
+    performance as integral to their identity, and had already begun working on a follow-up album with
+    a different, more restrained direction.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: members expressed frustration at being unable to tour and viewed live performance as integral
+      to their identity
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: they suggested that their second album would pursue a different direction, exploring more
+      restrained dynamics and distancing themselves from the themes and intensity of their debut
+- track: album
+  id: proposed-032
+  type: fact
+  topic: reception
+  depth: summary
+  body: The album received a Metacritic score of 83 based on 17 reviews, indicating 'universal acclaim',
+    and an 8.2 out of 10 on AnyDecentMusic?.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: the album received an average score of 83 based on 17 reviews, indicating "universal acclaim"
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Aggregator AnyDecentMusic? gave the album an 8.2 out of 10, based on their assessment of
+      the critical consensus
+- track: album
+  id: proposed-033
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Kitty Empire of The Observer regarded the album as one of the best of the year, praising its disregard
+    for genre.
+  author: Kitty Empire
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Kitty Empire of The Observer regarded For the First Time as one of the best albums of the
+      year, writing that it portrayed "a joyful disregard for genre"
+- track: album
+  id: proposed-034
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Hayley Scott of Clash called the album a significant milestone in modern guitar music that established
+    the band as a much-needed anomaly.
+  author: Hayley Scott
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Hayley Scott called the album "a significant milestone in modern guitar music" that established
+      Black Country, New Road as "a much-needed anomaly"
+- track: album
+  id: proposed-035
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Lauren Down of The Line of Best Fit called the album ferocious and endlessly intelligent, marked
+    by tension and intensity.
+  author: Lauren Down
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Lauren Down wrote the album is "ferocious and endlessly intelligent", noting its mix of careful
+      structure and improvisation, marked by tension and intensity
+- track: album
+  id: proposed-036
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Kyle Kohner of Beats Per Minute likened the album's sound to '90s band Slint and said the band
+    devised a sound unrivaled by other post-punk resurgence acts.
+  author: Kyle Kohner
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Kyle Kohner of Beats Per Minute likened the album's '90s experimental rock sound to that
+      of American rock band Slint
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: the band "devised a record – and sound – unrivaled by most acts emerging from the latest
+      post-punk resurgence"
+- track: album
+  id: proposed-037
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Paul Simpson of AllMusic noted the vocals and frequent name-dropping could be overbearing, but
+    the band showed strong, adventurous and original musicianship.
+  author: Paul Simpson
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Paul Simpson noted that while the vocals and frequent "name-dropping" could at times be "overbearing",
+      the band displayed "strong and adventurous" musicianship and were "undeniably original"
+- track: album
+  id: proposed-038
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Roisin O'Connor of The Independent gave a negative review, calling the record a letdown after
+    the early hype that felt tedious and predictable.
+  author: Roisin O'Connor
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Roisin O'Connor of The Independent said that the record was "a letdown after the early hype"
+      and felt "tedious and predictable"
+- track: album
+  id: proposed-039
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Alex Cabré of DIY was less favourable, saying the album was perhaps less an album to be enjoyed
+    than a cerebral puzzle to be tackled.
+  author: Alex Cabré
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Alex Cabré of DIY was less favourable in his review of the album, saying that it was "perhaps
+      less an album to be enjoyed as a cerebral puzzle to be tackled"
+- track: album
+  id: proposed-040
+  type: fact
+  topic: legacy
+  depth: deep
+  body: The album appeared 1st on Loud and Quiet's year-end list and 5th on DIY's, and placed in the top
+    40 of year-end lists by The Quietus, Consequence, Paste, NME, and The Guardian.
+  reviewed: false
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: For the First Time appeared 1st on Loud and Quiet's list and 5th on DIY
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: It also appeared in the top 40 spots of the best albums of 2021 lists of The Quietus, Consequence,
+      Paste, NME, and The Guardian
+- track: 4
+  id: proposed-041
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Sunglasses" was originally released as the band''s second single on 26 July 2019 through Speedy
+    Wunderground, then re-recorded for the 2021 debut album.'
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: It was originally released as the band's second single on 26 July 2019 through Speedy Wunderground.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The track was later re-recorded for their debut album, For the First Time, released on 5
+      February 2021 by Ninja Tune.
+  - ref: black-country-new-road-sunglasses
+    stance: contradicts
+    excerpt: Today, Black Country, New Road are back with another song, "Sunglasses."
+- track: 4
+  id: proposed-042
+  type: fact
+  topic: making
+  depth: summary
+  body: The song is a nearly nine-minute post-punk and post-rock track produced by Andy Savours, incorporating
+    noise rock and free jazz elements.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Produced by Andy Savours, "Sunglasses" is a nearly nine-minute post-punk and post-rock track
+      that incorporates elements of noise rock and free jazz.
+  - ref: for-the-first-time-black-country-new-roa
+    stance: contradicts
+    excerpt: '"Sunglasses" is an approximately ten-minute track with elements of math rock and post-punk.'
+- track: 4
+  id: proposed-043
+  type: fact
+  topic: making
+  depth: deep
+  body: For the 2021 album version, a minute-long droning guitar intro was added along with several lyrical
+    changes to the song.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: For the 2021 album version, a minute-long droning guitar intro was introduced, as well as
+      several lyrical changes.
+- track: 4
+  id: proposed-044
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Through an exaggerated persona, vocalist Isaac Wood explores themes of modern insecurity, masculinity,
+    and sexual inadequacy in the song's lyrics.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Lyrically, vocalist Isaac Wood adopts an exaggerated persona, exploring themes of modern
+      insecurity, masculinity, and sexual inadequacy through that lens.
+- track: album
+  id: proposed-045
+  type: fact
+  topic: background
+  depth: deep
+  body: Black Country, New Road formed in 2018 after the disbandment of Nervous Conditions, whose frontman
+    faced sexual assault allegations.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Black Country, New Road formed in 2018 following the disbandment of East Cambridgeshire-based
+      band Nervous Conditions, after allegations of sexual assault were made against its frontman.
+- track: 2
+  id: proposed-046
+  type: fact
+  topic: making
+  depth: deep
+  body: The band's debut single "Athens, France" was recorded with producer Dan Carey and released on
+    18 January 2019 through Speedy Wunderground.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Six of its former members reassembled, later recording their debut single, "Athen's, France",
+      with producer Dan Carey; the track was released on 18 January 2019 through his label Speedy Wunderground.
+- track: album
+  id: proposed-047
+  type: fact
+  topic: background
+  depth: deep
+  body: The band expanded to a seven-piece lineup with the addition of second guitarist Luke Mark in early
+    2019.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Following the debut's release, the group expanded to a seven-piece lineup with the addition
+      of second guitarist Luke Mark in early 2019.
+- track: 4
+  id: proposed-048
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Bassist Tyler Hyde recalled that producer Dan Carey instructed the band to record "Sunglasses"
+    in a single take.
+  author: Tyler Hyde
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: bassist Tyler Hyde recalled Carey instructed the band to record "Sunglasses" in a single
+      take.
+- track: 4
+  id: proposed-049
+  type: fact
+  topic: making
+  depth: summary
+  body: The band felt Savours's recording method and the resulting sound on "Sunglasses" was more fitting
+    for the direction of their debut album.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The band later said that Savours's recording method, and the sound it produced on "Sunglasses",
+      felt "much more appropriate" to the direction they wanted to pursue on their debut album.
+- track: 4
+  id: proposed-050
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Producer Andy Savours described the band's sound despite its large lineup as focused and compact,
+    and the nine-minute song as having no waste or excess.
+  author: Andy Savours
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Savours recalled the band's collective sound, despite their large lineup, as "focused and
+      compact".
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: He additionally described "Sunglasses", and its nine-minute runtime, as having "no waste
+      or excess".
+  - ref: how-the-seven-minds-of-black-country-new
+    stance: supports
+    excerpt: I was pretty blown away by the ambition and the power of the sound they were making
+- track: 4
+  id: proposed-051
+  type: fact
+  topic: making
+  depth: deep
+  body: The song's structure builds from a slow, minimal groove with spoken word vocals and gentle saxophone
+    into a chaotic crescendo of shrieking skronk.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The track's first two minutes establish a slow, minimal groove, built upon a foundation of
+      gentle guitar, drums, and ambient noise.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The arrangement intensifies through his increasingly strained delivery until the saxophone
+      erupts into a shrieking skronk, driving the song into a chaotic crescendo.
+- track: 4
+  id: proposed-052
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Joyzine described a later section of the song as a 'post-punk spasmodic attack' as it morphs into
+    an explosion of free jazz and noise.
+  author: Joyzine
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: producing what Joyzine referred to as a "post-punk spasmodic attack" as the track ultimately
+      morphs into an explosion of free jazz and noise.
+- track: 4
+  id: proposed-053
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Clash characterized the 2019 single as a timely response to young middle class anxiety.
+  author: Clash
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Clash characterized the 2019 single as "a timely riposte to young middle class anxiety".
+- track: 4
+  id: proposed-054
+  type: artist_intent
+  topic: meaning
+  depth: deep
+  body: Isaac Wood said he wrote the band's first two singles from the perspective of an insecure 'inner
+    dude man' defending himself, while lamenting a possibly reductive portrayal of women.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Wood said he wrote band's first two singles from the perspective of an "inner dude man relentlessly
+      defending himself" in times of insecurity, though lamented the possible "reductive and one-dimensional
+      portrayal of women" as a result.
+- track: 4
+  id: proposed-055
+  type: artist_intent
+  topic: meaning
+  depth: deep
+  body: Isaac Wood said his early sexual lyrics were never really about sex, comparing them to songs about
+    cars as metaphors for uncontrollable things.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: he stated that "songs about sex are never about sex", likening them to songs about cars as
+      a metaphor for uncontrollable "things of great weight and fuel consumption".
+- track: 4
+  id: proposed-056
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Kitty Empire of The Guardian theorized that Wood's self-described virginity and the song's tales
+    of bad sex were playing with a public persona.
+  author: Kitty Empire
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Kitty Empire theorized Wood's self-described virginity and the song's "tales of bad sex"
+      as "playing with" a public persona.
+- track: album
+  id: proposed-057
+  type: fact
+  topic: making
+  depth: summary
+  body: For the First Time was recorded over a six-day period in March 2020 at Andy Savours's studio,
+    before the UK's COVID-19 lockdown, aiming to capture their live energy.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The album was recorded over a six-day period in March 2020 in producer Andy Savours's studio,
+      prior to the COVID-19 lockdown in the United Kingdom.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The goal was to capture the energy of their live sound.
+  - ref: for-the-first-time-black-country-new-roa
+    stance: contradicts
+    excerpt: recorded "relatively quickly" in March 2020, during the early stages of the United Kingdom's
+      first COVID-19 lockdown
+  - ref: black-country-new-road-announce-debut-al
+    stance: contradicts
+    excerpt: recorded during the early part of this year and completed at the end of the national coronavirus
+      lockdown
+- track: 4
+  id: proposed-058
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Drummer Charlie Wayne said the newer, quieter sections of the re-recorded song were the hardest
+    to record because it's harder for a seven-piece band to sound soft than loud.
+  author: Charlie Wayne
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Drummer Charlie Wayne identified the newer, quieter sections of the song as the most difficult
+      to record, as it is harder for a seven-piece band to sound "soft and considered" than loud.
+- track: 4
+  id: proposed-059
+  type: fact
+  topic: making
+  depth: deep
+  body: The 2021 re-recording changed a lyric from 'big pharma' to 'pig' and replaced a line from the
+    original chorus with a new one about burning cards.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: notably altering a mention of "big pharma" to "pig" and replacing a line from the original
+      single's chorus, "And fuck me like you mean it this time, Isaac" with "And burn what’s left of all
+      the cards you kept".
+- track: 4
+  id: proposed-060
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: The line about being invincible in sunglasses is interpreted as a desperate search for a shield
+    or new identity.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The line "I am invincible in these sunglasses" is interpreted as a desperate search for a
+      shield or a new identity.
+- track: 4
+  id: proposed-061
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Saxophonist Lewis Evans said the lyrics were written before the violin and saxophone parts, letting
+    those musicians respond rhythmically to Wood's vocal delivery.
+  author: Lewis Evans
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Saxophonist Lewis Evans said that the lyrics were written before the violin and saxophone
+      parts were composed, allowing the musicians to respond rhythmically to Isaac Wood's delivery.
+  - ref: frenz-experiments-black-country-new-road
+    stance: supports
+    excerpt: Isaac wrote the lyrics before me and Georgia wrote our parts, so we were able to respond
+      to his lyrics, as we knew where he would place himself rhythmically.
+- track: 4
+  id: proposed-062
+  type: trivia
+  topic: background
+  depth: deep
+  body: The limited-edition 7-inch vinyl of the 2019 single, each with a unique Polaroid cover, sold out
+    within two hours, prompting further pressings.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The first pressing sold out within two hours of its initial announcement, prompting Blank
+      Editions to issue a second, limited to 250 copies.
+- track: 4
+  id: proposed-063
+  type: trivia
+  topic: background
+  depth: deep
+  body: A later vinyl pressing's cover featured a photo of band members Isaac Wood and Tyler Hyde physically
+    assembling the original Polaroid sleeves.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The third and final pressing updated the cover art once more, featuring a photograph of band
+      members Isaac Wood and Tyler Hyde physically assembling the original Polaroid sleeves.
+- track: 4
+  id: proposed-064
+  type: fact
+  topic: making
+  depth: deep
+  body: 'Two music videos were made for "Sunglasses": the first used still frames from GoPro footage,
+    and the second, released alongside the album, was directed by Bart Price using stock photography and
+    footage.'
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The first was uploaded to YouTube on 25 July 2019 alongside the single, composed of still
+      frames from GoPro footage found online, which the band used for the 7-inch vinyl's Polaroid photographs.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The second, directed by Bart Price, coincided with the release of For the First Time on 5
+      February 2021.
+- track: 4
+  id: proposed-065
+  type: trivia
+  topic: reception
+  depth: deep
+  body: Tyler Hyde described video director Bart Price, of whom the band knew little, as a mysterious
+    guy that no one really knows much about.
+  author: Tyler Hyde
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: The band's little knowledge of Price led Tyler Hyde to describe him as "this mysterious guy
+      that no one really knows much about".
+- track: 4
+  id: proposed-066
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The 2019 single was met with critical acclaim, with John Doran of The Quietus declaring the band
+    "the best in the entire world" despite only two released singles.
+  author: John Doran
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Despite Black Country, New Road having only released two singles up to that point, The Quietus
+      co-founder and editor John Doran declared the band "the best in the entire world."
+- track: 4
+  id: proposed-067
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Stereogum's Peter Helman described the nine-minute track as a "wild ride", while Joyzine's Ioan
+    Humphreys called it one of the best things he'd heard in 10-20 years.
+  author: Peter Helman
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Stereogum's Peter Helman further noted the band's early hype, describing the track's nine-minute
+      runtime as a "wild ride".
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Ioan Humphreys of Joyzine hailed the single as "one of the best things I have heard in the
+      last 10 [or] 20 years".
+- track: 4
+  id: proposed-068
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Stan Rastogi of The Line of Best Fit praised the band's post-punk ingenuity, highlighting the
+    song's poetic hysteria and artful performance.
+  author: Stan Rastogi
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Stan Rastogi praised the group's "post-punk ingenuity," highlighting the song's "poetic hysteria"
+      and "chaotically artful performance".
+- track: 4
+  id: proposed-069
+  type: interpretation
+  topic: reception
+  depth: deep
+  body: Alyana Vera of Post-Trash said Wood's more buoyant vocal delivery on the album version makes it
+    feel almost like a reprise of the earlier single.
+  author: Alyana Vera
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Alyana Vera of Post-Trash said that Isaac Wood's more buoyant vocal delivery makes the track
+      feel "almost like a reprise" of its earlier iteration.
+- track: 4
+  id: proposed-070
+  type: trivia
+  topic: legacy
+  depth: deep
+  body: A Cheltenham brewery named an unauthorized sour IPA after a line from the song's lyrics, which
+    the band chose not to pursue legally.
+  reviewed: false
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Cheltenham-based DEYA Brewing Company named a sour IPA "I Am Locked Away in a High-Tech,
+      Wraparound, Translucent, Blue-Tinted Fortress" after the song's lyrics.
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Although the release was not sanctioned by the band, they opted not to pursue legal action.
+- track: album
+  id: proposed-071
+  type: fact
+  topic: background
+  depth: summary
+  body: Black Country, New Road formed as a six-piece from the remains of a previous project in summer
+    2018, loosely coming together around Cambridge.
+  reviewed: false
+  sources:
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: The six piece formed from the ashes of an old project in the summer of 2018, a six-piece
+      loosely coagulating on Cambridge.
+- track: 2
+  id: proposed-072
+  type: fact
+  topic: making
+  depth: summary
+  body: Producer Dan Carey saw the band playing a support slot in London and brought them to his Streatham
+    studio to record new material for the Speedy Wunderground singles series, resulting in 'Athens, France'.
+  reviewed: false
+  sources:
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: producer Dan Carey caught them playing a support slot elsewhere in the capital.
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: Bewitched, he immediately got them to travel to his Streatham studio, to work on fresh material
+      for the ongoing Speedy Wunderground singles series.
+- track: 2
+  id: proposed-073
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: Pierre Hall said Isaac's lyrics on the track had a cut-up style blending The Fall and William
+    Burroughs, tumbling out of him while remaining clever and acerbic.
+  author: Pierre Hall
+  reviewed: false
+  sources:
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: lyrically, Isaac had this whole The Fall meets (William) Burroughs cut-ups thing going on,
+      the lyrics seemed to tumble out of him – but they were clever and acerbic in equal measure.
+- track: 2
+  id: proposed-074
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The song was described as remarkably original, making incisions on post-punk while adding countless
+    fresh ideas, and called a bold opening gambit for the band.
+  author: Clash
+  reviewed: false
+  sources:
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: New release 'Athen's, France' is remarkably original, making incisions on post-punk while
+      adding countless fresh ideas.
+  - ref: listen-black-country-new-road-athen-s-fr
+    stance: supports
+    excerpt: '''Athen''s, France'' is a bold opening gambit from Black Country, New Road.'
+- track: 4
+  id: proposed-075
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Sunglasses" was released as a nine-minute single via Speedy Wunderground digitally and later
+    on vinyl via Blank Editions.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: '"Sunglasses" is out now digitally via Speedy Wunderground and 9/6 on vinyl via Blank Editions.'
+  - ref: for-the-first-time-black-country-new-roa
+    stance: contradicts
+    excerpt: '"Sunglasses" is an approximately ten-minute track with elements of math rock and post-punk.'
+- track: 4
+  id: proposed-076
+  type: fact
+  topic: making
+  depth: summary
+  body: The song morphs through post-rock, post-punk and free-jazz noise, with the seven-piece band prominently
+    featuring saxophone and violin.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: Its nine minutes are a wild ride, morphing from post-rock to post-punk to an explosion of
+      free-jazzy noise
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: the seven-piece band prominently features a saxophone and a violin
+- track: 4
+  id: proposed-077
+  type: artist_intent
+  topic: meaning
+  depth: summary
+  body: Isaac Wood said the song describes a series of loosely connected events that have yet to happen,
+    and was intended to be highly inspirational.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: It describes a series of events, loosely connected, all yet to happen," says frontman Isaac
+      Wood.
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: The song was intended to be highly inspirational.
+- track: 4
+  id: proposed-078
+  type: artist_intent
+  topic: meaning
+  depth: deep
+  body: Wood said the lyrics sometimes concern symbols of wealth or affluence but are not written from
+    a critical or external position.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: The lyrics are sometimes concerned with symbols of wealth or affluence but they are not written
+      from a critical or even external position.
+- track: album
+  id: proposed-079
+  type: fact
+  topic: background
+  depth: summary
+  body: Black Country, New Road built buzz mainly through chaotic live shows, having played with Black
+    Midi, before their debut single "Athens, France" sold out its pressing within days.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: their debut single "Athens, France" sold out of its pressing on Speedy Wunderground in mere
+      days
+  - ref: black-country-new-road-sunglasses
+    stance: supports
+    excerpt: they've built that buzz mostly on the basis of their chaotic live shows
+- track: 4
+  id: proposed-080
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Sunglasses" is a nine-minute song that combines punk, jazz and klezmer influences with pop-culture
+    references and literary turns of phrase.'
+  reviewed: false
+  sources:
+  - ref: the-austin-100-black-country-new-road
+    stance: supports
+    excerpt: packs a career's worth of frenetic force and stylistic detours into a single nine-minute
+      song
+  - ref: the-austin-100-black-country-new-road
+    stance: supports
+    excerpt: Punk squalls, jazz filigrees and notes of klezmer commingle with pop-culture references,
+      literary turns of phrase
+  - ref: for-the-first-time-black-country-new-roa
+    stance: contradicts
+    excerpt: '"Sunglasses" is an approximately ten-minute track with elements of math rock and post-punk.'
+- track: 4
+  id: proposed-081
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: Critic Stephen Thompson describes "Sunglasses" as a polarizing track that keeps building power
+    as it progresses.
+  author: Stephen Thompson
+  reviewed: false
+  sources:
+  - ref: the-austin-100-black-country-new-road
+    stance: supports
+    excerpt: It's a polarizing circus that constantly teeters on the rails, but it just keeps accumulating
+      power as it hurtles along
+- track: album
+  id: proposed-082
+  type: fact
+  topic: background
+  depth: summary
+  body: The band announced their debut album 'For The First Time', set for release via Ninja Tune on February
+    5, 2021.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: will release their first full-length effort via Ninja Tune on February 5, 2021
+- track: album
+  id: proposed-083
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was produced by Andy Savours, recorded earlier in the year and completed at the end
+    of the national coronavirus lockdown.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: Produced by Andy Savours, the album was recorded during the early part of this year and completed
+      at the end of the national coronavirus lockdown
+  - ref: sunglasses-black-country-new-road-song
+    stance: contradicts
+    excerpt: The album was recorded over a six-day period in March 2020 in producer Andy Savours's studio,
+      prior to the COVID-19 lockdown in the United Kingdom.
+- track: album
+  id: proposed-084
+  type: fact
+  topic: making
+  depth: deep
+  body: A press release described the project as capturing the band's energy, ferocity and explosive charge
+    across its six tracks.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: the project captures the band’s “energy, ferocity and explosive charge” across its six tracks
+- track: album
+  id: proposed-085
+  type: artist_intent
+  topic: meaning
+  depth: summary
+  body: Isaac Wood said the album is basically representative of the group's first 18 months together.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: is basically representative of [the group’s] first 18 months
+  - ref: black-country-new-road-announce-debut-al-2
+    stance: supports
+    excerpt: This is basically representative of our first 18 months
+- track: album
+  id: proposed-086
+  type: artist_intent
+  topic: meaning
+  depth: deep
+  body: Wood said he values an honest portrayal of a band's progression, showing their early days versus
+    later phases as they develop as musicians.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: 'I’ve always been interested in a really honest portrayal of what a band is and what they’ve
+      been working on. I think it’s really nice if people can see an artist like: this was them in the
+      early days, this was their next phase and that they’re quite clear and honest about genuine progression
+      as people and musicians.'
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: this was them in the early days, this was their next phase and that they’re quite clear and
+      honest about genuine progression
+- track: album
+  id: proposed-087
+  type: artist_intent
+  topic: making
+  depth: summary
+  body: Saxophonist Lewis Evans said the band wanted the album to sound exactly how they love to sound
+    live.
+  author: Lewis Evans
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: We wanted it to sound exactly how we love to sound live
+  - ref: black-country-new-road-announce-signing-
+    stance: supports
+    excerpt: We wanted it to sound exactly how we love to sound live
+- track: album
+  id: proposed-088
+  type: fact
+  topic: reception
+  depth: summary
+  body: Following the album's release, the band planned to embark on a UK and Ireland headline tour, with
+    two socially distanced London shows beforehand.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: Shortly after the album’s release, Black Country, New Road will embark on a UK and Ireland
+      headline tour
+- track: 3
+  id: proposed-089
+  type: fact
+  topic: background
+  depth: summary
+  body: The new track 'Science Fair' was released alongside the announcement of the debut album.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: listen to new track ‘Science Fair’ below
+- track: 5
+  id: proposed-090
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Kinney writes that 'Track X' was the first BC,NR track not previously performed live, and its
+    lyric suggests a more romantic figure than the cynical persona heard on 'Athens, France' or 'Sunglasses'.
+  author: Fergal Kinney
+  reviewed: false
+  sources:
+  - ref: music-of-the-month-the-best-albums-and-t
+    stance: supports
+    excerpt: The first track from BC,NR to have not been previously aired live, ‘Track X’ carries much
+      of the pastoral stillness of Penguin Café Orchestra
+  - ref: music-of-the-month-the-best-albums-and-t
+    stance: supports
+    excerpt: Isaac Wood’s lyric suggests a figure far more romantic than the pop culture reference spitting
+      cynic of Athens, France or Sunglasses may have suggested
+- track: 1
+  id: proposed-091
+  type: fact
+  topic: making
+  depth: summary
+  body: The 5:28 instrumental track that opens the album is simply titled "Instrumental" and features
+    an overwhelming brew of horns.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Even the 5:28 instrumental track that kicks off the album is simply called "Instrumental"
+      - an overwhelming brew with horns
+- track: 1
+  id: proposed-092
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: The reviewer describes "Instrumental" as a rumbling, drum solo-led statement track that lets the
+    band's cacophonous playing stand without the band's usual acerbic lyrics.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: this rumbling drum solo led number feels like a statement. A moment to take in the cacophonous
+      wonder of saxophonist Lewis Evans, keyboardist May Kershaw, drummer Charlie Wayne, guitarist Luke
+      Mark, guitarist/vocalist Isaac Wood, bassist Tyler Hyde and violinist Georgia Ellery
+- track: 2
+  id: proposed-093
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Athens, France" was re-recorded for the album to fit tonally with the rest of the record and
+    to reflect how the song had grown after a year of heavy touring.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: re-recorded to fit tonally with the rest of the album and to reflect how the song had grown
+      after a year of heavy touring
+- track: 2
+  id: proposed-094
+  type: fact
+  topic: meaning
+  depth: deep
+  body: On the album version of "Athens, France", Wood's lyrics turn more inward, removing explicit sexual
+    references from earlier versions of the song.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Lyrically Wood turns the focus inwards, removing explicit sexual references and replacing
+      them with lines like
+- track: 3
+  id: proposed-095
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Science Fair" was released as the first single from the album.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: delivers us seamlessly into the first single to be taken from the new record, “Science Fair.”
+- track: 3
+  id: proposed-096
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: The reviewer says the seemingly unassuming "Science Fair" descends into madness as Wood delivers
+    a frantic, angry, eloquent narrative that collapses in a wild frenzy.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: An unassuming song at first “Science Fair” soon descends into madness, (as Black Country,
+      New Road songs so often do) as Wood delivers his narrative with unrivalled speedy, tenacity, anger
+      and eloquence
+- track: 4
+  id: proposed-097
+  type: fact
+  topic: making
+  depth: summary
+  body: '"Sunglasses" was revamped with a new growling, distorted guitar intro to fit the flow of the
+    album.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: leans into the new growling distorted guitar intro to “Sunglasses”, which too has been revamped
+      to fit the flow of For The First Time
+- track: 4
+  id: proposed-098
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Saxophonist Lewis Evans said the band re-recorded songs like "Sunglasses" because they wanted
+    the studio versions to sound exactly how they love performing them live.
+  author: Lewis Evans
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: “We wanted it to sound exactly how we love to sound live,” Evans said when speaking about
+      their choices to re-record
+- track: 4
+  id: proposed-099
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: On this version of "Sunglasses", Wood embraces his singing voice and harmonizes with the band,
+    giving the song's satire more grace while keeping its bitterness, aimed at the gap between what their
+    generation was promised and reality.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: It lends greater grace to their satire whilst losing none of the bitterness - pointed squarely
+      at the distance between what our generation was promised and reality
+- track: 5
+  id: proposed-100
+  type: fact
+  topic: background
+  depth: summary
+  body: '"Track X" was released as the latest single from the album before its release.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Latest single “Track X” continues the focus on Wood's singing voice as the band present their
+      most vulnerable face
+- track: 5
+  id: proposed-101
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: The reviewer hears "Track X" as the band's most vulnerable song, pairing heartfelt, earnest sentiments
+    with wry nods to modern pop culture.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: a deep baritone voice slowly dances over the top of a warm array of textures with heartfelt,
+      earnest sentiments - still peppered with amusing nods to modern pop culture
+- track: 6
+  id: proposed-102
+  type: fact
+  topic: making
+  depth: summary
+  body: The eight-minute "Opus" closes the album, mirroring how "Instrumental" opens it.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Just like “Instrumental” came in at the beginning, the aptly named 8 minute “Opus” marks
+      the end
+- track: 6
+  id: proposed-103
+  type: interpretation
+  topic: meaning
+  depth: deep
+  body: The reviewer calls "Opus" the most outright jazz-inspired track on the record, built on repetition
+    and ending in Wood's increasingly apocalyptic, broken vocals.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: It's the most outright jazz inspired track on the record, the first half mostly leaving behind
+      the prowling bassline of post punk in favour of frenzied sax howls
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: Repetition in this song, like in the whole record, is the key to Black Country, New Road's
+      power - Wood howling in increasingly apocalyptic broken vocals
+- track: album
+  id: proposed-104
+  type: fact
+  topic: background
+  depth: summary
+  body: For The First Time contains only six tracks across 41 minutes.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: With only six tracks spread out across 41 minutes, For The First Time is a tornado of a record
+  - ref: for-the-first-time-black-country-new-roa
+    stance: contradicts
+    excerpt: The album comprises six tracks with a total length of 40 minutes.
+- track: album
+  id: proposed-105
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: The reviewer calls the album ferocious and endlessly intelligent, highly considered and wildly
+    improvised, full of bristling tension and burning intensity.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-remain-ferocious-
+    stance: supports
+    excerpt: For The First Time is ferocious and endlessly intelligent, highly considered and wildly improvised,
+      eked out with bristling tension and set alight with a burning intensity
+- track: album
+  id: proposed-106
+  type: fact
+  topic: background
+  depth: summary
+  body: Black Country, New Road signed to Ninja Tune after the label sent the band an emotionally expressive
+    letter, which bassist Tyler Hyde said stood out from other offers.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: No one else who was offering us a deal was expressing feelings in this kind of way.
+- track: album
+  id: proposed-107
+  type: fact
+  topic: making
+  depth: summary
+  body: The album was recorded live over a six-day period in March 2020 with producer Andy Savours.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Recorded live over a six-day period in March 2020 with producer Andy Savours (The Killers,
+      The Horrors, Sigur Rós)
+- track: album
+  id: proposed-108
+  type: fact
+  topic: making
+  depth: deep
+  body: The band's two earliest singles were re-recorded for the album to include more singing and less
+    swearing than the original versions.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: The aforementioned first two singles have even been re-recorded to include more singing and
+      less swearing.
+- track: album
+  id: proposed-109
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Hyde said the band had to remind themselves they were proud of the album after waiting so long
+    to release it.
+  author: Tyler Hyde
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: We have to remind ourselves that we’re proud of it
+- track: 4
+  id: proposed-110
+  type: fact
+  topic: making
+  depth: deep
+  body: Early singles 'Athens, France' and 'Sunglasses' drew comparisons to Slint and The Fall, with 'Sunglasses'
+    described as a nine-minute track touching on NutriBullets, single malt whiskey, and a defence of Kanye
+    West.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: the latter a dizzying nine-minute ride that takes in NutriBullets, single malt whiskey, and
+      an emphatic defence of Kanye West – invited comparisons to Slint and The Fall
+- track: album
+  id: proposed-111
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Saxophonist Lewis Evans previously said the band basically wanted to be They Might Be Giants but
+    with sax and violin.
+  author: Lewis Evans
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Evans previously claimed the band "basically want to be They Might Be Giants but with sax
+      and violin."
+  - ref: how-the-seven-minds-of-black-country-new
+    stance: supports
+    excerpt: We basically want to be They Might Be Giants but with sax and violin.
+- track: 3
+  id: proposed-112
+  type: fact
+  topic: making
+  depth: summary
+  body: '''Science Fair'' and ''Track X'' are newer album tracks that show a gentler side of the band
+    compared to earlier material, despite having floated around in earlier live forms.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Newer material and album highlights 'Science Fair' and 'Track X' – despite some floating
+      around in earlier live forms – show a gentler side to the band.
+- track: 5
+  id: proposed-113
+  type: artist_intent
+  topic: legacy
+  depth: deep
+  body: Evans said 'Track X' hints at the direction of the band's next album, which will embed weirdness
+    within songwriting rather than through odd sounds.
+  author: Lewis Evans
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Songs like 'Track X' are a little segue, almost, that gives a bit of an idea as to what the
+      new stuff might be like
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: It's taking the weirdness that we have from this first album material, and making that more
+      subtle, embedding weirdness within songwriting, rather than embedding weirdness with weird sounds
+      or atonal stuff.
+- track: album
+  id: proposed-114
+  type: fact
+  topic: background
+  depth: deep
+  body: Black Country, New Road formed from the remnants of the band Nervous Conditions, which split up
+    after allegations of sexual assault against its singer.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Formed from the ashes of Nervous Conditions, who split up after various allegations of sexual
+      assault were directed at the band's singer
+- track: album
+  id: proposed-115
+  type: fact
+  topic: background
+  depth: summary
+  body: The band emerged from a scene of new acts connected to The Windmill venue in Brixton, including
+    Fat White Family, Goat Girl, and Squid, and has collaborated with black midi and producer Dan Carey.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Black Country, New Road sprang up around a string of new bands connected to The Windmill
+      in Brixton, including Fat White Family, Goat Girl, and Squid.
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: They've also collaborated with black midi, and worked with renowned producer Dan Carey.
+- track: album
+  id: proposed-116
+  type: fact
+  topic: background
+  depth: deep
+  body: Several band members, including Tyler Hyde, Lewis Evans and Georgia Ellery, attended London's
+    Guildhall School of Music & Drama, which Hyde credits as foundational to the band's sound.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: many of them courtesy of London's prestigious Guildhall School of Music & Drama
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Our band would not be what it is if me, Lewis, and Georgia hadn't been to Guildhall, you
+      know?
+- track: album
+  id: proposed-117
+  type: trivia
+  topic: background
+  depth: deep
+  body: Bassist Tyler Hyde is the daughter of Underworld musician Karl Hyde.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Tyler Hyde, the daughter of Underworld's Karl Hyde, is certainly not oblivious to their head
+      start in the music world.
+- track: album
+  id: proposed-118
+  type: fact
+  topic: meaning
+  depth: deep
+  body: Lead vocalist Isaac Wood opened an early lyric for 'Theme From Failure Pt. 1' acknowledging his
+    privileged background as a self-described 'Cambridge boy'.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: singer Isaac Wood opened one of his early lyrics for 'Theme From Failure Pt. 1' with a self-deprecating
+      nod
+- track: album
+  id: proposed-119
+  type: fact
+  topic: making
+  depth: deep
+  body: Although the album is a team effort musically, the ideas and narrative focus are reportedly entirely
+    driven by lead vocalist Isaac Wood.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: the ideas and narrative focus are apparently "100%" lead vocalist Woods.
+- track: album
+  id: proposed-120
+  type: fact
+  topic: reception
+  depth: summary
+  body: The band avoids presenting themselves as public personalities, keeping their social media and
+    music videos filled with photos of strangers rather than themselves.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: their socials and music videos are full of photographs of strangers
+- track: album
+  id: proposed-121
+  type: fact
+  topic: reception
+  depth: deep
+  body: The band's live shows were previously described as a 'mesmerising din' shrouded in dry ice.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: previously described as a "mesmerising din" shrouded in dry ice, no less
+- track: album
+  id: proposed-122
+  type: fact
+  topic: background
+  depth: summary
+  body: Black Country, New Road signed to Ninja Tune and announced their debut album For The First Time,
+    due for release on February 5.
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: have announced details of their debut album For The First Time, which is due on February
+      5 next year
+- track: album
+  id: proposed-123
+  type: fact
+  topic: background
+  depth: deep
+  body: The band emerged the previous year with singles Athens, France and Sunglasses, both released via
+    Speedy Wunderground.
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: Black Country, New Road emerged last year with singles Athen’s, France and Sunglasses, released
+      via Speedy Wunderground
+- track: album
+  id: proposed-124
+  type: fact
+  topic: background
+  depth: deep
+  body: The band is originally from Cambridge and received support from BBC Radio 6 Music, The Quietus
+    and The Guardian, among others.
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: The group, originally from Cambridge, featured in Music Week’s Making Waves column last February.
+      They have received support from BBC Radio 6 Music, The Quietus, The Guardian and more.
+- track: album
+  id: proposed-125
+  type: artist_intent
+  topic: making
+  depth: summary
+  body: Isaac Wood said the album was recorded that year with Andy Savours and represents the band's first
+    18 months of existence.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: the album, which was recorded this year with Andy Savours, represents their first 18 months
+      in existence
+  - ref: black-country-new-road-announce-signing-
+    stance: supports
+    excerpt: This is representative of our first 18 months and then we're going to put a stop in the road
+- track: album
+  id: proposed-126
+  type: artist_intent
+  topic: meaning
+  depth: summary
+  body: Isaac Wood said he wanted the record to be an honest portrayal of what the band is and what they've
+    been working on, showing their genuine progression.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: 'I''ve always been interested in a really honest portrayal of what a band is and what they''ve
+      been working on. I think it''s really nice if people can see an artist like: this was them in the
+      early days, this was their next phase and that they''re quite clear and honest about genuine progression
+      as people and musicians.'
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: this was them in the early days, this was their next phase and that they're quite clear and
+      honest about genuine progression as people and musicians
+- track: album
+  id: proposed-127
+  type: artist_intent
+  topic: meaning
+  depth: deep
+  body: Isaac Wood described the album as a stop in the road for the band.
+  author: Isaac Wood
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: We see this as being a stop in the road
+- track: album
+  id: proposed-128
+  type: fact
+  topic: reception
+  depth: deep
+  body: Ninja Tune A&R Luke Wren praised the band as one of the most exciting to emerge in recent years
+    and said the record shows their talent, energy and commitment.
+  author: Luke Wren
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: Black Country, New Road are one of the most exciting bands to emerge in recent years
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: They’re talented, energetic and have a genuine commitment to what they do, and this record
+      shows that
+- track: 3
+  id: proposed-129
+  type: fact
+  topic: background
+  depth: summary
+  body: Black Country, New Road shared the track Science Fair as part of the album's rollout.
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: Black Country, New Road have shared a new track, Science Fair, and have announced plans to
+      play two socially distanced London shows
+- track: album
+  id: proposed-130
+  type: fact
+  topic: reception
+  depth: deep
+  body: The band announced two socially distanced London shows at Islington Assembly Hall and extensive
+    touring planned for 2021, including rescheduled dates across Europe and the UK.
+  reviewed: false
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: announced plans to play two socially distanced London shows at Islington Assembly Hall on
+      November 20 and 21
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: Extensive touring is also planned for 2021, including a run of rescheduled shows from this
+      year
+- track: 4
+  id: proposed-131
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Scott writes that 'Sunglasses' responded to young middle class anxiety and its chaotic sound reflects
+    a collective uneasiness, becoming an unlikely generational anthem.
+  body_long: She compares Isaac Wood's vocal about the hollowness of materialism and the song's wiry tension
+    to how This Heat's 'Deceit' captured the Cold War without naming it, suggesting 'Sunglasses' similarly
+    captures the feel of 2020.
+  author: Hayley Scott
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: was a timely riposte to young middle class anxiety, but it also signalled a collective uneasiness
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: the song has become an unlikely anthem for a generation living in confusing, problematic
+      times
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: sounds like 2020, in the same way This Heat's 'Deceit' sounded like a nightmarish Cold War
+      cautionary tale without ever explicitly mentioning it
+- track: album
+  id: proposed-132
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Scott argues the band exist where high and low art intersect, blending references like Kanye West
+    with jazz and post-punk, reflecting an internet-overwhelmed sensibility.
+  body_long: She suggests the record sounds like being overwhelmed by information and easy access to art
+    and pop culture, which explains the band's scattered range of influences.
+  author: Hayley Scott
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: The band exist in a paradox where so-called high and low art intersect; this is noticeable
+      throughout 'For the first time'
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: '''For the first time'' is the sound of being overwhelmed by information and the easy access
+      to art and pop culture'
+- track: album
+  id: proposed-133
+  type: fact
+  topic: making
+  depth: summary
+  body: Several previously released tracks were reworked for the album to sound closer to how the band
+    performs them live.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: Previously released tracks have been reworked to sound more like their live sets
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: the subtle changes on 'Sunglasses', 'Science Fair' and 'Athens, France' adds more nuance
+      and vitality
+- track: 1
+  id: proposed-134
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Scott describes 'Instrumental' as sounding like it could soundtrack a Cold War drama about espionage.
+  author: Hayley Scott
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: '''Instrumental'', sounds like it could soundtrack a Cold War drama about espionage'
+- track: 5
+  id: proposed-135
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Scott notes 'Track X' shows a gentler, more sentimental and introspective side of the band not
+    previously seen.
+  author: Hayley Scott
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim
+    stance: supports
+    excerpt: the gentler 'Track X' denotes sentimentality and introspection, a side to the band we haven't
+      previously seen
+- track: album
+  id: proposed-136
+  type: fact
+  topic: background
+  depth: summary
+  body: The band announced their debut album with a tracklist of just six songs, two of which had already
+    been released.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: were opting to properly introduce themselves with just six tracks, two of which had been
+      released before
+- track: album
+  id: proposed-137
+  type: artist_intent
+  topic: legacy
+  depth: summary
+  body: Saxophonist Lewis Evans said the band's next material would take the weirdness of this debut and
+    make it more subtle.
+  author: Lewis Evans
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: It’s taking the weirdness that we have from this first album material, and making that more
+      subtle
+- track: 1
+  id: proposed-138
+  type: fact
+  topic: making
+  depth: summary
+  body: The opening track 'Instrumental' had previously served as the band's opening song at live shows.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: catches the listener off-guard, as it has previously as their first track at live shows
+- track: 1
+  id: proposed-139
+  type: fact
+  topic: making
+  depth: deep
+  body: '''Instrumental'' draws on klezmer music combined with a post-rock build.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: their striking klezmer influence is strongest, the distinctive modality of that tradition
+      colliding with a post-rock build to uneasily danceable effect
+- track: 2
+  id: proposed-140
+  type: fact
+  topic: making
+  depth: summary
+  body: '''Athens, France'' and ''Sunglasses'' were both previously released songs that were reworked
+    and given tighter structures and more adventurous arrangements for the album.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: this has been released before, but both have been reworked and beefed up, the structures
+      a little tighter, the arrangements a little more adventurous
+- track: 5
+  id: proposed-141
+  type: fact
+  topic: background
+  depth: deep
+  body: '''Track X'' had never been played in the band''s live sets before touring paused due to the pandemic.'
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: Never having made its way into their live sets prior to the pandemic-induced pause to their
+      touring career
+- track: 6
+  id: proposed-142
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: A reviewer describes the closing track 'Opus' as restless, darting between sections quickly, and
+    feeling like a slightly premature ending to the album.
+  author: NME reviewer
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: its restless instrumentation darting from section to section with exhilarating haste. It
+      does feel like a slightly premature ending
+- track: album
+  id: proposed-143
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: A reviewer says frontman Isaac Wood has a habit of infusing nearly every lyric with a semi-ironic
+    reference or in-joke, which can be both compelling and occasionally grating.
+  author: NME reviewer
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: Wood's mostly-compelling, occasionally-obnoxious habit of infusing every lyric with a semi-ironic
+      reference or in-joke
+- track: album
+  id: proposed-144
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: A reviewer calls the album a triumph that shows who the band have been so far and hints at where
+    they may head next, praising it as mesmerising debut.
+  author: NME reviewer
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: '''For The First Time'' is a triumph, both as a document of who this band have been up to
+      now, and a thrilling hint as to where they may head next'
+- track: album
+  id: proposed-145
+  type: interpretation
+  topic: reception
+  depth: summary
+  body: A reviewer says the album doesn't sound like a fully-developed artistic vision but instead fizzes
+    with possibility, as the band pushes into the unknown rather than offering definitive statements.
+  author: NME reviewer
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: doesn't quite sound like the product of a fully-developed artistic vision. Rather, it fizzes
+      with possibility and intrigue
+- track: album
+  id: proposed-146
+  type: fact
+  topic: background
+  depth: summary
+  body: The album was released on Feb 5 via Ninja Tune.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: 'Release date: Feb 5'
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: 'Record label: Ninja Tune'
+- track: album
+  id: proposed-147
+  type: fact
+  topic: reception
+  depth: summary
+  body: The Guardian called the album one of the best albums of 2021, praising the band's genre-blending
+    approach.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: 'Black Country, New Road: For the First Time review – one of the best albums of 2021'
+- track: album
+  id: proposed-148
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: A critic described the album as combining early 90s post-rock influences with klezmer music and
+    references to Bruce Springsteen and NutriBullets.
+  author: Guardian reviewer
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: combined the post-rock of early 90s cult band Slint with klezmer music and harrowing references
+      to Bruce Springsteen and NutriBullets
+- track: album
+  id: proposed-149
+  type: fact
+  topic: making
+  depth: summary
+  body: The album has only six tracks, with Sunglasses and Athens, France re-recorded from earlier released
+    versions after extensive touring.
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: There are a mere six tracks on their debut album.
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: Two – Sunglasses and Athens, France – have been re-recorded from their previously released
+      iterations to reflect many months of hard touring
+- track: album
+  id: proposed-150
+  type: interpretation
+  topic: making
+  depth: deep
+  body: A critic noted the seven-piece band includes some conservatoire-trained and some self-taught musicians,
+    likening their ambition to bands like Radiohead.
+  author: Guardian reviewer
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: this fledgling punk orchestra (some conservatoire-trained, some self-taught) fully took wing
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: Black Country, New Road push the “rock band” format as far as bands like Radiohead do
+- track: album
+  id: proposed-151
+  type: interpretation
+  topic: meaning
+  depth: summary
+  body: Singer Isaac Wood's lyrics were described as half-spoken, half-sung, referencing specific cultural
+    scenes while conveying tenderness and anomie.
+  author: Guardian reviewer
+  reviewed: false
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: singing guitarist Isaac Wood’s equally remarkable lyrics regularly float to the top of the
+      mix
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: Half-spoken, half-sung, they riff on granular scene references
+  - ref: black-country-new-road-for-the-first-tim-3
+    stance: supports
+    excerpt: but pack in plenty of timeless tenderness and anomie
