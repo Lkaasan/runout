@@ -1,5 +1,7 @@
 # 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
 # not read one by one: facts and trivia nothing doubted, and named critics' views.
+# 9 artist statement(s) added from plans/reference-pivot/pilot-review.md,
+# added on the repository owner's instruction.
 number: 4
 title: Sunglasses
 duration: '9:50'
@@ -308,3 +310,41 @@ claims:
     stance: supports
     excerpt: sounds like 2020, in the same way This Heat's 'Deceit' sounded like a nightmarish Cold War
       cautionary tale without ever explicitly mentioning it
+- id: auto-109
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Producer Andy Savours described the band's sound despite its large lineup as focused and compact,
+    and the nine-minute song as having no waste or excess.
+  author: Andy Savours
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Savours recalled the band's collective sound, despite their large lineup, as "focused and
+      compact".
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: He additionally described "Sunglasses", and its nine-minute runtime, as having "no waste
+      or excess".
+  - ref: how-the-seven-minds-of-black-country-new
+    stance: supports
+    excerpt: they sounded so focused and compact – like one raging beast. Even though ‘Sunglasses’ is
+      a nine-minute epic there is no waste or excess.
+- id: auto-110
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Saxophonist Lewis Evans said the lyrics were written before the violin and saxophone parts, letting
+    those musicians respond rhythmically to Wood's vocal delivery.
+  author: Lewis Evans
+  reviewed: true
+  sources:
+  - ref: sunglasses-black-country-new-road-song
+    stance: supports
+    excerpt: Saxophonist Lewis Evans said that the lyrics were written before the violin and saxophone
+      parts were composed, allowing the musicians to respond rhythmically to Isaac Wood's delivery.
+  - ref: frenz-experiments-black-country-new-road
+    stance: supports
+    excerpt: Isaac wrote the lyrics before me and Georgia wrote our parts, so we were able to respond
+      to his lyrics, as we knew where he would place himself rhythmically.

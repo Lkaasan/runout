@@ -2,13 +2,17 @@
 # Skeleton only: no claims yet. Run `app.research collect/extract` to propose some.
 # 107 claims promoted automatically from proposals/20261213-192309 on 2026-12-13. A first pass,
 # not read one by one: facts and trivia nothing doubted, and named critics' views.
+# 9 artist statement(s) added from plans/reference-pivot/pilot-review.md,
+# added on the repository owner's instruction.
 slug: for-the-first-time-black-country-new-road
 title: For the first time
 artist:
   name: Black Country, New Road
 release_date: '2021-02-05'
 artwork_url: https://f4.bcbits.com/img/a1090225129_10.jpg
-label: {name: Ninja Tune, claim: auto-001}
+label:
+  name: Ninja Tune
+  claim: auto-001
 claims:
 - id: auto-001
   type: fact
@@ -752,3 +756,131 @@ claims:
   - ref: black-country-new-road-for-the-first-tim-3
     stance: supports
     excerpt: but pack in plenty of timeless tenderness and anomie
+- id: auto-108
+  type: artist_intent
+  topic: meaning
+  depth: deep
+  body: Isaac Wood expressed regret about the portrayal of women in some early songs, describing his songwriting
+    as rooted in personal insecurity.
+  author: Isaac Wood
+  reviewed: true
+  sources:
+  - ref: for-the-first-time-black-country-new-roa
+    stance: supports
+    excerpt: Wood later expressed regret about the portrayal of women in some early songs, describing
+      his songwriting as rooted in personal insecurity
+  - ref: making-good-their-escape-black-country-n
+    stance: supports
+    excerpt: I definitely regret what could be perceived as a slightly reductive and one-dimensional portrayal
+      of women in those early songs for example
+- id: auto-111
+  type: artist_intent
+  topic: making
+  depth: summary
+  body: Saxophonist Lewis Evans said the band wanted the album to sound exactly how they love to sound
+    live.
+  author: Lewis Evans
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: We wanted it to sound exactly how we love to sound live
+  - ref: black-country-new-road-announce-signing-
+    stance: supports
+    excerpt: We wanted it to sound exactly how we love to sound live
+- id: auto-112
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Hyde said the band had to remind themselves they were proud of the album after waiting so long
+    to release it.
+  author: Tyler Hyde
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: We have to remind ourselves that we’re proud of it
+- id: auto-113
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Saxophonist Lewis Evans previously said the band basically wanted to be They Might Be Giants but
+    with sax and violin.
+  author: Lewis Evans
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: Evans previously claimed the band "basically want to be They Might Be Giants but with sax
+      and violin."
+  - ref: how-the-seven-minds-of-black-country-new
+    stance: supports
+    excerpt: We basically want to be They Might Be Giants but with sax and violin.
+- id: auto-114
+  type: artist_intent
+  topic: making
+  depth: summary
+  body: Isaac Wood said the album represents the band's first 18 months together, after which they would
+    put a stop in the road.
+  author: Isaac Wood
+  reviewed: true
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: the album, which was recorded this year with Andy Savours, represents their first 18 months
+      in existence
+  - ref: black-country-new-road-announce-signing-
+    stance: supports
+    excerpt: This is representative of our first 18 months and then we're going to put a stop in the road
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: is basically representative of [the group’s] first 18 months
+  - ref: black-country-new-road-announce-debut-al-2
+    stance: supports
+    excerpt: This is basically representative of our first 18 months
+- id: auto-115
+  type: artist_intent
+  topic: meaning
+  depth: summary
+  body: Wood said he has always been interested in an honest portrayal of what a band is, so that people
+    can see each phase of an artist's progress.
+  author: Isaac Wood
+  reviewed: true
+  sources:
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: 'I''ve always been interested in a really honest portrayal of what a band is and what they''ve
+      been working on. I think it''s really nice if people can see an artist like: this was them in the
+      early days, this was their next phase and that they''re quite clear and honest about genuine progression
+      as people and musicians.'
+  - ref: ninja-tune-welcomes-hotly-tipped-indie-a
+    stance: supports
+    excerpt: this was them in the early days, this was their next phase and that they're quite clear and
+      honest about genuine progression as people and musicians
+  - ref: black-country-new-road-announce-debut-al
+    stance: supports
+    excerpt: 'I’ve always been interested in a really honest portrayal of what a band is and what they’ve
+      been working on. I think it’s really nice if people can see an artist like: this was them in the
+      early days, this was their next phase and that they’re quite clear and honest about genuine progression
+      as people and musicians.'
+  - ref: black-country-new-road-announce-signing-
+    stance: supports
+    excerpt: I've always been interested in a really honest portrayal of what a band is and what they've
+      been working on.
+- id: auto-116
+  type: artist_intent
+  topic: legacy
+  depth: summary
+  body: Saxophonist Lewis Evans said the band's next material would take the weirdness of this debut and
+    make it more subtle.
+  author: Lewis Evans
+  reviewed: true
+  sources:
+  - ref: black-country-new-road-for-the-first-tim-2
+    stance: supports
+    excerpt: It’s taking the weirdness that we have from this first album material, and making that more
+      subtle
+  - ref: black-country-new-road-sax-and-violins-f
+    stance: supports
+    excerpt: It’s taking the weirdness that we have from this first album material, and making that more
+      subtle

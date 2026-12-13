@@ -2,6 +2,8 @@
 # Skeleton only: no claims yet. Run `app.research collect/extract` to propose some.
 # 96 claims promoted automatically from proposals/20261213-193054 on 2026-12-13. A first pass,
 # not read one by one: facts and trivia nothing doubted, and named critics' views.
+# 1 artist statement(s) added from plans/reference-pivot/pilot-review.md,
+# added on the repository owner's instruction.
 slug: schlagenheim-black-midi
 title: Schlagenheim
 artist:
@@ -10,9 +12,12 @@ artist:
 release_date: '2019-06-21'
 apple_music_id: '1463962813'
 artwork_url: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/14/eb/7414eb0c-80d0-d30e-4f4f-4a7462ccafda/191402007350.png/600x600bb.jpg
-label: {name: Rough Trade, claim: auto-001}
+label:
+  name: Rough Trade
+  claim: auto-001
 credits:
-- {person: Dan Carey, role: producer}
+- person: Dan Carey
+  role: producer
 claims:
 - id: auto-001
   type: fact
@@ -863,3 +868,16 @@ claims:
     stance: supports
     excerpt: their intensely improvisatory approach and supreme technical musicianship allows them to
       meld together post-punk, speed metal, avant jazz, and more
+- id: auto-097
+  type: artist_intent
+  topic: making
+  depth: deep
+  body: Greep said the band deliberately made the studio album a separate thing from how the songs are
+    performed live, rather than trying to replicate the live show.
+  author: Geordie Greep
+  reviewed: true
+  sources:
+  - ref: black-midi-we-d-rather-be-terrible-than-
+    stance: supports
+    excerpt: When we made the album, what we tried to do is have it as a separate thing to how the songs
+      are live, so that it's not a game of trying to replicate it.

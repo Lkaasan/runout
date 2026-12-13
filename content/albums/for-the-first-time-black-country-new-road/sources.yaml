@@ -44,7 +44,7 @@ sources:
   kind: press
   title: 'Black Country, New Road: sax and violins from Britain’s most prestigious new band'
   url: https://www.nme.com/blogs/nme-radar/black-country-new-road-for-the-first-time-interview-2868057
-  tier: secondary
+  tier: primary
 - id: ninja-tune-welcomes-hotly-tipped-indie-a
   kind: press
   title: Ninja Tune welcomes hotly-tipped indie act Black Country, New Road
@@ -64,4 +64,30 @@ sources:
   kind: press
   title: 'Black Country, New Road: For the First Time review – one of the best albums of 2021'
   url: https://www.theguardian.com/music/2021/feb/07/black-country-new-road-for-the-first-time-review-debut
+  tier: secondary
+- id: making-good-their-escape-black-country-n
+  kind: interview
+  title: 'Making Good Their Escape: Black Country New Road Interviewed'
+  url: https://thequietus.com/interviews/black-country-new-road-interview/
+  tier: primary
+- id: how-the-seven-minds-of-black-country-new
+  kind: interview
+  title: How the seven minds of Black Country, New Road combined their extraordinary abilities to find
+    a collective spirit - Loud And Quiet
+  url: https://www.loudandquiet.com/interview/how-the-seven-minds-of-black-country-new-road-combined-their-extraordinary-abilities-to-find-a-collective-spirit/
+  tier: primary
+- id: frenz-experiments-black-country-new-road
+  kind: interview
+  title: Frenz Experiments – Black Country, New Road Interviewed
+  url: https://thequietus.com/interviews/black-country-new-road-interview-2/
+  tier: primary
+- id: black-country-new-road-announce-signing-
+  kind: interview
+  title: Black Country, New Road announce signing to Ninja Tune and share video for new track
+  url: https://www.prescriptionmusicpruk.com/press-releases/2020/12/31/black-country-new-road-announce-signing-to-ninja-tune-and-share-video-for-new-track
+  tier: primary
+- id: black-country-new-road-announce-debut-al-2
+  kind: interview
+  title: Black Country, New Road announce debut album 'For the first time' • News • DIY Magazine
+  url: https://diymag.com/news/black-country-new-road-debut-album-for-the-first-time-watch-science-fair-video
   tier: secondary

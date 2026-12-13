@@ -1,7 +1,20 @@
 # Pilot review: artist statements awaiting confirmation
 
-14 artist-intent claims have a proposed original source. None is in the app yet: a person has to open
-the page and confirm it. Tick the ones that hold up.
+14 artist-intent claims had a proposed original source.
+
+## Outcome (2026-12-13)
+
+The repository owner asked for all of them to be added. They were not opened and ticked one by one;
+each quote was checked by code and by the assistant against the fetched page. What changed on the way in:
+
+- **4, 9 and 11** were one statement and are now one claim; so are **5 and 10**. The original is the
+  Ninja Tune press release.
+- **2** now quotes the passage that supports the claim.
+- **12** cites the NME interview the words come from, not the NME review that repeats them.
+- **14** is a video director, not the band, so it is trivia, not artist intent. The director's name is
+  left out because sources spell it two ways.
+
+The list below is the finder's original proposal.
 
 ## Black Country, New Road: For the First Time
 ### 1. proposed-013 (album, meaning, deep)

@@ -1,5 +1,7 @@
 # 70 claims promoted automatically from proposals/20261213-193759 on 2026-12-13. A first pass,
 # not read one by one: facts and trivia nothing doubted, and named critics' views.
+# 1 artist statement(s) added from plans/reference-pivot/pilot-review.md,
+# added on the repository owner's instruction.
 number: 3
 title: Narrator
 duration: '8:28'
@@ -112,3 +114,23 @@ claims:
     stance: supports
     excerpt: At the song’s midpoint, guest vocalist Martha Skye Murphy slowly creeps in, lingering around
       the edges
+- id: auto-071
+  type: trivia
+  topic: making
+  depth: deep
+  body: The director of the video for "Narrator" said he had wanted to make a video about the virtual
+    creation process, which he often finds more interesting than the finished product.
+  reviewed: true
+  sources:
+  - ref: squid-announce-debut-album-bright-green-
+    stance: supports
+    excerpt: I had wanted to make a video about the virtual creation process for some time
+  - ref: squid-announce-debut-album-bright-green-
+    stance: supports
+    excerpt: I often think this ‘behind the digital curtain’ part of 3D design looks more interesting
+      than the final finished product since it conveys a process and an authorship
+  - ref: squid-announce-debut-album-bright-green--2
+    stance: supports
+    excerpt: I had wanted to make a video about the virtual creation process for some time. I often think
+      this "behind the digital curtain" part of 3D design looks more interesting than the final finished
+      product since it conveys a process and an authorship.
